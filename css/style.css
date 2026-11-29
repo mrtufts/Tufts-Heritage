@@ -232,3 +232,7 @@ a.is-new::after{content:"★";color:var(--gold);font-size:.8em;margin-left:.3em;
 #open-questions h2{margin-top:0;color:var(--crimson)}
 .see-also ul,#sources ul{columns:2;column-gap:2rem}
 @media(max-width:700px){.see-also ul,#sources ul{columns:1}}
+
+/* profile video (e.g. Cotton Tufts rendition) */
+figure.hvideo video{display:block;width:100%;max-width:416px;height:auto;margin:0 auto;background:#111;}
+figure.hvideo{max-width:100%;}

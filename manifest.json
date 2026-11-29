@@ -25,7 +25,8 @@
     "wild-medford-in-revolution-p53.jpg": "sources/images/wild-medford-in-revolution-p53.jpg",
     "wyman-v2-p964.jpg": "sources/images/wyman-v2-p964.jpg",
     "wyman-v2-p965.jpg": "sources/images/wyman-v2-p965.jpg",
-    "wild-medford-in-revolution-p62.jpg": "sources/images/wild-medford-in-revolution-p62.jpg"
+    "wild-medford-in-revolution-p62.jpg": "sources/images/wild-medford-in-revolution-p62.jpg",
+    "cotton-tufts-video.mp4": "assets/video/cotton-tufts-video.mp4"
   },
   "images": {
     "peter-tufts-house-medford.jpg": {
@@ -878,6 +879,14 @@
       "license": "Photograph of a 1766 manuscript; used with credit to the listing",
       "source": "https://www.ebay.com/itm/237179159588",
       "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/samuel-tufts-newburyport-1766-back.jpg"
+    },
+    "cotton-tufts-video-poster.jpg": {
+      "path": "assets/images/cotton-tufts-video-poster.jpg",
+      "title": "Dr. Cotton Tufts: AI-generated rendition (poster frame)",
+      "creator": "Supplied by Shannon Tufts",
+      "license": "Used with permission",
+      "source": "Shannon Tufts",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/cotton-tufts-video-poster.jpg"
     }
   },
   "base": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev",
