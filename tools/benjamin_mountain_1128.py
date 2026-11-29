@@ -44,3 +44,5 @@ _nf_new(_JF, "John Tufts of Medford, father of Benjamin", "[birth date not found
   [("benjamin-tufts-1704", "father John Tufts of Medford", "son Benjamin Tufts (c. 1704&ndash;1774)")])
 print("john father added")
 
+
+exec(open("tools/benjamin_children_1129.py").read())

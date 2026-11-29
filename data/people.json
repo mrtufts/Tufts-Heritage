@@ -1730,5 +1730,75 @@
     "line": "Father of Benjamin Tufts (c. 1704&ndash;1774) of North Medford",
     "town": "Medford, Mass.",
     "profile": "profiles/john-tufts-father-of-benjamin.html"
+  },
+  {
+    "name": "Mary Tufts, daughter of Benjamin",
+    "slug": "mary-tufts-dau-benjamin-1704",
+    "born": "",
+    "died": "",
+    "era": "Colonial",
+    "line": "Daughter of Benjamin Tufts (c. 1704&ndash;1774) of North Medford",
+    "town": "Medford, Mass.",
+    "profile": "profiles/mary-tufts-dau-benjamin-1704.html"
+  },
+  {
+    "name": "Phebe Tufts, daughter of Benjamin",
+    "slug": "phebe-tufts-dau-benjamin-1704",
+    "born": "",
+    "died": "",
+    "era": "Colonial",
+    "line": "Daughter of Benjamin Tufts (c. 1704&ndash;1774) of North Medford",
+    "town": "Medford, Mass.",
+    "profile": "profiles/phebe-tufts-dau-benjamin-1704.html"
+  },
+  {
+    "name": "Sarah Tufts, daughter of Benjamin",
+    "slug": "sarah-tufts-dau-benjamin-1704",
+    "born": "",
+    "died": "",
+    "era": "Colonial",
+    "line": "Daughter of Benjamin Tufts (c. 1704&ndash;1774); mother of Stephen, Francis and Anna",
+    "town": "Medford, Mass.",
+    "profile": "profiles/sarah-tufts-dau-benjamin-1704.html"
+  },
+  {
+    "name": "Francis Tufts (b. 1744)",
+    "slug": "francis-tufts-1744",
+    "born": "1744",
+    "died": "",
+    "era": "Colonial",
+    "line": "Son of Benjamin Tufts (c. 1704&ndash;1774) and Hannah (Johnson) Tufts",
+    "town": "Medford, Mass.",
+    "profile": "profiles/francis-tufts-1744.html"
+  },
+  {
+    "name": "Hannah Tufts Turner (b. 1745)",
+    "slug": "hannah-tufts-turner-1745",
+    "born": "1745",
+    "died": "",
+    "era": "Colonial",
+    "line": "Daughter of Benjamin Tufts (c. 1704&ndash;1774); wife of Watts Turner",
+    "town": "Medford, Mass.",
+    "profile": "profiles/hannah-tufts-turner-1745.html"
+  },
+  {
+    "name": "Martha Tufts Bradshaw (b. 1753)",
+    "slug": "martha-tufts-bradshaw-1753",
+    "born": "1753",
+    "died": "",
+    "era": "Colonial",
+    "line": "Daughter of Benjamin Tufts (c. 1704&ndash;1774); wife of Thomas Bradshaw",
+    "town": "Medford, Mass.",
+    "profile": "profiles/martha-tufts-bradshaw-1753.html"
+  },
+  {
+    "name": "Abigail Tufts (b. 1757), wife of Daniel Tufts",
+    "slug": "abigail-tufts-1757",
+    "born": "1757",
+    "died": "",
+    "era": "Colonial",
+    "line": "Daughter of Benjamin Tufts (c. 1704&ndash;1774); wife of Daniel Tufts the brickmaker; mother of Charles Tufts",
+    "town": "Medford, Mass.",
+    "profile": "profiles/abigail-tufts-1757.html"
   }
 ]
