@@ -111,12 +111,69 @@ def _fold_spouses(fam, spsec, new):
             for c in list(BeautifulSoup(h, "html.parser").contents): p.append(c)
             if not p.get_text(strip=True): p.decompose()
 
+ALLOWED_H2 = ["Summary", "Life story", "Revolutionary service", "Family", "Artifacts and portraits",
+              "Further topics", "Sources", "Open questions", "See also", "Vital facts"]
+ART_TITLE = re.compile(r"artifact|portrait|letters and papers|auction|relic|photograph|likeness|silhouette|\bimages?\b", re.I)
+
+def h2_ok(title):
+    return re.sub(r"^[^A-Za-z]+", "", title or "").strip() in ALLOWED_H2
+
+def _slugid(t):
+    return "x-" + re.sub(r"[^a-z0-9]+", "-", _norm(t)).strip("-")[:50]
+
+def _extract_strays(soup):
+    """Any h2 nested inside a top-level block (old research-pass sections) is lifted out
+    into its own legacy section: artifact-type titles go to Artifacts and portraits,
+    everything else to Further topics (rendered as an h3 subtopic there)."""
+    for top in [c for c in soup.contents if getattr(c, "name", None)]:
+        anchor = top
+        while True:
+            own = top.find("h2", recursive=False) if top.name == "section" else None
+            h2 = next((h for h in top.find_all("h2") if h is not own), None)
+            if h2 is None: break
+            title = h2.get_text(" ", strip=True)
+            par = h2.parent
+            if par is not top and par.name in ("section", "div") and par.find("h2") is h2 \
+                    and not (par.get("id") in ("biography",) or "subtopic" in (par.get("class") or [])):
+                h2.extract(); block = list(par.contents); par.extract(); keep_id = par.get("id")
+            else:
+                keep_id = None
+                block = []
+                for sib in list(h2.next_siblings):
+                    if getattr(sib, "name", None) == "h2" or (getattr(sib, "name", None) in ("section", "div") and sib.find("h2")): break
+                    block.append(sib.extract())
+                h2.extract()
+            plain = re.sub(r"^[^A-Za-z]+", "", title).strip().lower()
+            if plain in ("artifacts", "artifacts and portraits"):
+                sid, bucket, ttl = "artifacts", "art", None
+            elif ART_TITLE.search(title):
+                sid, bucket, ttl = keep_id or _slugid(title), "art", title
+            else:
+                sid, bucket, ttl = keep_id or _slugid(title), "further", title
+            sec = soup.new_tag("section", id=sid); sec["data-bucket"] = bucket
+            if ttl:
+                hh = soup.new_tag("h2"); hh.string = ttl; sec.append(hh)
+            for c in block: sec.append(c)
+            anchor.insert_after(sec); anchor = sec
+
+ICON_DUP = re.compile(r'(<img[^>]*class="rw-icon"[^>]*>)(\s*)\1')
+def _enforce_h2(html):
+    """Last line of defence: any unknown h2 left in <main> becomes an h3; doubled service icons collapse."""
+    html = ICON_DUP.sub(r"\1", html)
+    i, j = html.find("<main>"), html.find("</main>")
+    if i < 0 or j < 0: return html
+    m = BeautifulSoup(html[i + 6:j], "html.parser"); ch = False
+    for h in m.find_all("h2"):
+        if not h2_ok(h.get_text(" ", strip=True)): h.name = "h3"; ch = True
+    return html[:i + 6] + str(m) + html[j:] if ch else html
+
 def _format_once(html, slug):
     i, j = html.find("<main>"), html.find("</main>")
     if i < 0 or j < 0 or 'http-equiv="refresh"' in html:
         return html
     soup = BeautifulSoup(html[i + 6:j], "html.parser")
     _unformat(soup)
+    _extract_strays(soup)
     S = BeautifulSoup("", "html.parser")
     def new(tag, **kw):
         t = S.new_tag(tag, **kw); return t
@@ -371,7 +428,7 @@ def _format_once(html, slug):
     return html[:i + 6] + "\n" + toc + str(new_main) + "\n" + foot + "\n" + html[j:]
 
 def format_profile(html, slug):
-    return _format_once(_format_once(html, slug), slug)   # second pass reaches the fixed point
+    return _enforce_h2(_format_once(_format_once(html, slug), slug))   # second pass reaches the fixed point
 
 def format_all(dirpath="profiles", slugs=None, outdir=None):
     n = 0

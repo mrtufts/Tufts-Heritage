@@ -48,7 +48,14 @@ def check(old,new,rewritten=False):
         miss.append(s)
     if miss: L["sentences"]=miss
     if "kinsmen association" in n["text"]: L["forbidden"]=["Kinsmen Association"]
+    m=new[new.find("<main"):new.find("</main>")] if "<main" in new else ""
+    hs=[re.sub(r"<[^>]+>","",x).strip() for x in re.findall(r"<h2[^>]*>(.*?)</h2>",m,re.S)]
+    stray=[x for x in hs if not h2_ok(x)]
+    if sum(1 for x in hs if "rtifact" in x)>1: stray.append("(more than one artifacts section)")
+    if stray and '<section id="life"' in m: L["stray_h2"]=stray   # profile layout only
     return L
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from profile_format import h2_ok   # allowed top-level sections live in the renderer
 if __name__=="__main__":
     a=[x for x in sys.argv[1:] if not x.startswith("--")]; od,nd,slugs=a[0],a[1],set(a[2:])
     out=sys.argv[sys.argv.index("--json")+1] if "--json" in sys.argv else None
@@ -56,9 +63,10 @@ if __name__=="__main__":
     res={}
     for fn in sorted(os.listdir(nd)):
         s=fn[:-5]
-        if not fn.endswith(".html") or (slugs and s not in slugs): continue
+        if not fn.endswith(".html") or fn.startswith("_") or (slugs and s not in slugs): continue
         res[s]=check(open(os.path.join(od,fn)).read(),open(os.path.join(nd,fn)).read(),s in json.load(open("data/life-rewritten.json")))
     bad={k:v for k,v in res.items() if v}
     print(f"{len(res)} pages checked, {len(bad)} with losses")
     for k,v in bad.items(): print(" ",k,{t:len(x) for t,x in v.items()})
     if out: json.dump(res,open(out,"w"),indent=1)
+    sys.exit(1 if bad else 0)

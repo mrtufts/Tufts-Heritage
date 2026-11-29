@@ -44,3 +44,18 @@ The check must report 0 losses of images, links, citations, page numbers, Unveri
 
 ## History
 The dated scripts that used to add sections (`*_1104` to `*_1129`, the narratives, clippings and source-notes passes, and the Life-story rewrites) are in `tools/retired/`. Their output was moved into `data/` on 29 November 2026. They are kept only as a record and the build no longer runs them.
+
+
+## Allowed profile sections (enforced)
+A profile has only these h2 sections, in this order: Summary (optional), Life story,
+Revolutionary service, Family, Artifacts and portraits, Further topics, Sources,
+Open questions, See also, Vital facts. Exactly one Artifacts and portraits section.
+
+- New material goes into the Life story (revise the prose) or becomes an `<h3>` subtopic under
+  Further topics or Artifacts and portraits. Never add a new top-level `<h2>`.
+- tools/profile_format.py enforces this: any other h2, even one nested in the Life story, is lifted
+  out as an h3 subtopic (artifact, portrait, letters/papers or auction titles go under Artifacts and
+  portraits; everything else under Further topics), and a stray "Artifacts" heading is merged into the
+  one artifacts section.
+- tools/preservation_check.py fails (exit 1) on any stray h2 or a second artifacts section.
+- profiles/_template.html shows the layout.
