@@ -219,3 +219,8 @@ exec(open("tools/source_notes_1118.py").read())
 exec(open("tools/narratives_1120.py").read())
 rewrite_all_pages()
 apply_new_findings()
+# Profile format: central renderer, runs last over every finished profile (fixed section order).
+import os
+if os.environ.get("PROFILE_FORMAT", "1") != "0":
+    exec(open("tools/profile_format.py").read().split('if __name__ == "__main__":')[0])
+    print("profile_format:", format_all("profiles"), "profiles re-ordered")

@@ -225,3 +225,10 @@ tr.letter-full td{background:rgba(255,248,225,.45)}
 
 /* New-information star on the People A–Z index */
 a.is-new::after{content:"★";color:var(--gold);font-size:.8em;margin-left:.3em;vertical-align:.05em}
+/* profile format v2 */
+.subtopic>h3{font-size:1.2rem;margin:1.4rem 0 .4rem}
+.subtopic h4{font-size:1.02rem;margin:1rem 0 .3rem}
+#open-questions{border:2px solid var(--crimson);background:rgba(155,28,44,.07);padding:.8rem 1rem}
+#open-questions h2{margin-top:0;color:var(--crimson)}
+.see-also ul,#sources ul{columns:2;column-gap:2rem}
+@media(max-width:700px){.see-also ul,#sources ul{columns:1}}
