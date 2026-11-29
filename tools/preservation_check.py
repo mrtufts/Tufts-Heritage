@@ -57,7 +57,7 @@ if __name__=="__main__":
     for fn in sorted(os.listdir(nd)):
         s=fn[:-5]
         if not fn.endswith(".html") or (slugs and s not in slugs): continue
-        res[s]=check(open(os.path.join(od,fn)).read(),open(os.path.join(nd,fn)).read(),os.path.exists(f"data/life/{s}.html"))
+        res[s]=check(open(os.path.join(od,fn)).read(),open(os.path.join(nd,fn)).read(),s in json.load(open("data/life-rewritten.json")))
     bad={k:v for k,v in res.items() if v}
     print(f"{len(res)} pages checked, {len(bad)} with losses")
     for k,v in bad.items(): print(" ",k,{t:len(x) for t,x in v.items()})

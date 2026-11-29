@@ -108,6 +108,7 @@ def profile(p):
 <p><a href="{{P}}people.html">&larr; All people</a> &middot; <a href="{{P}}generations/revolution.html#profiles">The Revolution</a></p>'''
     page(f'profiles/{p["slug"]}.html', f'{p["name"]} | Tufts Lineage &amp; Legacy', "The Revolution &middot; " + (p.get("kicker") + " " if p.get("kicker") else "") + "Profile", p["name"], f'{p["dates"]} &middot; {p["town"]}', body)
 exec(open("tools/artifacts.py").read())
+dp_fill_profiles()
 for p in PROFILES: profile(p)
 def _person_rec(name, slug, born, died, era, line, town, profile):
     rec = dict(name=name, slug=slug, born=born, died=died, era=era, line=line, town=town, profile=profile)
@@ -118,6 +119,7 @@ json.dump([_person_rec(p["name"], p["slug"], p["born"], p["died"], p["era"], p["
           + [r for r in [
              _person_rec("Peter Tufts of Winter Hill", "peter-tufts-winter-hill", "1728", "1791", "Colonial", "Peter Tufts of Winter Hill", "Charlestown (Winter Hill)", "generations/colonial.html#peter-1728")] if r["slug"] not in {p["slug"] for p in PROFILES}],
           open("data/people.json", "w"), indent=2)
+dp_restore_people()
 
 PROF_LIST = "<ul>" + "".join(f'<li><a href="{{P}}profiles/{p["slug"]}.html">{p["name"]}</a> ({p["town"]})</li>' for p in PROFILES) + "</ul>"
 

@@ -205,20 +205,18 @@ def page(path, title, kicker, h1, sub, body, desc="The Tufts family across gener
 def soon_section(id_, h, note):
     return f'<section id="{id_}" class="soon"><h2>{h}{{SOON}}</h2><p>{note}</p></section>'
 
+exec(open("tools/data_pages.py").read())
 exec(open("tools/images.py").read())
 exec(open("tools/content.py").read())
 exec(open("tools/links_resources.py").read())
 RW_finalize()
-exec(open("tools/media_inline_1116.py").read())
-exec(open("tools/site_nav_1116.py").read())
-exec(open("tools/notfound_1117.py").read())
-exec(open("tools/collapse_1118.py").read())
-exec(open("tools/kinsmen_pages_1118.py").read())
-exec(open("tools/article_clips_1118.py").read())
-exec(open("tools/source_notes_1118.py").read())
-exec(open("tools/narratives_1120.py").read())
+exec(open("tools/site_nav.py").read())
+exec(open("tools/notfound.py").read())
+exec(open("tools/collapse.py").read())
 rewrite_all_pages()
 apply_new_findings()
+dp_apply_main()
+dp_write_redirects()
 # Profile format: central renderer, runs last over every finished profile (fixed section order).
 import os
 if os.environ.get("PROFILE_FORMAT", "1") != "0":

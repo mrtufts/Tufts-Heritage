@@ -155,6 +155,7 @@ def run():
     for f in sorted(glob.glob("profiles/*.html")):
         if f.endswith("_template.html"): continue
         s = f[9:-5]; t = open(f).read()
+        if "<main>" not in t: continue   # redirect stubs
         t = re.sub(r'<svg class="divider"(?:(?!</svg>)[^\n])*</svg><section id="research-links">.*?</section>', "", t, flags=re.S)
         t = re.sub(r'<section id="research-links">.*?</section>', "", t, flags=re.S)
         soup = BeautifulSoup(t, "html.parser")
