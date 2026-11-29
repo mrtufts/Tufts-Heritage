@@ -164,6 +164,14 @@ def _format_once(html, slug):
             b["see"].append((title, sec)); last = "see"
         else:
             b["life"].append((title, sec)); last = "life"
+    try:
+        import importlib.util as _u
+        _sp = _u.spec_from_file_location("life_story", os.path.join(os.path.dirname(os.path.abspath("tools/life_story.py")), "life_story.py"))
+        _ls = _u.module_from_spec(_sp); _sp.loader.exec_module(_ls)
+        _bio = next((sec for t_, sec in [x for x in b["life"] if isinstance(x, tuple)] if t_ == "__bio__"), None)
+        if _ls.apply(slug, b["summary"], _bio, S): b["summary"] = []
+    except FileNotFoundError:
+        pass
     out = BeautifulSoup("", "html.parser")
     def section(id_, h, cls=None):
         s = new("section", id=id_)
@@ -325,7 +333,7 @@ def _format_once(html, slug):
     labels = {"facts": "Vital facts", "summary": "Summary", "life": "Life story", "service": "Revolutionary service",
               "family": "Family", "artifacts": "Artifacts and portraits", "topics": "Further topics"}
     for s_ in list(tmp.contents):
-        if getattr(s_, "name", None) == "section" and s_.get("id") in labels:
+        if getattr(s_, "name", None) == "section" and s_.get("id") in labels and s_.get("id") != "facts":
             add(s_, labels[s_["id"]])
     if len(src_ul.contents):
         s = section("sources", "Sources"); s.append(src_ul); add(s, "Sources")
@@ -343,6 +351,8 @@ def _format_once(html, slug):
         add(s, "Open questions")
     if len(see_ul.contents):
         s = section("see-also", "See also", ["see-also"]); s.append(see_ul); add(s, "See also")
+    _f = tmp.find("section", id="facts", recursive=False)
+    if _f is not None: add(_f, "Vital facts")   # owner's choice: identifier block last
     # remove repeated paragraphs: a plain <p> whose sentences all appeared earlier and adds no new link/image
     seen_s, seen_h, seen_img = [""], set(), set()
     for el in new_main.find_all(["p", "figure"]):

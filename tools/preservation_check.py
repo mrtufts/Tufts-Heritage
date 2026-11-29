@@ -7,7 +7,7 @@ def main_of(h):
     i,j=h.find("<main>"),h.find("</main>"); return BeautifulSoup(h[i+6:j] if i>=0 else h,"html.parser")
 def sents(t): return [s for s in (x.strip() for x in re.split(r"(?<=[.!?]) +(?=[a-z\"(])",t)) if len(s)>25]
 PAGE=re.compile(r"\b(?:pp?\.|vol\.|no\.)\s?[\divxlc]+(?:[\u2013\-–][\divxlc]+)?",re.I)
-BOILER=re.compile(r"^(every source, record, map|page numbers are given where|other pages on this site that mention|maps, surveys and artifacts$|markers, plaques and places$|digitized books and journals$|archives, letters and records$|related pages on this site$|other resources$|genealogy$|battles & events)")
+BOILER=re.compile(r"^(summary drawn from the sources cited|every source, record, map|page numbers are given where|other pages on this site that mention|maps, surveys and artifacts$|markers, plaques and places$|digitized books and journals$|archives, letters and records$|related pages on this site$|other resources$|genealogy$|battles & events)")
 def facts(m):
     for n in m.select("nav.toc"): n.decompose()
     txt=m.get_text(" ")
@@ -20,8 +20,12 @@ def facts(m):
       cites={norm(p.get_text(" ")) for p in m.select("p.cite")},
       pages={norm(x) for x in PAGE.findall(txt)},
       unv={norm(p.get_text(" ")) for d in m.select("div.flag, section.flag") for p in d.find_all(["p","li"])},
-      sents=[x for b in blocks for x in sents(b)], text=" | ".join(blocks), blocks=blocks)
-def check(old,new):
+      sents=[x for b in blocks for x in sents(b)],
+      raw=[re.sub(r"\s+"," ",e.get_text(" ")).strip() for e in m.find_all(BL) if not e.find(BL)], text=" | ".join(blocks), blocks=blocks)
+def fact_tokens(s):
+    """numbers and proper names in a sentence (case kept from the original text)"""
+    return set(re.findall(r"\d+(?:/\d+)?",s)) | {w for w in re.findall(r"(?<![.!?] )(?<!^)\b[A-Z][a-z]{2,}",s)}
+def check(old,new,rewritten=False):
     o,n=facts(main_of(old)),facts(main_of(new)); L={}
     for k in ("imgs","links","cites","pages"):
         miss=sorted(x for x in o[k]-n[k] if x)
@@ -35,6 +39,12 @@ def check(old,new):
         if difflib.get_close_matches(s,ns,1,0.9): continue
         toks=set(re.findall(r"\d+|[a-z]{4,}",s))-{"wife","husband","spouse","first","second","third","fourth","married"}
         if toks and any(toks<=set(re.findall(r"\d+|[a-z]{4,}",b)) for b in n["blocks"]): continue
+        if rewritten:
+            raw=[r for r in o["raw"] if norm(r).find(s[:40])>=0]
+            nt=n["text"]
+            if raw and all(tok.lower() in nt for tok in fact_tokens(raw[0])):
+                ws=[w for w in re.findall(r"[a-z]{5,}",s)]
+                if not ws or sum(w in nt for w in ws)/len(ws)>=0.8: continue
         miss.append(s)
     if miss: L["sentences"]=miss
     if "kinsmen association" in n["text"]: L["forbidden"]=["Kinsmen Association"]
@@ -47,7 +57,7 @@ if __name__=="__main__":
     for fn in sorted(os.listdir(nd)):
         s=fn[:-5]
         if not fn.endswith(".html") or (slugs and s not in slugs): continue
-        res[s]=check(open(os.path.join(od,fn)).read(),open(os.path.join(nd,fn)).read())
+        res[s]=check(open(os.path.join(od,fn)).read(),open(os.path.join(nd,fn)).read(),os.path.exists(f"data/life/{s}.html"))
     bad={k:v for k,v in res.items() if v}
     print(f"{len(res)} pages checked, {len(bad)} with losses")
     for k,v in bad.items(): print(" ",k,{t:len(x) for t,x in v.items()})
