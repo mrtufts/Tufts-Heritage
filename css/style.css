@@ -236,3 +236,8 @@ a.is-new::after{content:"★";color:var(--gold);font-size:.8em;margin-left:.3em;
 /* profile video (e.g. Cotton Tufts rendition) */
 figure.hvideo video{display:block;width:100%;max-width:416px;height:auto;margin:0 auto;background:#111;}
 figure.hvideo{max-width:100%;}
+/* portrait + rendition side by side; stacks on narrow screens */
+.fig-pair{display:flex;flex-wrap:wrap;gap:1rem;align-items:flex-start;max-width:100%;}
+.fig-pair>figure{flex:1 1 280px;min-width:0;max-width:100%;margin:0;}
+.fig-pair figure.hvideo video{max-width:100%;}
+@media (max-width:640px){.fig-pair{flex-direction:column}.fig-pair>figure{flex-basis:auto;width:100%}}
