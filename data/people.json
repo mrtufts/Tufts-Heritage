@@ -446,15 +446,16 @@
     "rw": "pistol"
   },
   {
-    "name": "Hutchinson Tufts",
+    "name": "Hutchinson Tufts (1743&ndash;1800)",
     "slug": "hutchinson-tufts",
-    "born": "",
-    "died": "",
-    "era": "The Revolution",
-    "line": "Undetermined",
-    "town": "Medford",
+    "born": "1743",
+    "died": "1800",
+    "era": "Colonial",
+    "line": "Son of Benjamin and Mary (Hutchinson) Tufts; married Mary Grover",
+    "town": "Medford, Mass.",
     "profile": "profiles/hutchinson-tufts.html",
-    "rw": "pistol"
+    "rw": "pistol",
+    "new": true
   },
   {
     "name": "Nathan Tufts Jr.",
@@ -517,7 +518,8 @@
     "era": "Colonial",
     "line": "Peter Tufts the immigrant",
     "town": "Charlestown (Mystic Side) and Malden, Mass.",
-    "profile": "profiles/peter-tufts-1617.html"
+    "profile": "profiles/peter-tufts-1617.html",
+    "new": true
   },
   {
     "name": "Capt. Peter Tufts (c. 1648&ndash;1721)",
@@ -557,7 +559,8 @@
     "era": "Colonial",
     "line": "Father of Peter Tufts of Winter Hill",
     "town": "Charlestown (Milk Row, now Somerville), Mass.",
-    "profile": "profiles/peter-tufts-1697.html"
+    "profile": "profiles/peter-tufts-1697.html",
+    "new": true
   },
   {
     "name": "Lucy Tufts Pritchard (b. 1754)",
@@ -1199,7 +1202,8 @@
     "line": "Son of Benjamin and Mary (Hutchinson) Tufts; soldier from Malden",
     "town": "Medford and Malden, Mass.",
     "profile": "profiles/john-tufts-19-5.html",
-    "rw": "pistol"
+    "rw": "pistol",
+    "new": true
   },
   {
     "name": "Stephen Tufts Jr., Miller, of Malden (1749&ndash;1832)",
@@ -1210,7 +1214,8 @@
     "line": "Son of Stephen and Katherine (Taylor) Tufts; miller on Spot Pond Brook",
     "town": "Malden, Mass.",
     "profile": "profiles/stephen-tufts-21-1.html",
-    "rw": "pistol"
+    "rw": "pistol",
+    "new": true
   },
   {
     "name": "Capt. Timothy Tufts, Master Mariner (1756&ndash;1810)",
@@ -1221,7 +1226,8 @@
     "line": "Son of Stephen and Katherine (Taylor) Tufts; corporal from Malden; later a Baltimore sea captain",
     "town": "Malden, Mass.; Baltimore, Md.",
     "profile": "profiles/timothy-tufts-21-4.html",
-    "rw": "pistol"
+    "rw": "pistol",
+    "new": true
   },
   {
     "name": "Ebenezer Tufts (1761&ndash;1830)",
@@ -1382,7 +1388,8 @@
     "era": "Colonial",
     "line": "Son of John Tufts of Malden; homestead on Washington Street near Union Square",
     "town": "Medford and Charlestown (Washington Street near Union Square, now Somerville), Mass.",
-    "profile": "profiles/nathaniel-tufts-1692.html"
+    "profile": "profiles/nathaniel-tufts-1692.html",
+    "new": true
   },
   {
     "name": "Abigail Tufts (1761&ndash;1801)",
@@ -1685,54 +1692,59 @@
     "profile": "profiles/james-arthur-tufts-1855.html"
   },
   {
-    "name": "Benjamin Tufts (c. 1704&ndash;1774)",
+    "name": "Benjamin Tufts (1699&ndash;1774)",
     "slug": "benjamin-tufts-1704",
-    "born": "1704",
+    "born": "1699",
     "died": "1774",
     "era": "Colonial",
-    "line": "Son of John Tufts; farmer of North Medford; father of Benjamin Tufts (1731&ndash;1804) and John Tufts of Malden",
+    "line": "Son of John Tufts of Malden and Mary Putnam; farmer of North Medford; father of Benjamin Tufts (1731&ndash;1804) and John Tufts of Malden (1739&ndash;1799)",
     "town": "Medford, Mass. (North Medford, on the road to Spot Pond)",
-    "profile": "profiles/benjamin-tufts-1704.html"
+    "profile": "profiles/benjamin-tufts-1704.html",
+    "new": true
   },
   {
-    "name": "John Tufts of Medford, father of Benjamin",
+    "name": "John Tufts of Malden (c. 1665&ndash;1728)",
     "slug": "john-tufts-father-of-benjamin",
-    "born": "",
-    "died": "",
+    "born": "1665",
+    "died": "1728",
     "era": "Colonial",
-    "line": "Father of Benjamin Tufts (c. 1704&ndash;1774) of North Medford",
-    "town": "Medford, Mass.",
-    "profile": "profiles/john-tufts-father-of-benjamin.html"
+    "line": "Son of Peter Tufts the immigrant; husband of Mary Putnam; father of Benjamin Tufts (1699&ndash;1774), Nathaniel Tufts (1692&ndash;1741) and Peter Tufts (1697&ndash;1776)",
+    "town": "Charlestown and Malden, Mass.",
+    "profile": "profiles/john-tufts-father-of-benjamin.html",
+    "new": true
   },
   {
-    "name": "Mary Tufts, daughter of Benjamin",
+    "name": "Mary Tufts (b. 1733)",
     "slug": "mary-tufts-dau-benjamin-1704",
-    "born": "",
+    "born": "1733",
     "died": "",
     "era": "Colonial",
-    "line": "Daughter of Benjamin Tufts (c. 1704&ndash;1774) of North Medford",
+    "line": "Daughter of Benjamin and Mary (Hutchinson) Tufts of Medford",
     "town": "Medford, Mass.",
-    "profile": "profiles/mary-tufts-dau-benjamin-1704.html"
+    "profile": "profiles/mary-tufts-dau-benjamin-1704.html",
+    "new": true
   },
   {
-    "name": "Phebe Tufts, daughter of Benjamin",
+    "name": "Phebe (Tufts) Waite (b. 1735)",
     "slug": "phebe-tufts-dau-benjamin-1704",
-    "born": "",
+    "born": "1735",
     "died": "",
     "era": "Colonial",
-    "line": "Daughter of Benjamin Tufts (c. 1704&ndash;1774) of North Medford",
+    "line": "Daughter of Benjamin and Mary (Hutchinson) Tufts; wife of Nathan Waite Jr. of Malden",
     "town": "Medford, Mass.",
-    "profile": "profiles/phebe-tufts-dau-benjamin-1704.html"
+    "profile": "profiles/phebe-tufts-dau-benjamin-1704.html",
+    "new": true
   },
   {
-    "name": "Sarah Tufts, daughter of Benjamin",
+    "name": "Sarah (Tufts) Waite (1737&ndash;bef. 1774)",
     "slug": "sarah-tufts-dau-benjamin-1704",
-    "born": "",
-    "died": "",
+    "born": "1737",
+    "died": "1774",
     "era": "Colonial",
-    "line": "Daughter of Benjamin Tufts (c. 1704&ndash;1774); mother of Stephen, Francis and Anna",
+    "line": "Daughter of Benjamin Tufts (1699&ndash;1774); wife of Stephen Waite of Malden; mother of Stephen, Francis and Anna",
     "town": "Medford, Mass.",
-    "profile": "profiles/sarah-tufts-dau-benjamin-1704.html"
+    "profile": "profiles/sarah-tufts-dau-benjamin-1704.html",
+    "new": true
   },
   {
     "name": "Francis Tufts (b. 1744)",
@@ -1745,14 +1757,15 @@
     "profile": "profiles/francis-tufts-1744.html"
   },
   {
-    "name": "Hannah Tufts Turner (b. 1745)",
+    "name": "Hannah Tufts Turner (b. 1746)",
     "slug": "hannah-tufts-turner-1745",
-    "born": "1745",
+    "born": "1746",
     "died": "",
     "era": "Colonial",
-    "line": "Daughter of Benjamin Tufts (c. 1704&ndash;1774); wife of Watts Turner",
+    "line": "Daughter of Benjamin and Hannah (Johnson) Tufts; wife of Watts Turner",
     "town": "Medford, Mass.",
-    "profile": "profiles/hannah-tufts-turner-1745.html"
+    "profile": "profiles/hannah-tufts-turner-1745.html",
+    "new": true
   },
   {
     "name": "Martha Tufts Bradshaw (b. 1753)",
@@ -1773,5 +1786,104 @@
     "line": "Daughter of Benjamin Tufts (c. 1704&ndash;1774); wife of Daniel Tufts the brickmaker; mother of Charles Tufts",
     "town": "Medford, Mass.",
     "profile": "profiles/abigail-tufts-1757.html"
+  },
+  {
+    "name": "Mary (Tufts) Willis (1688&ndash;1716)",
+    "slug": "mary-tufts-willis-1688",
+    "born": "1688",
+    "died": "1716",
+    "era": "Colonial",
+    "line": "Eldest child of John Tufts of Malden and Mary Putnam; wife of John Willis of Medford",
+    "town": "Medford, Mass.",
+    "profile": "profiles/mary-tufts-willis-1688.html",
+    "new": true
+  },
+  {
+    "name": "John Tufts (1690&ndash;1725)",
+    "slug": "john-tufts-1690",
+    "born": "1690",
+    "died": "1725",
+    "era": "Colonial",
+    "line": "Son of John Tufts of Malden and Mary Putnam; husband of Elizabeth Sargent",
+    "town": "Medford, Mass.",
+    "profile": "profiles/john-tufts-1690.html",
+    "new": true
+  },
+  {
+    "name": "Timothy Tufts (1703&ndash;1727)",
+    "slug": "timothy-tufts-1703",
+    "born": "1703",
+    "died": "1727",
+    "era": "Colonial",
+    "line": "Son of John Tufts of Malden and Mary Putnam",
+    "town": "Charlestown and Malden, Mass.",
+    "profile": "profiles/timothy-tufts-1703.html",
+    "new": true
+  },
+  {
+    "name": "Thomas Tufts (1706&ndash;1776)",
+    "slug": "thomas-tufts-1706",
+    "born": "1706",
+    "died": "1776",
+    "era": "Colonial",
+    "line": "Son of John Tufts of Malden and Mary Putnam; recorded as non compos mentis after 1739",
+    "town": "Charlestown and Malden, Mass.",
+    "profile": "profiles/thomas-tufts-1706.html",
+    "new": true
+  },
+  {
+    "name": "Stephen Tufts of Malden (1711&ndash;1785)",
+    "slug": "stephen-tufts-1711",
+    "born": "1711",
+    "died": "1785",
+    "era": "Colonial",
+    "line": "Son of John Tufts of Malden and Mary Putnam; schoolmaster; husband of Catherine Taylor; father of Stephen Tufts Jr. (1749&ndash;1832)",
+    "town": "Malden, Mass.",
+    "profile": "profiles/stephen-tufts-1711.html",
+    "new": true
+  },
+  {
+    "name": "Mary Tufts (b. 1716)",
+    "slug": "mary-tufts-1716",
+    "born": "1716",
+    "died": "",
+    "era": "Colonial",
+    "line": "Youngest child of John Tufts of Malden and Mary Putnam",
+    "town": "Charlestown and Medford, Mass.",
+    "profile": "profiles/mary-tufts-1716.html",
+    "new": true
+  },
+  {
+    "name": "John Tufts (b. 1723)",
+    "slug": "john-tufts-1723",
+    "born": "1723",
+    "died": "",
+    "era": "Colonial",
+    "line": "Son of John Tufts (1690&ndash;1725) and Elizabeth Sargent",
+    "town": "Medford, Mass.",
+    "profile": "profiles/john-tufts-1723.html",
+    "new": true
+  },
+  {
+    "name": "Anna Tufts (1750&ndash;1754)",
+    "slug": "anna-tufts-1750",
+    "born": "1750",
+    "died": "1754",
+    "era": "Colonial",
+    "line": "Daughter of Stephen Tufts of Malden (1711&ndash;1785) and Catherine Taylor",
+    "town": "Malden, Mass.",
+    "profile": "profiles/anna-tufts-1750.html",
+    "new": true
+  },
+  {
+    "name": "David Tufts (b. 1753)",
+    "slug": "david-tufts-1753",
+    "born": "1753",
+    "died": "",
+    "era": "Colonial",
+    "line": "Son of Stephen Tufts of Malden (1711&ndash;1785) and Catherine Taylor",
+    "town": "Malden, Mass.",
+    "profile": "profiles/david-tufts-1753.html",
+    "new": true
   }
 ]
