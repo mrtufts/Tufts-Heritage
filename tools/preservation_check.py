@@ -1,5 +1,6 @@
 """Compare old vs new profile <main>: images, links, citations/page refs, Unverified items,
-sentence coverage (exact, then fuzzy >=0.9). Usage: preservation_check.py OLD_DIR NEW_DIR [slugs] [--json out]"""
+sentence coverage (exact, then fuzzy >=0.9). Usage: preservation_check.py OLD_DIR NEW_DIR [slugs] [--json out]
+   preservation_check.py --unlinked   # report unlinked unique profile names in data/"""
 import re, sys, os, json, difflib
 from bs4 import BeautifulSoup
 def norm(t): return re.sub(r"\s+"," ",t.replace("\u2019","'").replace("\u201c",'"').replace("\u201d",'"').replace("\u2018","'")).strip().lower()
@@ -57,16 +58,30 @@ def check(old,new,rewritten=False):
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from profile_format import h2_ok   # allowed top-level sections live in the renderer
 if __name__=="__main__":
-    a=[x for x in sys.argv[1:] if not x.startswith("--")]; od,nd,slugs=a[0],a[1],set(a[2:])
+    unlinked="--unlinked" in sys.argv
+    a=[x for x in sys.argv[1:] if not x.startswith("--")]
     out=sys.argv[sys.argv.index("--json")+1] if "--json" in sys.argv else None
-    if out: slugs-= {out}
-    res={}
-    for fn in sorted(os.listdir(nd)):
-        s=fn[:-5]
-        if not fn.endswith(".html") or fn.startswith("_") or (slugs and s not in slugs): continue
-        res[s]=check(open(os.path.join(od,fn)).read(),open(os.path.join(nd,fn)).read(),s in json.load(open("data/life-rewritten.json")))
-    bad={k:v for k,v in res.items() if v}
-    print(f"{len(res)} pages checked, {len(bad)} with losses")
-    for k,v in bad.items(): print(" ",k,{t:len(x) for t,x in v.items()})
-    if out: json.dump(res,open(out,"w"),indent=1)
-    sys.exit(1 if bad else 0)
+    if out and out in a: a=[x for x in a if x!=out]
+    exit_code=0
+    if len(a)>=2:
+        od,nd,slugs=a[0],a[1],set(a[2:])
+        if out: slugs-={out}
+        res={}
+        for fn in sorted(os.listdir(nd)):
+            s=fn[:-5]
+            if not fn.endswith(".html") or fn.startswith("_") or (slugs and s not in slugs): continue
+            res[s]=check(open(os.path.join(od,fn)).read(),open(os.path.join(nd,fn)).read(),s in json.load(open("data/life-rewritten.json")))
+        bad={k:v for k,v in res.items() if v}
+        print(f"{len(res)} pages checked, {len(bad)} with losses")
+        for k,v in bad.items(): print(" ",k,{t:len(x) for t,x in v.items()})
+        if out: json.dump(res,open(out,"w"),indent=1)
+        exit_code=1 if bad else 0
+    elif not unlinked:
+        print("Usage: preservation_check.py OLD_DIR NEW_DIR [slugs] [--json out]")
+        print("       preservation_check.py --unlinked")
+        sys.exit(2)
+    if unlinked:
+        sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        from unlinked_profile_names import main as unlinked_main
+        unlinked_main([])
+    sys.exit(exit_code)
