@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anne Adams Tufts: Winter Hill to Charlestown, 1775</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<style>
+  html,body{margin:0;height:100%;display:flex;flex-direction:column;background:#f7f1e4;color:#2e3034;font-family:Georgia,"Times New Roman",serif}
+  #map{flex:1;min-height:240px;width:100%}
+  .legend{padding:8px 12px 10px;font-size:13px;line-height:1.45;border-top:2px solid #c9a24a}
+  .legend ol{margin:4px 0 6px 0;padding:0 0 0 1.25rem}
+  .legend small{display:block;color:#4a4a4a}
+  .num{display:inline-block;background:#9b1c2c;color:#fff;border-radius:50%;width:22px;height:22px;line-height:22px;text-align:center;font:bold 12px sans-serif;border:2px solid #fff;box-shadow:0 0 2px #000}
+</style>
+</head><body>
+<div id="map" role="application" aria-label="Map of the Tufts house site, Revere&rsquo;s landing, Bunker Hill, and the Tufts graves"></div>
+<div class="legend">
+<strong>Anne Adams Tufts: Winter Hill to Charlestown, 1775</strong>
+<ol id="list"></ol>
+<small>Map data © OpenStreetMap contributors. Coordinates: HMdb (markers 248718, 191888), Wikipedia, OpenStreetMap. The house stood “about 120 feet south-west” of the doorstone marker (DAR tablet, 1909). Pin 3 is the modern Paul Revere Park in Charlestown (opened 1999), not the documented landing (pin 4) and not the Somerville park of the doorstone (pin 1).</small>
+</div>
+<script>
+const places = [
+  {n:1, name:"Peter and Anne Adams Tufts house site (doorstone marker)", lat:42.39510, lon:-71.09790,
+   note:"Paul Revere Park, Broadway and Main Street, Winter Hill, Somerville. The 1909 DAR tablet says the house “stood about 120 feet south-west of this spot.” Revere’s road (the Mystic or Medford road) passed here.",
+   src:"https://www.hmdb.org/m.asp?m=248718", srcName:"HMdb 248718"},
+  {n:2, name:"Bunker Hill Monument", lat:42.37636, lon:-71.06078,
+   note:"Monument Square, Charlestown. Anne nursed wounded soldiers brought to her house after the battle of June 17, 1775 (Booth, Historic Leaves, vol. 1, p. 22).",
+   src:"https://en.wikipedia.org/wiki/Bunker_Hill_Monument", srcName:"Wikipedia"},
+  {n:3, name:"Paul Revere Park, Charlestown", lat:42.37012, lon:-71.06233,
+   note:"A modern park on the Charlestown side of the Charles River Dam, opened 1999. It is not the documented landing spot (see pin 4), and it is not the Somerville park of the doorstone marker (pin 1).",
+   src:"https://en.wikipedia.org/wiki/Paul_Revere_Park", srcName:"Wikipedia / OpenStreetMap"},
+  {n:4, name:"Revere’s landing, Charlestown (April 18, 1775)", lat:42.37250, lon:-71.05743,
+   note:"NPS wayside “Paul Revere’s Landing,” Charlestown Navy Yard: Revere “was rowed to Charlestown, and landed near here,” near the old Charlestown Battery. Coburn (1912), p. 24: “near the old battery at Gage’s Wharf, not far from No. 85 of the present Water St., near City Square.”",
+   src:"https://www.hmdb.org/m.asp?m=191888", srcName:"HMdb 191888 (Boston NHP)"},
+  {n:5, name:"Phipps Street Burying Ground: graves of Peter and Anne Tufts", lat:42.37639, lon:-71.06778,
+   note:"Phipps Street, Charlestown. Adjacent plots 1P1 (Anne, Find a Grave 51164318) and 1P2 (Peter, Find a Grave 51164324).",
+   src:"https://en.wikipedia.org/wiki/Phipps_Street_Burying_Ground", srcName:"Wikipedia",
+   extra:'<a href="https://www.findagrave.com/memorial/51164318" target="_blank" rel="noopener">Anne</a> · <a href="https://www.findagrave.com/memorial/51164324" target="_blank" rel="noopener">Peter</a>'}
+];
+const map = L.map('map');
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap contributors'}).addTo(map);
+const list=document.getElementById('list'); const pts=[];
+places.forEach(p=>{
+  const g=`https://www.google.com/maps?q=${p.lat},${p.lon}`;
+  const icon=L.divIcon({className:'',html:`<span class="num">${p.n}</span>`,iconSize:[26,26],iconAnchor:[13,13]});
+  L.marker([p.lat,p.lon],{icon,title:p.name}).addTo(map)
+   .bindPopup(`<strong>${p.n}. ${p.name}</strong><br>${p.note}<br><a href="${g}" target="_blank" rel="noopener">Google Maps</a> · Source: <a href="${p.src}" target="_blank" rel="noopener">${p.srcName}</a>${p.extra?'<br>Find a Grave: '+p.extra:''}`);
+  pts.push([p.lat,p.lon]);
+  const li=document.createElement('li');
+  li.innerHTML=`${p.name}: <a href="${g}" target="_blank" rel="noopener">Google Maps</a> · <a href="${p.src}" target="_blank" rel="noopener">${p.srcName}</a>`;
+  list.appendChild(li);
+});
+map.fitBounds(pts,{padding:[30,30]});
+</script>
+</body></html>
