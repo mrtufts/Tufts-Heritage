@@ -11,26 +11,29 @@
   .legend{padding:8px 12px 10px;font-size:13px;line-height:1.45;border-top:2px solid #c9a24a}
   .legend ol{margin:4px 0 6px 0;padding:0 0 0 1.25rem}
   .legend small{display:block;color:#4a4a4a}
+  .legend .views{margin:4px 0 6px}
+  .legend .views a{color:#6d1a24}
   .num{display:inline-block;background:#9b1c2c;color:#fff;border-radius:50%;width:22px;height:22px;line-height:22px;text-align:center;font:bold 12px sans-serif;border:2px solid #fff;box-shadow:0 0 2px #000}
 </style>
 </head><body>
-<div id="map" role="application" aria-label="Map of the Tufts house site, Revere&rsquo;s landing, Bunker Hill, and the Tufts graves"></div>
+<div id="map" role="application" aria-label="Map of Paul Revere Park and the Tufts house site at Broadway and Main Street, Somerville, Revere&rsquo;s landing, Bunker Hill, and the Tufts graves"></div>
 <div class="legend">
 <strong>Anne Adams Tufts: Winter Hill to Charlestown, 1775</strong>
+<p class="views"><a href="#broadway-and-main" id="zoom-close">Zoom to Broadway and Main</a> · <a href="#all-sites" id="zoom-all">Show all sites</a></p>
 <ol id="list"></ol>
-<small>Map data © OpenStreetMap contributors. Coordinates: HMdb (markers 248718, 191888), Wikipedia, OpenStreetMap. The house stood “about 120 feet south-west” of the doorstone marker (DAR tablet, 1909). Pin 3 is the modern Paul Revere Park in Charlestown (opened 1999), not the documented landing (pin 4) and not the Somerville park of the doorstone (pin 1).</small>
+<small>Map data © OpenStreetMap contributors. Coordinates: HMdb (marker 248718), Wikipedia, OpenStreetMap. Pins 1 and 2 are at Broadway and Main Street, Somerville: Paul Revere Park (the doorstone marker) and the house site, about 120 feet south-west of the marker (DAR tablet, 1909). The map opens zoomed to those two pins so they stay distinct.</small>
 </div>
 <script>
 const places = [
-  {n:1, name:"Peter and Anne Adams Tufts house site (doorstone marker)", lat:42.39510, lon:-71.09790,
-   note:"Paul Revere Park, Broadway and Main Street, Winter Hill, Somerville. The 1909 DAR tablet says the house “stood about 120 feet south-west of this spot.” Revere’s road (the Mystic or Medford road) passed here.",
-   src:"https://www.hmdb.org/m.asp?m=248718", srcName:"HMdb 248718"},
-  {n:2, name:"Bunker Hill Monument", lat:42.37636, lon:-71.06078,
+  {n:1, name:"Paul Revere Park, Broadway and Main Street, Somerville", lat:42.39510, lon:-71.09790,
+   note:"The park at the Broadway and Main Street intersection, Winter Hill, Somerville, where the 1909 DAR doorstone marker stands. The tablet says the Tufts house “stood about 120 feet south-west of this spot.”",
+   src:"https://www.hmdb.org/m.asp?m=248718", srcName:"HMdb 248718", group:"close"},
+  {n:2, name:"Peter and Anne Adams Tufts house site", lat:42.39487, lon:-71.09822,
+   note:"About 120 feet south-west of the doorstone marker in Paul Revere Park, Broadway and Main Street, Somerville, as the 1909 DAR tablet states. Booth places the house “near the westerly corner of Central street and Broadway.”",
+   src:"https://www.hmdb.org/m.asp?m=248718", srcName:"HMdb 248718 (120 feet south-west of the marker)", group:"close"},
+  {n:3, name:"Bunker Hill Monument", lat:42.37636, lon:-71.06078,
    note:"Monument Square, Charlestown. Anne nursed wounded soldiers brought to her house after the battle of June 17, 1775 (Booth, Historic Leaves, vol. 1, p. 22).",
    src:"https://en.wikipedia.org/wiki/Bunker_Hill_Monument", srcName:"Wikipedia"},
-  {n:3, name:"Paul Revere Park, Charlestown", lat:42.37012, lon:-71.06233,
-   note:"A modern park on the Charlestown side of the Charles River Dam, opened 1999. It is not the documented landing spot (see pin 4), and it is not the Somerville park of the doorstone marker (pin 1).",
-   src:"https://en.wikipedia.org/wiki/Paul_Revere_Park", srcName:"Wikipedia / OpenStreetMap"},
   {n:4, name:"Revere’s landing, Charlestown (April 18, 1775)", lat:42.37250, lon:-71.05743,
    note:"NPS wayside “Paul Revere’s Landing,” Charlestown Navy Yard: Revere “was rowed to Charlestown, and landed near here,” near the old Charlestown Battery. Coburn (1912), p. 24: “near the old battery at Gage’s Wharf, not far from No. 85 of the present Water St., near City Square.”",
    src:"https://www.hmdb.org/m.asp?m=191888", srcName:"HMdb 191888 (Boston NHP)"},
@@ -41,17 +44,23 @@ const places = [
 ];
 const map = L.map('map');
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap contributors'}).addTo(map);
-const list=document.getElementById('list'); const pts=[];
+const list=document.getElementById('list'); const pts=[]; const closePts=[];
 places.forEach(p=>{
   const g=`https://www.google.com/maps?q=${p.lat},${p.lon}`;
   const icon=L.divIcon({className:'',html:`<span class="num">${p.n}</span>`,iconSize:[26,26],iconAnchor:[13,13]});
-  L.marker([p.lat,p.lon],{icon,title:p.name}).addTo(map)
+  L.marker([p.lat,p.lon],{icon,title:p.name,zIndexOffset: p.group==="close" ? 500 : 0}).addTo(map)
    .bindPopup(`<strong>${p.n}. ${p.name}</strong><br>${p.note}<br><a href="${g}" target="_blank" rel="noopener">Google Maps</a> · Source: <a href="${p.src}" target="_blank" rel="noopener">${p.srcName}</a>${p.extra?'<br>Find a Grave: '+p.extra:''}`);
-  pts.push([p.lat,p.lon]);
+  const ll=[p.lat,p.lon];
+  pts.push(ll);
+  if(p.group==="close") closePts.push(ll);
   const li=document.createElement('li');
   li.innerHTML=`${p.name}: <a href="${g}" target="_blank" rel="noopener">Google Maps</a> · <a href="${p.src}" target="_blank" rel="noopener">${p.srcName}</a>`;
   list.appendChild(li);
 });
-map.fitBounds(pts,{padding:[30,30]});
+function zoomClose(){ map.fitBounds(closePts,{padding:[50,50],maxZoom:18}); }
+function zoomAll(){ map.fitBounds(pts,{padding:[30,30]}); }
+zoomClose();
+document.getElementById('zoom-close').addEventListener('click', e=>{ e.preventDefault(); zoomClose(); });
+document.getElementById('zoom-all').addEventListener('click', e=>{ e.preventDefault(); zoomAll(); });
 </script>
 </body></html>
