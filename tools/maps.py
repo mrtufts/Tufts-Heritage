@@ -11,7 +11,7 @@ IMAGES.update({
 TA_FIG = {
  "peter-tufts-house-medford.jpg": "The house of the first Peter Tufts and Capt. Peter Tufts (Medford Historical Register XVIII, pp. 60&ndash;64).",
  "cradock-house-medford.jpg": "This is the Peter Tufts House under its older, mistaken name (Medford Historical Register XVIII, p. 64).",
- "peter-oliver-tufts-house-somerville.jpg": "Farm of John Tufts (b. 1755) and later of Oliver Tufts (Booth, <em>Historic Leaves</em> vol. 1, pp. 23&ndash;24).",
+ "peter-oliver-tufts-house-somerville.jpg": 'Farm of <a href="{P}profiles/john-tufts-53-3.html">John Tufts (b. 1754)</a> and later of Oliver Tufts (Booth, <em>Historic Leaves</em> vol. 1, pp. 23&ndash;24).',
  "old-powder-house-somerville.jpg": "Peter Tufts Jr. and Daniel Tufts lived opposite it (Wild, pp. 50, 52); his son Peter was its keeper (Booth, p. 23).",
  "royall-house-1920.jpg": "Peter Tufts (b. 1753) settled early on &ldquo;the Royal farm in Medford&rdquo; (Booth, <em>Historic Leaves</em> vol. 1, p. 22).",
  "royall-house-east-facade.jpg": "Peter Tufts (b. 1753) settled early on &ldquo;the Royal farm in Medford&rdquo; (Booth, p. 22).",
@@ -66,8 +66,8 @@ MAPS_HTML = f'''<section id="maps"><h2>Maps</h2>
 {Q("Many remember the old house near the westerly corner of Central street and Broadway, before its removal to Lowell street.", BOOTH + f', p. 21. <a href="{BOOTH_URL}7">Text (Perseus)</a>')}
 <p>Booth (p. 24) says Joseph Tufts, born 1760, inherited this homestead and lived in it until 1819, and that his son Edmund later hung the sign &ldquo;Edmund Tufts, Printer&rdquo; on the old house. See also <a href="#winter-hill">Winter Hill</a>.</p>
 <h3>Peter and Oliver Tufts House, Somerville (78 Sycamore Street)</h3>
-{TA("Farm of John Tufts (b. 1755), set up by his father Peter of Winter Hill during the Revolution; later Oliver Tufts&rsquo;s farm; Gen. Charles Lee&rsquo;s headquarters.", BOOTH + f', p. 23&ndash;24. <a href="{BOOTH_URL}7">Perseus</a>')}
-{Q("During the Revolution, his father established him on the farm the house of which is now rented by the Somerville Historical society.", BOOTH + f', p. 23, on John Tufts (b. 1755), son of Peter of Winter Hill. <a href="{BOOTH_URL}7">Text (Perseus)</a>')}
+{TA('Farm of <a href="{P}profiles/john-tufts-53-3.html">John Tufts (b. 1754)</a>, set up by his father Peter of Winter Hill during the Revolution; later Oliver Tufts&rsquo;s farm; Gen. Charles Lee&rsquo;s headquarters.', BOOTH + f', p. 23&ndash;24. <a href="{BOOTH_URL}7">Perseus</a>')}
+{Q("During the Revolution, his father established him on the farm the house of which is now rented by the Somerville Historical society.", BOOTH + f', p. 23, on <a href="{{P}}profiles/john-tufts-53-3.html">John Tufts (b. 1754)</a>, son of Peter of Winter Hill. <a href="{BOOTH_URL}7">Text (Perseus)</a>')}
 <p>Booth calls it &ldquo;the headquarters of General Lee&rdquo; and says Oliver Tufts farmed there until his death in 1883 (pp. 23&ndash;24). The house was moved a short distance from its first site and is listed on the National Register (1989). Measured drawings: <a href="https://www.loc.gov/item/ma0809/">Historic American Buildings Survey, MA-809 (Library of Congress)</a>.</p>
 <h3>Timothy Tufts house, Elm Street, Somerville</h3>
 {TA("Farm and house of Timothy Tufts, Esq. (b. 1735), selectman and justice of the peace, received from his father Peter of Milk Row.", BOOTH + f', p. 25. <a href="{BOOTH_URL}7">Perseus</a>')}
