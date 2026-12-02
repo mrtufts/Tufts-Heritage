@@ -48,13 +48,35 @@ def media_url(rel, pre=""):
         return pre + rel
     return pre + rel
 
+
+def _rw_icon_ver():
+    h = _bp_hl.sha1()
+    for rel in ("assets/icons/musket.svg", "assets/icons/pistol.svg"):
+        try:
+            h.update(open(rel, "rb").read())
+        except OSError:
+            pass
+    return h.hexdigest()[:8]
+
+_ICON_SRC_RE = re.compile(
+    r'(?P<pre>(?:src|href)=")'
+    r'(?P<url>(?:https?://[^"/]+/|(?:\.\./)*)assets/icons/(?:musket|pistol)\.svg)'
+    r'(?:\?v=[a-f0-9]+)?'
+    r'(?P<post>")'
+)
+
+def bust_rw_icon_urls(text, ver=None):
+    """Append a short content hash so browsers pick up new musket/pistol icons."""
+    ver = ver or _rw_icon_ver()
+    return _ICON_SRC_RE.sub(lambda m: f'{m.group("pre")}{m.group("url")}?v={ver}{m.group("post")}', text)
+
 def rewrite_media_html(text):
-    if not _AB_ABS:
-        return text
-    base = ASSET_BASE_URL.rstrip("/")
-    def repl(m):
-        return f'{m.group("attr")}="{base}/{m.group("path")}"'
-    return _AB_MEDIA_RE.sub(repl, text)
+    if _AB_ABS:
+        base = ASSET_BASE_URL.rstrip("/")
+        def repl(m):
+            return f'{m.group("attr")}="{base}/{m.group("path")}"'
+        text = _AB_MEDIA_RE.sub(repl, text)
+    return bust_rw_icon_urls(text)
 
 def write_storage_manifest():
     root = _ab_Path(".")

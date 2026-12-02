@@ -12,16 +12,23 @@ function displayName(x) {
 }
 
 // Tufts Lineage & Legacy site script. Asset paths are built from ASSET_BASE_URL (config.js).
+var RW_ICON_VER = "3f7400be";
 function assetUrl(path) {
   var base = ASSET_BASE_URL.replace(/\/$/, "");
   path = String(path || "").replace(/^\//, "");
+  var url;
   if (/^https?:\/\//i.test(base)) {
     if (path.indexOf("assets/") !== 0 && path.indexOf("sources/") !== 0) {
       path = "assets/" + path;
     }
-    return base + "/" + path;
+    url = base + "/" + path;
+  } else {
+    url = base + "/" + path;
   }
-  return base + "/" + path;
+  if (/(?:^|\/)icons\/(musket|pistol)\.svg$/.test(path)) {
+    url += (url.indexOf("?") === -1 ? "?" : "&") + "v=" + RW_ICON_VER;
+  }
+  return url;
 }
 document.addEventListener("DOMContentLoaded", function () {
   var y = document.getElementById("year");
