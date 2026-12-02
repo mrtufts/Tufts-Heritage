@@ -8,7 +8,8 @@
     "line": "Peter Tufts of Winter Hill",
     "town": "Medford",
     "profile": "profiles/peter-tufts-jr.html",
-    "rw": "pistol"
+    "rw": "pistol",
+    "new": true
   },
   {
     "name": "Dr. Cotton Tufts (1732&ndash;1815)",
@@ -25,7 +26,7 @@
     "name": "Zachariah Tufts",
     "slug": "zachariah-tufts",
     "born": "",
-    "died": "",
+    "died": "1828",
     "era": "The Revolution",
     "line": "Undetermined",
     "town": "Woburn",
