@@ -244,3 +244,32 @@ figure.hvideo{max-width:100%;}
 .fig-pair>figure{flex:1 1 280px;min-width:0;max-width:100%;margin:0;}
 .fig-pair figure.hvideo video{max-width:100%;}
 @media (max-width:640px){.fig-pair{flex-direction:column}.fig-pair>figure{flex-basis:auto;width:100%}}
+
+
+/* Visually hidden text for screen readers */
+.visually-hidden{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+  overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;
+}
+
+/* Optional era-span bar (opt-in per profile via era_span in the data meta) */
+.era-span{
+  display:flex;align-items:center;justify-content:center;gap:.4rem;
+  max-width:16.5rem;margin:.45rem auto 0;padding:0 .25rem;
+}
+.era-span-year{
+  font-family:"Cinzel",Georgia,serif;font-size:.62rem;letter-spacing:.08em;
+  color:rgba(243,231,201,.82);line-height:1;flex:0 0 auto;
+}
+.era-span-year:first-of-type{text-align:right}
+.era-span-year:last-of-type{text-align:left}
+.era-span-track{
+  position:relative;flex:1 1 auto;height:4px;border-radius:2px;
+  background:linear-gradient(90deg,#2a4a6e 0%,#5e6b78 52%,#8b9096 100%);
+  box-shadow:0 0 0 1px rgba(201,162,74,.3);
+}
+.era-span-war{
+  position:absolute;top:-2px;height:8px;border-radius:1px;
+  background:rgba(201,162,74,.55);
+  box-shadow:inset 0 0 0 1px rgba(201,162,74,.4);
+}

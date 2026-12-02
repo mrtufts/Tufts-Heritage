@@ -13,6 +13,42 @@ DP_PEOPLE_TEXT = open("data/people.json").read()
 DP_PEOPLE = json.loads(DP_PEOPLE_TEXT)
 DP_FLAGGED = set(json.load(open("data/review-flagged.json")))
 
+
+def era_span_html(meta):
+    """Thin lifespan bar for the profile header. Renders only when meta includes era_span."""
+    es = meta.get("era_span") if meta else None
+    if not isinstance(es, dict) or "born" not in es or "died" not in es:
+        return ""
+    try:
+        born = int(es["born"])
+        died = int(es["died"])
+    except (TypeError, ValueError):
+        return ""
+    span = died - born
+    if span <= 0:
+        return ""
+    war_start = int(es.get("war_start", 1775))
+    war_end = int(es.get("war_end", 1783))
+    ws = max(born, min(died, war_start))
+    we = max(born, min(died, war_end))
+    if we > ws:
+        left = (ws - born) / span * 100
+        width = (we - ws) / span * 100
+        war = f'<span class="era-span-war" style="left:{left:.2f}%;width:{width:.2f}%"></span>'
+        label = f"Lived {born} to {died}. Revolutionary War years {war_start} to {war_end} marked."
+    else:
+        war = ""
+        label = f"Lived {born} to {died}."
+    return (
+        f'<div class="era-span" role="img" aria-label="{label}">'
+        f'<span class="visually-hidden">{label}</span>'
+        f'<span class="era-span-year" aria-hidden="true">{born}</span>'
+        f'<span class="era-span-track" aria-hidden="true">{war}</span>'
+        f'<span class="era-span-year" aria-hidden="true">{died}</span>'
+        f'</div>'
+    )
+
+
 def dp_meta(slug):
     first = open(f"{DP_PROFILES}/{slug}.html").readline()
     m = re.match(r"<!--meta (.*) -->", first)
@@ -78,6 +114,13 @@ def dp_apply_main():
             h = h.replace('<span class="review-flag" title="Flagged for review" aria-hidden="true"></span>', "", 1)
             if path[9:-5] in DP_FLAGGED or path in SN_FLAGGED or not re.search(r"<img(?![^>]*rw-icon)", h[h.find("<main>"):]):
                 h = re.sub(r"(<header[^>]*>.*?</h1>)", r'\1<span class="review-flag" title="Flagged for review" aria-hidden="true"></span>', h, count=1, flags=re.S)
+
+        # Optional era-span bar, only when the profile meta opts in.
+        h = re.sub(r'\s*<div class="era-span"[^>]*>.*?</div>(?=\s*</header>)', '', h, count=1, flags=re.S)
+        _bar = era_span_html(m if path.startswith("profiles/") else None)
+        if _bar:
+            h = re.sub(r'(</header>)', '\n  ' + _bar + r'\n</header>', h, count=1)
+
         open(path, "w").write(rewrite_media_html(RW_apply(h, pre, path))); n += 1
     print("data_pages:", n, "pages from data")
 
