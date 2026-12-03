@@ -1907,5 +1907,17 @@
     "town": "Malden, Mass.",
     "profile": "profiles/david-tufts-1753.html",
     "new": true
+  },
+  {
+    "name": "John Brooks (1752&ndash;1825)",
+    "slug": "john-brooks",
+    "born": "1752",
+    "died": "1825",
+    "era": "The Revolution",
+    "line": "of Medford; apprentice of Dr. Simon Tufts",
+    "town": "Medford",
+    "profile": "profiles/john-brooks.html",
+    "rw": "musket",
+    "new": true
   }
 ]
