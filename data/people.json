@@ -25,13 +25,14 @@
   {
     "name": "Zachariah Tufts",
     "slug": "zachariah-tufts",
-    "born": "",
+    "born": "1759",
     "died": "1828",
     "era": "The Revolution",
-    "line": "Undetermined",
-    "town": "Woburn",
+    "line": "Son of William Tufts Jr. and Katherine (Tufts) Tufts; Morgan\u2019s riflemen; Keene, N.H., pensioner",
+    "town": "Medford and Woburn, Mass.; Keene, N.H.",
     "profile": "profiles/zachariah-tufts.html",
-    "rw": "musket"
+    "rw": "musket",
+    "new": true
   },
   {
     "name": "William Tufts (several men)",
@@ -1037,8 +1038,7 @@
     "era": "Colonial",
     "line": "Harvard 1732; Cambridge School, Hopkins legacy, 1727",
     "town": "Cambridge; Medford, Mass.",
-    "profile": "profiles/thomas-tufts-hc1732.html",
-    "new": true
+    "profile": "profiles/thomas-tufts-hc1732.html"
   },
   {
     "name": "Jonathan Tufts of Plymouth (c. 1747&ndash;1821)",
@@ -1429,9 +1429,29 @@
     "born": "1734",
     "died": "",
     "era": "The Revolution",
-    "line": "Daughter of Lieut. William Tufts; wife of William Tufts Jr., the Medford mariner; mother of Ebenezer, Eliakim, and William (d. 1777)",
+    "line": "Daughter of Lieut. William Tufts; wife of William Tufts Jr. (1727\u20131771), the Medford mariner; mother of Eunice, Zachariah, Ebenezer, William (d. 1777) and Eliakim",
     "town": "Medford, Mass.",
     "profile": "profiles/katherine-tufts-1734.html"
+  },
+  {
+    "name": "William Tufts Jr. (1727&ndash;1771)",
+    "slug": "william-tufts-37-1",
+    "born": "1727",
+    "died": "1771",
+    "era": "Colonial",
+    "line": "Son of John and Sarah Tufts; Medford mariner; Louisbourg, 1745; husband of Katherine (Tufts) Tufts",
+    "town": "Medford, Mass.",
+    "profile": "profiles/william-tufts-37-1.html"
+  },
+  {
+    "name": "Eunice (Tufts) Trask (b. 1755)",
+    "slug": "eunice-tufts-trask",
+    "born": "1755",
+    "died": "",
+    "era": "The Revolution",
+    "line": "Daughter of William Tufts Jr. and Katherine (Tufts) Tufts; wife of Joseph Trask",
+    "town": "Medford, Mass.",
+    "profile": "profiles/eunice-tufts-trask.html"
   },
   {
     "name": "Rowland Cotton Tufts (1763&ndash;1768)",
@@ -1928,7 +1948,6 @@
     "line": "of Medford; apprentice of Dr. Simon Tufts",
     "town": "Medford",
     "profile": "profiles/john-brooks.html",
-    "rw": "musket",
-    "new": true
+    "rw": "musket"
   }
 ]
