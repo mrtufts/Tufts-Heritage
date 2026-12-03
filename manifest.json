@@ -911,6 +911,30 @@
       "license": "Public domain",
       "source": "https://www.loc.gov/pictures/item/2001696987/",
       "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/benedict-arnold-hart-1776.jpg"
+    },
+    "cotton-tufts-warren-1774-07-22.jpg": {
+      "path": "assets/images/letters/cotton-tufts-warren-1774-07-22.jpg",
+      "title": "Letter from Dr. Cotton Tufts to Dr. Joseph Warren, 22 July 1774 (plate 1)",
+      "creator": "Cotton Tufts",
+      "credit": "Courtesy of the Boston Medical Library; reproduced in Publications of the Colonial Society of Massachusetts, vol. 57",
+      "source": "https://www.colonialsociety.org/node/1200#fig05",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/letters/cotton-tufts-warren-1774-07-22.jpg"
+    },
+    "cotton-tufts-warren-1774-07-22-2.jpg": {
+      "path": "assets/images/letters/cotton-tufts-warren-1774-07-22-2.jpg",
+      "title": "Letter from Dr. Cotton Tufts to Dr. Joseph Warren, 22 July 1774 (plate 2)",
+      "creator": "Cotton Tufts",
+      "credit": "Courtesy of the Boston Medical Library; reproduced in Publications of the Colonial Society of Massachusetts, vol. 57",
+      "source": "https://www.colonialsociety.org/node/1200#fig05",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/letters/cotton-tufts-warren-1774-07-22-2.jpg"
+    },
+    "cotton-tufts-to-son-1776.jpg": {
+      "path": "assets/images/letters/cotton-tufts-to-son-1776.jpg",
+      "title": "Letter from Dr. Cotton Tufts in Weymouth to his son Cotton, 1776",
+      "creator": "Cotton Tufts",
+      "credit": "Courtesy of the Boston Medical Library; reproduced in Publications of the Colonial Society of Massachusetts, vol. 57",
+      "source": "https://www.colonialsociety.org/node/1205#fig24",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/letters/cotton-tufts-to-son-1776.jpg"
     }
   },
   "base": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev",
@@ -940,6 +964,7 @@
     "assets/images/arms-blacksmiths-company.png": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/arms-blacksmiths-company.png",
     "assets/images/bancroft-letter-to-mr-tufts-1903-11-03.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/bancroft-letter-to-mr-tufts-1903-11-03.jpg",
     "assets/images/battle-of-rhode-island-1779.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/battle-of-rhode-island-1779.jpg",
+    "assets/images/benedict-arnold-hart-1776.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/benedict-arnold-hart-1776.jpg",
     "assets/images/burgoyne-reynolds.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/burgoyne-reynolds.jpg",
     "assets/images/burning-of-charlestown-1775.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/burning-of-charlestown-1775.jpg",
     "assets/images/cape-town-samuel-davis.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/cape-town-samuel-davis.jpg",
@@ -1054,6 +1079,9 @@
     "assets/images/john-hancock-to-cotton-tufts-1788.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/john-hancock-to-cotton-tufts-1788.jpg",
     "assets/images/john-m-tufts-rolltop-desks-letterhead-1892.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/john-m-tufts-rolltop-desks-letterhead-1892.jpg",
     "assets/images/lee-nh-town-hall.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/lee-nh-town-hall.jpg",
+    "assets/images/letters/cotton-tufts-to-son-1776.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/letters/cotton-tufts-to-son-1776.jpg",
+    "assets/images/letters/cotton-tufts-warren-1774-07-22-2.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/letters/cotton-tufts-warren-1774-07-22-2.jpg",
+    "assets/images/letters/cotton-tufts-warren-1774-07-22.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/letters/cotton-tufts-warren-1774-07-22.jpg",
     "assets/images/lexington-battle-green.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/lexington-battle-green.jpg",
     "assets/images/littleton-sarah-tufts-whitcomb-p503-clip.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/littleton-sarah-tufts-whitcomb-p503-clip.jpg",
     "assets/images/malden-revolution-tablet-shannon-tufts.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/malden-revolution-tablet-shannon-tufts.jpg",
@@ -1129,7 +1157,9 @@
     "assets/images/samuel-tufts-indenture-1766.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/samuel-tufts-indenture-1766.jpg",
     "assets/images/samuel-tufts-newburyport-1766-back.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/samuel-tufts-newburyport-1766-back.jpg",
     "assets/images/samuel-tufts-newburyport-1766-front.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/samuel-tufts-newburyport-1766-front.jpg",
+    "assets/images/saratoga-battle-monument-c1901.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/saratoga-battle-monument-c1901.jpg",
     "assets/images/saratoga-freemans-farm.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/saratoga-freemans-farm.jpg",
+    "assets/images/saratoga-wilkinson-plan-1777.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/saratoga-wilkinson-plan-1777.jpg",
     "assets/images/shannon-tufts.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/shannon-tufts.jpg",
     "assets/images/shannon-tufts.mp4": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/shannon-tufts.mp4",
     "assets/images/siege-of-boston-1775-map.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/siege-of-boston-1775-map.jpg",
@@ -1185,9 +1215,6 @@
     "sources/images/wild-medford-in-revolution-p53.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/sources/images/wild-medford-in-revolution-p53.jpg",
     "sources/images/wild-medford-in-revolution-p62.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/sources/images/wild-medford-in-revolution-p62.jpg",
     "sources/images/wyman-v2-p964.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/sources/images/wyman-v2-p964.jpg",
-    "sources/images/wyman-v2-p965.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/sources/images/wyman-v2-p965.jpg",
-    "assets/images/saratoga-wilkinson-plan-1777.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/saratoga-wilkinson-plan-1777.jpg",
-    "assets/images/saratoga-battle-monument-c1901.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/saratoga-battle-monument-c1901.jpg",
-    "assets/images/benedict-arnold-hart-1776.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/benedict-arnold-hart-1776.jpg"
+    "sources/images/wyman-v2-p965.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/sources/images/wyman-v2-p965.jpg"
   }
 }

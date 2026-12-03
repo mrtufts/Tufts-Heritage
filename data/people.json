@@ -1030,6 +1030,17 @@
     "profile": "profiles/thomas-tufts-hc1701.html"
   },
   {
+    "name": "Thomas Tufts (Harvard 1732)",
+    "slug": "thomas-tufts-hc1732",
+    "born": "",
+    "died": "",
+    "era": "Colonial",
+    "line": "Harvard 1732; Cambridge School, Hopkins legacy, 1727",
+    "town": "Cambridge; Medford, Mass.",
+    "profile": "profiles/thomas-tufts-hc1732.html",
+    "new": true
+  },
+  {
     "name": "Jonathan Tufts of Plymouth (c. 1747&ndash;1821)",
     "slug": "jonathan-tufts-plymouth",
     "born": "1747",
