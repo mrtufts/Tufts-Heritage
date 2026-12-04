@@ -967,7 +967,8 @@
     "line": "Son of William and <a href=\"{P}profiles/katherine-tufts-1734.html\">Catherine (Tufts) Tufts</a>; killed in service, 1777",
     "town": "Medford, Mass.",
     "profile": "profiles/william-tufts-1777.html",
-    "rw": "musket"
+    "rw": "musket",
+    "new": true
   },
   {
     "name": "Joseph Tufts Jr. (1755&ndash;1840)",
@@ -1431,7 +1432,8 @@
     "era": "The Revolution",
     "line": "Daughter of Lieut. William Tufts; wife of William Tufts Jr. (1727\u20131771), the Medford mariner; mother of Eunice, Zachariah, Ebenezer, William (d. 1777) and Eliakim",
     "town": "Medford, Mass.",
-    "profile": "profiles/katherine-tufts-1734.html"
+    "profile": "profiles/katherine-tufts-1734.html",
+    "new": true
   },
   {
     "name": "William Tufts Jr. (1727&ndash;1771)",
@@ -1441,7 +1443,8 @@
     "era": "Colonial",
     "line": "Son of John and Sarah Tufts; Medford mariner; Louisbourg, 1745; husband of Katherine (Tufts) Tufts",
     "town": "Medford, Mass.",
-    "profile": "profiles/william-tufts-37-1.html"
+    "profile": "profiles/william-tufts-37-1.html",
+    "new": true
   },
   {
     "name": "Eunice (Tufts) Trask (b. 1755)",
@@ -1451,7 +1454,8 @@
     "era": "The Revolution",
     "line": "Daughter of William Tufts Jr. and Katherine (Tufts) Tufts; wife of Joseph Trask",
     "town": "Medford, Mass.",
-    "profile": "profiles/eunice-tufts-trask.html"
+    "profile": "profiles/eunice-tufts-trask.html",
+    "new": true
   },
   {
     "name": "Rowland Cotton Tufts (1763&ndash;1768)",
@@ -1949,5 +1953,25 @@
     "town": "Medford",
     "profile": "profiles/john-brooks.html",
     "rw": "musket"
+  },
+  {
+    "name": "John Tufts (1705/6&ndash;1761)",
+    "slug": "john-tufts-13-2",
+    "born": "1706",
+    "died": "1761",
+    "era": "Colonial",
+    "line": "Medford mariner; father of William Tufts Jr., Ichabod and Barnabas; later of North Yarmouth, Me.",
+    "town": "Charlestown and Medford, Mass.; North Yarmouth, Me.",
+    "profile": "profiles/john-tufts-13-2.html"
+  },
+  {
+    "name": "Sarah (Peirce) Tufts (1709&ndash;1747)",
+    "slug": "sarah-peirce-tufts",
+    "born": "1709",
+    "died": "1747",
+    "era": "Colonial",
+    "line": "Wife of John Tufts (13-2); mother of William Tufts Jr., Ichabod and Barnabas",
+    "town": "Medford, Mass.",
+    "profile": "profiles/sarah-peirce-tufts.html"
   }
 ]
