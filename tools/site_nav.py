@@ -187,10 +187,14 @@ def SN_finalize():
                          + "".join(f'<li><a href="subjects.html#{i}">{l}</a></li>' for i, l in [("soldiers", "Revolutionary Soldiers"), ("events", "Battles &amp; Events"), ("places", "Places"), ("artifacts", "Artifacts &amp; Collections"), ("letters", "Family Letters &amp; Documents"), ("genealogy", "Genealogy &amp; Generations"), ("stories", "Stories &amp; Articles"), ("sources", "Sources")])
                          + "</ul></section>")
                 h = h[:k] + block + h[k:]
+        if add and 'id="people-on-this-page"' in add and 'id="people-on-this-page"' in h:
+            add = ""   # already present from an earlier build (story pages not kept in data/)
         if add:
             b = h.rfind("</main>"); h = h[:b] + add + "\n" + h[b:]
         h, heads = _sn_ensure_ids(h)
-        if len(heads) >= 3:
+        _sn_a, _sn_b = _sn_main(h)
+        _sn_has_toc = _sn_a is not None and 'class="toc"' in h[_sn_a:_sn_b]
+        if len(heads) >= 3 and not _sn_has_toc:
             toc = ('<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol>'
                    + '<li><a href="#top">Top</a></li>' + "".join(f'<li><a href="#{i}">{l}</a></li>' for i, l in heads) + "</ol></details></nav>\n")
             a = h.find("<main>") + 6

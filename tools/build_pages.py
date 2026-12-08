@@ -137,7 +137,17 @@ def apply_new_findings():
             del rec["new"]
             changed = True
     if changed:
-        people_path.write_text(_ab_json.dumps(people, indent=2) + "\n", encoding="utf-8")
+        # Keep the file's existing serialization (indent, ensure_ascii, trailing newline).
+        _raw = people_path.read_text(encoding="utf-8")
+        _indent = 2
+        for _line in _raw.split("\n")[1:3]:
+            _n = len(_line) - len(_line.lstrip(" "))
+            if _n:
+                _indent = _n
+                break
+        _ascii = "\\u" in _raw
+        _nl = "\n" if _raw.endswith("\n") else ""
+        people_path.write_text(_ab_json.dumps(people, indent=_indent, ensure_ascii=_ascii) + _nl, encoding="utf-8")
 
 def rewrite_all_pages():
     for pth in _ab_Path(".").rglob("*.html"):
