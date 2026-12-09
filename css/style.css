@@ -273,3 +273,8 @@ figure.hvideo{max-width:100%;}
   background:rgba(201,162,74,.55);
   box-shadow:inset 0 0 0 1px rgba(201,162,74,.4);
 }
+
+/* Layout safety (Dec 9, 2026): no image or embed may overflow the page; wide tables scroll on small screens */
+main img,main video,main iframe{max-width:100%;height:auto}
+main iframe{border:0}
+@media (max-width:700px){main table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}}

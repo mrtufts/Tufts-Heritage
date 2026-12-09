@@ -10,7 +10,7 @@ people.html            Searchable A-Z index (data/people.json)
 places.html            Winter Hill, Medford & Charlestown, Later Homes
 collections.html       Letters, Artifacts, Photographs
 sources.html           Bibliography, Page Scans (data/sources.json), Research Notes
-profiles/              One HTML page per person (_template.html)
+profiles/              One HTML page per person (template: tools/profile-template.html)
 css/ js/               Stylesheet and scripts (search/filters, scan gallery)
 data/                  people.json, sources.json
 sources/               Quote table (README.md) and page scans (images/)

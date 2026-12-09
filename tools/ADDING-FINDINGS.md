@@ -58,7 +58,7 @@ Open questions, See also, Vital facts. Exactly one Artifacts and portraits secti
   portraits; everything else under Further topics), and a stray "Artifacts" heading is merged into the
   one artifacts section.
 - tools/preservation_check.py fails (exit 1) on any stray h2 or a second artifacts section.
-- profiles/_template.html shows the layout.
+- tools/profile-template.html shows the layout.
 
 ## Preservation check before every push (correct usage)
 `tools/preservation_check.py` compares the profile pages as committed with the freshly built ones. It needs two folders; called with no arguments it only prints usage and exits 2 (that is what happened on the Dec 8, 2026 run).

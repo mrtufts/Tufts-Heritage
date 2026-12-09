@@ -49,10 +49,10 @@ IMAGES.update({
 })
 CREDITS = '<section id="image-credits"><h2>Image Credits</h2><p>Illustrations are public domain or openly licensed, except photographs from The Historical Marker Database (HMdb.org), which are used noncommercially with the attribution its terms require. Each is stored on this site and linked to its source page, which carries the full terms. CC BY-SA images may be reused under the same license.</p><ul>' + "".join(
     f'<li><a href="{{P}}assets/images/{f}">{t}</a>. {who}. {lic}. <a href="{src}">{(v[5]+" page") if len(v)>5 else "Wikimedia Commons file page"}</a></li>' for f, v in IMAGES.items() for (t, cap, who, lic, src) in [v[:5]]) + '</ul></section>'
-N1 = 'Placeholder image: this is NOT the Tufts musket (AHS 1907.11.1). It shows a similar French Model 1763 Charleville flintlock musket (lock detail), Smithsonian National Museum of American History no. 1980.0399.0856, via <a href="' + C1 + '">Wikimedia Commons</a>, public domain.'
-N2 = 'Placeholder image: this is NOT the Tufts musket (AHS 1907.11.3). It shows a similar British &ldquo;Tower&rdquo; Brown Bess India Pattern flintlock musket, Smithsonian National Museum of American History no. AF*NM215, via <a href="' + C2 + '">Wikimedia Commons</a>, public domain.'
+N1 = 'Comparison image: this is NOT the Tufts musket (AHS 1907.11.1). It shows a similar French Model 1763 Charleville flintlock musket (lock detail), Smithsonian National Museum of American History no. 1980.0399.0856, via <a href="' + C1 + '">Wikimedia Commons</a>, public domain.'
+N2 = 'Comparison image: this is NOT the Tufts musket (AHS 1907.11.3). It shows a similar British &ldquo;Tower&rdquo; Brown Bess India Pattern flintlock musket, Smithsonian National Museum of American History no. AF*NM215, via <a href="' + C2 + '">Wikimedia Commons</a>, public domain.'
 def PH(f, note, rec, cat):
-    return (f'<figure class="hfig placeholder"><a href="{{P}}assets/images/{f}"><img src="{{P}}assets/images/{f}" alt="Placeholder: a similar musket, not the Tufts musket" loading="lazy"></a>'
+    return (f'<figure class="hfig placeholder"><a href="{{P}}assets/images/{f}"><img src="{{P}}assets/images/{f}" alt="Comparable example: a similar musket, not the Tufts musket" loading="lazy"></a>'
             f'<figcaption><strong>{note}</strong><br><a href="{AHS}{rec}">View the actual musket (catalog no. {cat}) in the Arlington Historical Society collection</a></figcaption></figure>')
 
 MUSKETS = f'''<section id="muskets"><h2>The Tufts Muskets</h2>

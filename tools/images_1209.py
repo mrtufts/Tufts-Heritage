@@ -1,0 +1,40 @@
+# Added 9 Dec 2026 (media pass). Exec'd from tools/images.py: new IMAGES entries and the pages that show them.
+# Captions say what the picture is; none claims a Tufts man appears in it unless the source says so.
+C = "https://commons.wikimedia.org/wiki/File:"
+IMAGES.update({
+ "bunker-hill-plan-clinton-1775.jpg": ("A Plan of the Battle of Bunker Hill, 1775", "Period map of the fight of 17 June 1775 on the Charlestown peninsula: a pen-and-ink and watercolor plan by Henry Clinton, Library of Congress. Illustrative context for Charlestown and Medford men in the siege lines; it does not name any Tufts soldier.", "Henry Clinton, 1775; Library of Congress (item 83694241)", "Public domain", C+"A_Plan_of_the_Battle_of_Bunker_Hill_LOC_83694241.jpg"),
+ "monmouth-battle-plan-1778.jpg": ("Battle of Monmouth, 28 June 1778 (period plan)", "Manuscript plan in pen-and-ink and watercolor with an index to troop positions, Library of Congress, Geography and Map Division. Illustrative context for the Continental regiments that fought at Monmouth.", "Unknown mapmaker, 1778; Library of Congress (gm71002212)", "Public domain", C+"Battle_of_Monmouth,_June_28,_1778._LOC_gm71002212.jpg"),
+ "yorktown-soldiers-deverger-1781.jpg": ("Soldiers of the American army at Yorktown, 1781", "Watercolor by Jean-Baptiste-Antoine DeVerger, who served at the siege. From left to right it shows a soldier of the First Rhode Island Regiment, a New England militiaman, a frontier rifleman and a French officer. Illustrative of the men who served; it is not a likeness of any Tufts.", "Jean-Baptiste-Antoine DeVerger, 1781 (via the World Digital Library)", "Public domain", C+"Soldiers_at_the_siege_of_Yorktown_(1781),_by_Jean-Baptiste-Antoine_DeVerger.png"),
+ "sacramento-map-1873.jpg": ("Map of the City of Sacramento, 1873", "Period map by J. R. Ray, City Surveyor, 1873. City directories place Albert C. Tufts&rsquo;s drugstore at the southeast corner of Tenth and J Streets from 1879 (see the story). Contextual map only.", "J. R. Ray, City Surveyor, 1873", "Public domain", C+"Map_of_the_City_of_Sacramento_1873.jpg"),
+ "sacramento-levee-railroad-kilburn-c1870.jpg": ("Levee and railroad, Sacramento, about 1870", "Stereograph view of the Sacramento waterfront about 1870, the year the city directory first lists Albert C. Tufts, then a clerk. Illustrative view of the city he worked in; it does not show him.", "Kilburn Brothers, about 1870; New York Public Library Digital Collections", "Public domain", C+"Levee_and_railroad,_Sacramento,_Cal,_by_Kilburn_Brothers.jpg", "Wikimedia Commons (NYPL)"),
+ "concord-retreat-map-nps.jpg": ("The British retreat from Concord, 19 April 1775", "Map of the 18-mile retreat from Concord to Charlestown, showing the major points of conflict and the route of Earl Percy&rsquo;s reinforcements. It places the roads through Lexington, Menotomy (Arlington) and Medford&rsquo;s neighborhood on the day Medford and Malden companies marched.", "National Park Service, Minute Man National Historical Park", "Public domain (U.S. government work)", C+"Concord_Retreat.png"),
+ "bell-rock-cemetery-malden-phelan.jpg": ("Bell Rock Cemetery, Malden, Massachusetts", "Bell Rock Cemetery on the Northern Strand Community Trail, Malden, photographed in 2020. Illustrative view of the old burying ground where Peter Tufts the immigrant lies; the Revolutionary tablet discussed here stands in the adjoining Bell Rock Memorial Park.", "John Phelan, 2020", "CC BY-SA 4.0", C+"Bell_Rock_Cemetery,_Northern_Strand_Community_Trail,_Malden_MA.jpg"),
+ "plan-of-malden-1795-peter-tufts-jr.jpg": ("Plan of Malden, surveyed by Peter Tufts Jr., 1795", "&ldquo;The Plan of Malden, Contains 8826 Acres including Water and Roads, Survey&rsquo;d AD 1795 By Peter Tufts jun.&rdquo; Reproduced, reduced, in Goss&rsquo;s <em>History of Melrose</em> (1902), facing p. 50. It shows the Malden River, Ell Pond, the Reading, Salem, Medford, Charlestown and Chelsea roads, and the town lines.", "Elbridge Henry Goss, <em>The History of Melrose</em> (1902)", "Public domain", "https://archive.org/details/historyofmelrose00goss", "Internet Archive"),
+ "peter-mary-tufts-gravestone-bell-rock-shannon-tufts.jpg": ("Gravestone of Peter and Mary Tufts, Bell Rock Cemetery, Malden", "The carved slate of Peter Tufts the immigrant and his wife Mary, with Shannon Tufts. Inscription: &ldquo;Here lyes the body of Peter Tufts aged 83 years died May 13 1700. Also here lyes y<sup>e</sup> body of Mary Tufts his wife aged 75 years died January 1702/3.&rdquo;", "Photo by Shannon Tufts. Used with permission", "Owner photograph", "{P}assets/images/peter-mary-tufts-gravestone-bell-rock-shannon-tufts.jpg", "Full-size image"),
+ "saratoga-wilkinson-plan-1777.jpg": ("Burgoyne&rsquo;s position at Bemis Heights, with the action of 7 October 1777", "Manuscript plan in pen-and-ink and watercolor by Lt. William Cumberland Wilkinson, 62nd Regiment, showing the British encampment of 20 September and the positions of 7 and 8 October. North is at the bottom.", "William Cumberland Wilkinson, 1777; Library of Congress, Geography and Map Division (gm71000663)", "Public domain", "https://www.loc.gov/item/gm71000663/", "Library of Congress"),
+ "saratoga-battle-monument-c1901.jpg": ("The Saratoga Battle Monument, Schuylerville, New York, about 1901", "The monument stands near the site of Burgoyne&rsquo;s surrender of 17 October 1777. Detroit Publishing Co. photograph, no. 013879.", "Detroit Publishing Co., c. 1901; Library of Congress (2016808894)", "No known restrictions on publication (public domain)", "https://www.loc.gov/pictures/item/2016808894/", "Library of Congress"),
+})
+_NEW = {
+ "stories/albert-c-tufts.html": ["sacramento-map-1873.jpg", "sacramento-levee-railroad-kilburn-c1870.jpg"],
+ "stories/eighth-massachusetts-regiment.html": ["saratoga-freemans-farm.jpg", "trumbull-surrender-burgoyne.jpg", "monmouth-battle-plan-1778.jpg", "west-point-c1780.jpg", "battle-of-rhode-island-1779.jpg"],
+ "stories/malden-revolutionary-tablet.html": ["concord-retreat-map-nps.jpg", "siege-of-boston-1775-map.jpg", "plan-of-malden-1795-peter-tufts-jr.jpg", "bell-rock-cemetery-malden-phelan.jpg", "peter-mary-tufts-gravestone-bell-rock-shannon-tufts.jpg"],
+ "stories/medford-minuteman-memorial.html": ["concord-retreat-map-nps.jpg", "doolittle-battle-of-lexington-1775.jpg", "medford-square-1900.jpg", "medford-1880-birdseye.jpg"],
+ "stories/breymans-redoubt-1777.html": ["saratoga-freemans-farm.jpg", "trumbull-surrender-burgoyne.jpg"],
+ "harvard.html": ["cotton-tufts-greenleaf-1804.jpg"],
+ "profiles/benjamin-tufts.html": ["yorktown-soldiers-deverger-1781.jpg", "siege-of-boston-1775-map.jpg"],
+ "profiles/cato-tufts.html": ["yorktown-soldiers-deverger-1781.jpg", "siege-of-boston-1775-map.jpg"],
+ "profiles/hutchinson-tufts.html": ["yorktown-soldiers-deverger-1781.jpg", "siege-of-boston-1775-map.jpg"],
+ "profiles/nathan-tufts-jr.html": ["yorktown-soldiers-deverger-1781.jpg", "siege-of-boston-1775-map.jpg"],
+ "profiles/ebenezer-tufts-87-4.html": ["siege-of-boston-1775-map.jpg", "yorktown-soldiers-deverger-1781.jpg"],
+ "profiles/eliakim-tufts-87-6.html": ["yorktown-soldiers-deverger-1781.jpg"],
+ "profiles/frederick-tufts-9-7.html": ["mystic-river-medford.jpg", "yorktown-soldiers-deverger-1781.jpg"],
+ "profiles/joseph-tufts-1755.html": ["medford-square-1900.jpg", "siege-of-boston-1775-map.jpg"],
+ "profiles/nathan-tufts-15-7.html": ["medford-square-1900.jpg", "siege-of-boston-1775-map.jpg"],
+ "profiles/samuel-tufts-18-5.html": ["burning-of-charlestown-1775.jpg", "bunker-hill-plan-clinton-1775.jpg"],
+ "profiles/william-tufts-1777.html": ["siege-of-boston-1775-map.jpg", "yorktown-soldiers-deverger-1781.jpg"],
+ "generations/colonial.html": ["bunker-hill-plan-clinton-1775.jpg"],
+ "generations/revolution.html": ["bunker-hill-plan-clinton-1775.jpg", "concord-retreat-map-nps.jpg", "monmouth-battle-plan-1778.jpg", "yorktown-soldiers-deverger-1781.jpg", "saratoga-wilkinson-plan-1777.jpg"],
+}
+for _k, _v in _NEW.items():
+    PAGE_FIGS.setdefault(_k, [])
+    PAGE_FIGS[_k] += [x for x in _v if x not in PAGE_FIGS[_k]]

@@ -18,6 +18,8 @@ def era_span_html(meta):
     """Thin lifespan bar for the profile header. Uses meta era_span when present; otherwise derives
     the birth and death years from the profile's dates line (meta "sub") (Dec 9, 2026)."""
     es = meta.get("era_span") if meta else None
+    if es is False:   # explicit opt-out: no bar (e.g. death year unconfirmed)
+        return ""
     if es is None and meta:
         es = era_span_from_dates(meta.get("sub", ""))
     if not isinstance(es, dict) or "born" not in es or "died" not in es:
