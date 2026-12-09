@@ -15,8 +15,11 @@ DP_FLAGGED = set(json.load(open("data/review-flagged.json")))
 
 
 def era_span_html(meta):
-    """Thin lifespan bar for the profile header. Renders only when meta includes era_span."""
+    """Thin lifespan bar for the profile header. Uses meta era_span when present; otherwise derives
+    the birth and death years from the profile's dates line (meta "sub") (Dec 9, 2026)."""
     es = meta.get("era_span") if meta else None
+    if es is None and meta:
+        es = era_span_from_dates(meta.get("sub", ""))
     if not isinstance(es, dict) or "born" not in es or "died" not in es:
         return ""
     try:
@@ -47,6 +50,59 @@ def era_span_html(meta):
         f'<span class="era-span-year" aria-hidden="true">{died}</span>'
         f'</div>'
     )
+
+
+_ES_DASH = r"\s*(?:&ndash;|&#8211;|&mdash;|\u2013|\u2014|-)\s*"
+_ES_BAD = re.compile(r"\?|\bafter\b|\bbefore\b|\b(?:fl\.|flourished)\b|\bliving\b|\bnot\b|\bpending\b|\balarm\b|\bclass of\b|\bordained\b", re.I)
+_ES_OK_PREFIX = re.compile(r"^(?:\[?\s*)?(?:(?:b\.|bp\.|baptized|born|died|d\.|c\.|ca\.|abt\.?|about)\s*)*", re.I)
+
+
+def _es_year(part):
+    """Year from one side of a dates line, or None when missing, uncertain or ambiguous."""
+    t = part.strip().rstrip("]").strip()
+    if not t or _ES_BAD.search(t):
+        return None
+    if re.search(r"\b(?:after|before|fl\.|flourished|living|not|pending|alarm|class of|ordained)\b", t, re.I):
+        return None
+    # a parenthetical that gives another year (e.g. "(Wild: 1836)") is a conflict: skip
+    if any(re.search(r"\b(?:1[5-9]|20)\d\d\b", x) for x in re.findall(r"\(([^)]*)\)", t)):
+        return None
+    years = re.findall(r"\b(?:1[5-9]|20)\d\d\b", t)
+    if len(years) != 1:
+        return None   # none, or two alternatives joined by "or"
+    y = int(years[0])
+    m = re.search(r"\b" + years[0] + r"/(\d{1,2})\b", t)   # Old Style double date, e.g. 1703/4
+    if m:
+        suf = m.group(1)
+        if suf == str(y + 1)[-len(suf):]:
+            y += 1
+        else:
+            return None
+    # anything left after removing the date itself must be an allowed qualifier (c., about, b., bp. ...)
+    rest = re.sub(r"\b" + years[0] + r"(?:/\d{1,2})?\b", " ", t, count=1)
+    rest = _ES_OK_PREFIX.sub("", rest, count=1)
+    rest = re.sub(r"\b(?:January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sept|Sep|Oct|Nov|Dec)\b\.?", " ", rest, flags=re.I)
+    rest = re.sub(r"\b\d{1,2}\b", " ", rest)
+    rest = re.sub(r"\bor\b", " ", rest)   # day-level "15 or 16 August 1817"; year-level "or" already caught above
+    if rest.strip(" ,.;[]"):
+        return None
+    return y
+
+
+def era_span_from_dates(sub):
+    """Derive {"born": y, "died": y} from a profile dates line such as
+    "January 16, 1703/4 – June 11, 1769 · Charlestown"; None when either year is unknown."""
+    if not sub:
+        return None
+    dates = re.split(r"\s*(?:&middot;|\u00b7)\s*", sub)[0]
+    parts = re.split(_ES_DASH, dates)
+    if len(parts) != 2:
+        return None
+    b, d = _es_year(parts[0]), _es_year(parts[1])
+    if b is None or d is None or d <= b:
+        return None
+    return {"born": b, "died": d}
+
 
 
 def dp_meta(slug):
