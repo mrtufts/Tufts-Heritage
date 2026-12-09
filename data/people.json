@@ -152,7 +152,8 @@
   "era": "Colonial",
   "line": "Tufts Kinsmen family no. 13-1",
   "town": "Medford",
-  "profile": "profiles/james-tufts-13-1.html"
+  "profile": "profiles/james-tufts-13-1.html",
+  "new": true
  },
  {
   "name": "Lydia (Hall) Tufts",
@@ -162,7 +163,8 @@
   "era": "Colonial",
   "line": "Tufts Kinsmen family no. 13-1 (wife)",
   "town": "Medford",
-  "profile": "profiles/lydia-hall-tufts.html"
+  "profile": "profiles/lydia-hall-tufts.html",
+  "new": true
  },
  {
   "name": "James Tufts Jr.",
@@ -197,7 +199,8 @@
   "line": "Tufts Kinsmen family no. 36-8",
   "town": "Medford",
   "profile": "profiles/jonathan-tufts-36-8.html",
-  "rw": "pistol"
+  "rw": "pistol",
+  "new": true
  },
  {
   "name": "Sgt. Isaac Tufts",
@@ -208,7 +211,8 @@
   "line": "Tufts Kinsmen family no. 36-10",
   "town": "Medford",
   "profile": "profiles/isaac-tufts-36-10.html",
-  "rw": "musket"
+  "rw": "musket",
+  "new": true
  },
  {
   "name": "William Tufts Jr. (1736&ndash;1782)",
