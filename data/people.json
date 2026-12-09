@@ -20,7 +20,8 @@
   "line": "Dr. Simon Tufts",
   "town": "Medford; Weymouth, Mass.",
   "profile": "profiles/cotton-tufts.html",
-  "rw": "pistol"
+  "rw": "pistol",
+  "new": true
  },
  {
   "name": "Zachariah Tufts",
@@ -63,7 +64,8 @@
   "line": "Undetermined",
   "town": "Medford; Gloucester (Cape Ann); Topsham, Me.",
   "profile": "profiles/barnabas-tufts.html",
-  "rw": "pistol"
+  "rw": "pistol",
+  "new": true
  },
  {
   "name": "Caleb Tufts",
@@ -143,6 +145,26 @@
   "rw": "musket"
  },
  {
+  "name": "James Tufts Jr., brickmaker",
+  "slug": "james-tufts-13-1",
+  "born": "1704",
+  "died": "1769",
+  "era": "Colonial",
+  "line": "Tufts Kinsmen family no. 13-1",
+  "town": "Medford",
+  "profile": "profiles/james-tufts-13-1.html"
+ },
+ {
+  "name": "Lydia (Hall) Tufts",
+  "slug": "lydia-hall-tufts",
+  "born": "1705",
+  "died": "1753",
+  "era": "Colonial",
+  "line": "Tufts Kinsmen family no. 13-1 (wife)",
+  "town": "Medford",
+  "profile": "profiles/lydia-hall-tufts.html"
+ },
+ {
   "name": "James Tufts Jr.",
   "slug": "james-tufts-jr-36-2",
   "born": "1726",
@@ -151,7 +173,8 @@
   "line": "Tufts Kinsmen family no. 36-2",
   "town": "Medford",
   "profile": "profiles/james-tufts-jr-36-2.html",
-  "rw": "pistol"
+  "rw": "pistol",
+  "new": true
  },
  {
   "name": "Ebenezer Tufts",
@@ -162,7 +185,8 @@
   "line": "Tufts Kinsmen family no. 36-7",
   "town": "Medford",
   "profile": "profiles/ebenezer-tufts-36-7.html",
-  "rw": "pistol"
+  "rw": "pistol",
+  "new": true
  },
  {
   "name": "Jonathan Tufts",
@@ -250,7 +274,8 @@
   "line": "Tufts Kinsmen family no. 41-4",
   "town": "Lancaster; Boston",
   "profile": "profiles/francis-tufts-41-4.html",
-  "rw": "musket"
+  "rw": "musket",
+  "new": true
  },
  {
   "name": "Francis Tufts Jr. (1788&ndash;1866)",
@@ -1079,7 +1104,8 @@
   "era": "The Revolution",
   "line": "Son of John and Sarah (Peirce) Tufts; by tradition killed at Bunker Hill",
   "town": "Medford, Mass.",
-  "profile": "profiles/ichabod-tufts-37-3.html"
+  "profile": "profiles/ichabod-tufts-37-3.html",
+  "new": true
  },
  {
   "name": "Elias Tufts (b. 1751)",
@@ -1111,7 +1137,8 @@
   "line": "Son of James and Tabitha (Binford) Tufts; potter of Medford",
   "town": "Medford, Mass.",
   "profile": "profiles/james-tufts-82-3.html",
-  "rw": "pistol"
+  "rw": "pistol",
+  "new": true
  },
  {
   "name": "Dr. Samuel Tufts of Newburyport (1735&ndash;1799)",
@@ -1962,7 +1989,8 @@
   "era": "Colonial",
   "line": "Medford mariner; father of William Tufts Jr., Ichabod and Barnabas; later of North Yarmouth, Me.",
   "town": "Charlestown and Medford, Mass.; North Yarmouth, Me.",
-  "profile": "profiles/john-tufts-13-2.html"
+  "profile": "profiles/john-tufts-13-2.html",
+  "new": true
  },
  {
   "name": "Sarah (Peirce) Tufts (1709&ndash;1747)",
@@ -1972,7 +2000,8 @@
   "era": "Colonial",
   "line": "Wife of John Tufts (13-2); mother of William Tufts Jr., Ichabod and Barnabas",
   "town": "Medford, Mass.",
-  "profile": "profiles/sarah-peirce-tufts.html"
+  "profile": "profiles/sarah-peirce-tufts.html",
+  "new": true
  },
  {
   "name": "John Tufts, Innkeeper of Boston (1729–1797)",
