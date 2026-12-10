@@ -126,6 +126,7 @@ for _k,_v in {'profiles/francis-tufts-41-4.html': ['granary-burying-ground.jpg',
     PAGE_FIGS[_k] += [x for x in _v if x not in PAGE_FIGS[_k]]
 exec(open("tools/media_crossing.py").read())
 exec(open("tools/images_1209.py").read())
+exec(open("tools/images_1210.py").read())
 CREDITS = '<section id="image-credits"><h2>Image Credits</h2><p>Illustrations are public domain or openly licensed, except photographs from The Historical Marker Database (HMdb.org), which are used noncommercially with the attribution its terms require. Each is stored on this site and linked to its source file page, which carries the full license terms. CC BY-SA images may be reused under the same license.</p><ul>' + "".join(
     f'<li><a href="{{P}}assets/images/{f}">{t}</a>. {who}. {lic}. <a href="{src}">{(v[5]+" page") if len(v)>5 else "Wikimedia Commons file page"}</a></li>' for f, v in IMAGES.items() for (t, cap, who, lic, src) in [v[:5]]) + '</ul></section>'
 def EXTRA(path):
