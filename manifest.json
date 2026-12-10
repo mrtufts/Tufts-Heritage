@@ -1873,6 +1873,38 @@
       "license": "Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:Pinehurst_1901.png",
       "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/pinehurst-1901.png"
+    },
+    "burgoyne-reynolds-c1766.jpg": {
+      "path": "assets/images/burgoyne-reynolds-c1766.jpg",
+      "title": "Lt. Gen. John Burgoyne, by Sir Joshua Reynolds, c. 1766",
+      "creator": "Joshua Reynolds; The Frick Collection",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:General_John_Burgoyne_-_Reynolds_c._1766.jpg",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/burgoyne-reynolds-c1766.jpg"
+    },
+    "gates-stuart-c1794.jpg": {
+      "path": "assets/images/gates-stuart-c1794.jpg",
+      "title": "Maj. Gen. Horatio Gates, by Gilbert Stuart, c. 1793-94",
+      "creator": "Gilbert Stuart",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:HoratioGatesByStuart.jpeg",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gates-stuart-c1794.jpg"
+    },
+    "simon-fraser-balnain-engraving.jpg": {
+      "path": "assets/images/simon-fraser-balnain-engraving.jpg",
+      "title": "Brig. Gen. Simon Fraser of Balnain, engraved portrait",
+      "creator": "Unknown engraver (printed reference work, via Wikimedia Commons)",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Simon_Fraser3.jpg",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/simon-fraser-balnain-engraving.jpg"
+    },
+    "daniel-morgan-peale-c1794.jpg": {
+      "path": "assets/images/daniel-morgan-peale-c1794.jpg",
+      "title": "Col. Daniel Morgan, attributed to Charles Willson Peale, c. 1794",
+      "creator": "Charles Willson Peale (attributed)",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:DanielMorgan.jpeg",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/daniel-morgan-peale-c1794.jpg"
     }
   },
   "base": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev",
@@ -1908,6 +1940,7 @@
     "assets/images/boston-bachmann-1850.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/boston-bachmann-1850.jpg",
     "assets/images/buckman-tavern-lexington.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/buckman-tavern-lexington.jpg",
     "assets/images/bunker-hill-plan-clinton-1775.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/bunker-hill-plan-clinton-1775.jpg",
+    "assets/images/burgoyne-reynolds-c1766.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/burgoyne-reynolds-c1766.jpg",
     "assets/images/burgoyne-reynolds.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/burgoyne-reynolds.jpg",
     "assets/images/burial-hill-plymouth-haines.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/burial-hill-plymouth-haines.jpg",
     "assets/images/burning-of-charlestown-1775.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/burning-of-charlestown-1775.jpg",
@@ -1968,6 +2001,7 @@
     "assets/images/cotton-tufts-greenleaf-1804-crop-face.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/cotton-tufts-greenleaf-1804-crop-face.jpg",
     "assets/images/cotton-tufts-greenleaf-1804.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/cotton-tufts-greenleaf-1804.jpg",
     "assets/images/cradock-house-medford.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/cradock-house-medford.jpg",
+    "assets/images/daniel-morgan-peale-c1794.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/daniel-morgan-peale-c1794.jpg",
     "assets/images/doolittle-battle-of-lexington-1775.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/doolittle-battle-of-lexington-1775.jpg",
     "assets/images/doolittle-engagement-at-concord.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/doolittle-engagement-at-concord.jpg",
     "assets/images/dorchester-heights-monument.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/dorchester-heights-monument.jpg",
@@ -2003,6 +2037,7 @@
     "assets/images/fort-william-henry-plan.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/fort-william-henry-plan.jpg",
     "assets/images/frigate-alliance-1780.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/frigate-alliance-1780.jpg",
     "assets/images/gardner-tufts-cotton-docket-1811.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gardner-tufts-cotton-docket-1811.jpg",
+    "assets/images/gates-stuart-c1794.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gates-stuart-c1794.jpg",
     "assets/images/generic-shield.svg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/generic-shield.svg",
     "assets/images/gershom-cutter-house-medford-turnpike.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gershom-cutter-house-medford-turnpike.jpg",
     "assets/images/granary-burying-ground.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/granary-burying-ground.jpg",
@@ -2122,6 +2157,7 @@
     "assets/images/shannon-tufts.mp4": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/shannon-tufts.mp4",
     "assets/images/siege-of-boston-1775-map.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/siege-of-boston-1775-map.jpg",
     "assets/images/siege-of-louisbourg-1745.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/siege-of-louisbourg-1745.jpg",
+    "assets/images/simon-fraser-balnain-engraving.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/simon-fraser-balnain-engraving.jpg",
     "assets/images/simon-tufts-house-ai-rendition-militia.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/simon-tufts-house-ai-rendition-militia.jpg",
     "assets/images/simon-tufts-house-ai-rendition.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/simon-tufts-house-ai-rendition.jpg",
     "assets/images/simon-turell-tufts-house-medford.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/simon-turell-tufts-house-medford.jpg",
