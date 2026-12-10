@@ -2105,5 +2105,25 @@
   "town": "North Yarmouth and New Gloucester, Me.",
   "profile": "profiles/hannah-tufts-bradbury-38-2.html",
   "new": true
+ },
+ {
+  "name": "Elizabeth (Tufts) Tufts Gates (1751&ndash;1834)",
+  "slug": "elizabeth-tufts-82-1",
+  "born": "1751",
+  "died": "1834",
+  "era": "The Revolution",
+  "line": "Tufts Kinsmen family no. 82-1",
+  "town": "Medford",
+  "profile": "profiles/elizabeth-tufts-82-1.html"
+ },
+ {
+  "name": "Hannah (Tufts) Tufts (1735&ndash;1795)",
+  "slug": "hannah-tufts-36-6",
+  "born": "1735",
+  "died": "1795",
+  "era": "The Revolution",
+  "line": "Tufts Kinsmen family no. 36-6",
+  "town": "Medford",
+  "profile": "profiles/hannah-tufts-36-6.html"
  }
 ]
