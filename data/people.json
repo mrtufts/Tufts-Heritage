@@ -2151,5 +2151,36 @@
   "town": "Menotomy (West Cambridge, now Arlington), Mass.",
   "profile": "profiles/ammi-cutter.html",
   "rw": "pistol"
+ },
+ {
+  "name": "Ammi Cutter Jr. (1755&ndash;1830)",
+  "slug": "ammi-cutter-jr",
+  "born": "1755",
+  "died": "1830",
+  "era": "The Revolution",
+  "line": "Son of Ammi Cutter of Menotomy; private at Dorchester Heights, 1776",
+  "town": "Menotomy, Cambridge and Charlestown, Mass.",
+  "profile": "profiles/ammi-cutter-jr.html",
+  "rw": "pistol"
+ },
+ {
+  "name": "Deacon Ephraim Cutter (1767&ndash;1841)",
+  "slug": "ephraim-cutter",
+  "born": "1767",
+  "died": "1841",
+  "era": "19th Century",
+  "line": "Son of Ammi Cutter; father of Anna Cutter, second wife of Peter Tufts the Surveyor",
+  "town": "Menotomy (West Cambridge, now Arlington), Mass.",
+  "profile": "profiles/ephraim-cutter.html"
+ },
+ {
+  "name": "Anna (Cutter) Benjamin Tufts (1793&ndash;1853)",
+  "slug": "anna-cutter-tufts",
+  "born": "1793",
+  "died": "1853",
+  "era": "19th Century",
+  "line": "Second wife of Peter Tufts the Surveyor; daughter of Deacon Ephraim Cutter",
+  "town": "Menotomy, Charlestown and Cambridge, Mass.",
+  "profile": "profiles/anna-cutter-tufts.html"
  }
 ]
