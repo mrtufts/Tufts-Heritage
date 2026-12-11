@@ -120,7 +120,8 @@
   "line": "Tufts Kinsmen family no. 15-3",
   "town": "Medford",
   "profile": "profiles/samuel-tufts-15-3.html",
-  "rw": "pistol"
+  "rw": "pistol",
+  "new": true
  },
  {
   "name": "Nathan Tufts (1741&ndash;1784)",
@@ -131,7 +132,8 @@
   "line": "Tufts Kinsmen family no. 15-7",
   "town": "Medford",
   "profile": "profiles/nathan-tufts-15-7.html",
-  "rw": "pistol"
+  "rw": "pistol",
+  "new": true
  },
  {
   "name": "Rev. Francis Tufts",
@@ -2114,7 +2116,8 @@
   "era": "The Revolution",
   "line": "Tufts Kinsmen family no. 82-1",
   "town": "Medford",
-  "profile": "profiles/elizabeth-tufts-82-1.html"
+  "profile": "profiles/elizabeth-tufts-82-1.html",
+  "new": true
  },
  {
   "name": "Hannah (Tufts) Tufts (1735&ndash;1795)",
@@ -2124,6 +2127,18 @@
   "era": "The Revolution",
   "line": "Tufts Kinsmen family no. 36-6",
   "town": "Medford",
-  "profile": "profiles/hannah-tufts-36-6.html"
+  "profile": "profiles/hannah-tufts-36-6.html",
+  "new": true
+ },
+ {
+  "name": "Tabitha (Hall) Binford Tufts",
+  "slug": "tabitha-hall-binford-tufts",
+  "born": "1699",
+  "died": "1766",
+  "era": "Colonial",
+  "line": "Second wife of James Tufts Jr. (13-1)",
+  "town": "Medford",
+  "profile": "profiles/tabitha-hall-binford-tufts.html",
+  "new": true
  }
 ]
