@@ -2140,5 +2140,16 @@
   "town": "Medford",
   "profile": "profiles/tabitha-hall-binford-tufts.html",
   "new": true
+ },
+ {
+  "name": "Ammi Cutter (1733&ndash;1795)",
+  "slug": "ammi-cutter",
+  "born": "1733",
+  "died": "1795",
+  "era": "The Revolution",
+  "line": "Grandfather of Anna Cutter, second wife of Peter Tufts the Surveyor; miller and town officer of Menotomy",
+  "town": "Menotomy (West Cambridge, now Arlington), Mass.",
+  "profile": "profiles/ammi-cutter.html",
+  "rw": "pistol"
  }
 ]
