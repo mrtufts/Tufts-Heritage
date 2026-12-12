@@ -217,6 +217,46 @@
   "new": true
  },
  {
+  "name": "Lydia (Tufts) Perry Mixer",
+  "slug": "lydia-tufts-perry-36-1",
+  "born": "1724",
+  "died": "1799",
+  "era": "Colonial",
+  "line": "Tufts Kinsmen family no. 36-1",
+  "town": "Menotomy (Arlington)",
+  "profile": "profiles/lydia-tufts-perry-36-1.html"
+ },
+ {
+  "name": "Gershom Tufts",
+  "slug": "gershom-tufts-36-3",
+  "born": "1728",
+  "died": "1797",
+  "era": "Colonial",
+  "line": "Tufts Kinsmen family no. 36-3",
+  "town": "Medford; Dartmouth, Nova Scotia",
+  "profile": "profiles/gershom-tufts-36-3.html"
+ },
+ {
+  "name": "Elizabeth (Tufts) Teel",
+  "slug": "elizabeth-tufts-teel-36-5",
+  "born": "1733",
+  "died": "1754",
+  "era": "Colonial",
+  "line": "Tufts Kinsmen family no. 36-5",
+  "town": "Medford",
+  "profile": "profiles/elizabeth-tufts-teel-36-5.html"
+ },
+ {
+  "name": "Ruth (Tufts) Binford",
+  "slug": "ruth-tufts-binford-36-9",
+  "born": "1742",
+  "died": "1818",
+  "era": "The Revolution",
+  "line": "Tufts Kinsmen family no. 36-9",
+  "town": "Medford",
+  "profile": "profiles/ruth-tufts-binford-36-9.html"
+ },
+ {
   "name": "William Tufts Jr. (1736&ndash;1782)",
   "slug": "william-tufts-40-2",
   "born": "1736",
