@@ -47,9 +47,7 @@ def era_span_html(meta):
     return (
         f'<div class="era-span" role="img" aria-label="{label}">'
         f'<span class="visually-hidden">{label}</span>'
-        f'<span class="era-span-year" aria-hidden="true">{born}</span>'
         f'<span class="era-span-track" aria-hidden="true">{war}</span>'
-        f'<span class="era-span-year" aria-hidden="true">{died}</span>'
         f'</div>'
     )
 
@@ -105,6 +103,21 @@ def era_span_from_dates(sub):
         return None
     return {"born": b, "died": d}
 
+
+
+_HDR_SEP = re.compile(r"\s*(?:&middot;|\u00b7)\s*")
+
+def header_sub_line(h1, sub):
+    """Profile header sub-line (Dec 12, 2026): when the h1 already carries the life years, as a
+    parenthesised year such as "(1728-1797)" or "(b. 1757)" (a Harvard class year does not count),
+    the sub-line shows only the places, so the dates appear once. Otherwise the sub-line is kept
+    unchanged. Returns the places text, or None when nothing is left to show."""
+    if not any(re.search(r"\b(?:1[5-9]|20)\d\d\b", p) and "harvard" not in p.lower()
+               for p in re.findall(r"\(([^()]*)\)", h1 or "")):
+        return sub
+    parts = re.split(_HDR_SEP, sub or "", maxsplit=1)
+    places = parts[1].strip() if len(parts) == 2 else ""
+    return places or None
 
 
 def dp_meta(slug):
@@ -166,8 +179,13 @@ def dp_apply_main():
                 h = re.sub(r'(<meta (?:name="description"|property="og:description") content=")[^"]*', lambda mo: mo.group(1) + m["desc"], h)
                 h = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda mo: mo.group(1) + m["title"], h)
                 h = re.sub(r'(<div class="kicker">).*?(</div>)', lambda mo: mo.group(1) + m["kicker"] + mo.group(2), h, count=1, flags=re.S)
-                h = re.sub(r'(<header[^>]*>.*?<h1>).*?(</h1>)(.*?\n\s*<div>).*?(</div>)',
-                           lambda mo: mo.group(1) + m["h1"] + mo.group(2) + mo.group(3) + m["sub"] + mo.group(4), h, count=1, flags=re.S)
+                _subline = header_sub_line(m["h1"], m.get("sub", ""))
+                if _subline is None:   # no places to show: drop the sub-line div
+                    h = re.sub(r'(<header[^>]*>.*?<h1>).*?(</h1>)(.*?)\n\s*<div>.*?</div>',
+                               lambda mo: mo.group(1) + m["h1"] + mo.group(2) + mo.group(3), h, count=1, flags=re.S)
+                else:
+                    h = re.sub(r'(<header[^>]*>.*?<h1>).*?(</h1>)(.*?\n\s*<div>).*?(</div>)',
+                               lambda mo: mo.group(1) + m["h1"] + mo.group(2) + mo.group(3) + _subline + mo.group(4), h, count=1, flags=re.S)
         if path.startswith("profiles/"):   # review flag: profile pages with no picture (same rule as site_nav)
             h = h.replace('<span class="review-flag" title="Flagged for review" aria-hidden="true"></span>', "", 1)
             if path[9:-5] in DP_FLAGGED or path in SN_FLAGGED or not re.search(r"<img(?![^>]*rw-icon)", h[h.find("<main>"):]):
