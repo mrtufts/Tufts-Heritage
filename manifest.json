@@ -1905,6 +1905,22 @@
       "license": "Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:DanielMorgan.jpeg",
       "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/daniel-morgan-peale-c1794.jpg"
+    },
+    "tufts-cove-dartmouth-ns-ca1871.jpg": {
+      "path": "assets/images/tufts-cove-dartmouth-ns-ca1871.jpg",
+      "title": "Mi'kmaq people at the Tufts Cove settlement, Dartmouth, Nova Scotia, c. 1871",
+      "creator": "Joseph S. Rogers, c. 1871",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Mi%27kmaq_people_at_Tufts_Cove,_Nova_Scotia,_Canada,_ca._1871.jpg",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/tufts-cove-dartmouth-ns-ca1871.jpg"
+    },
+    "plan-halifax-harbour-dartmouth-1760.jpg": {
+      "path": "assets/images/plan-halifax-harbour-dartmouth-1760.jpg",
+      "title": "A Plan of the Town & Harbour of Halifax in Nova Scotia (1760)",
+      "creator": "Unknown maker; Library of Congress",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:A_plan_of_the_town_%26_harbour_of_Halifax_in_Nova_Scotia._LOC_2017585996.jpg",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/plan-halifax-harbour-dartmouth-1760.jpg"
     }
   },
   "base": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev",
@@ -2216,6 +2232,8 @@
     "sources/images/wild-medford-in-revolution-p53.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/sources/images/wild-medford-in-revolution-p53.jpg",
     "sources/images/wild-medford-in-revolution-p62.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/sources/images/wild-medford-in-revolution-p62.jpg",
     "sources/images/wyman-v2-p964.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/sources/images/wyman-v2-p964.jpg",
-    "sources/images/wyman-v2-p965.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/sources/images/wyman-v2-p965.jpg"
+    "sources/images/wyman-v2-p965.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/sources/images/wyman-v2-p965.jpg",
+    "assets/images/tufts-cove-dartmouth-ns-ca1871.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/tufts-cove-dartmouth-ns-ca1871.jpg",
+    "assets/images/plan-halifax-harbour-dartmouth-1760.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/plan-halifax-harbour-dartmouth-1760.jpg"
   }
 }
