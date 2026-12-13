@@ -2690,5 +2690,35 @@
   "line": "Tufts Kinsmen family no. 112-9",
   "town": "Medford",
   "profile": "profiles/susanna-tufts-112-9.html"
+ },
+ {
+  "name": "John Tufts Jr. of Malden (1764&ndash;1845)",
+  "slug": "john-tufts-jr-59-1",
+  "born": "1764",
+  "died": "1845",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 59-1",
+  "town": "Malden",
+  "profile": "profiles/john-tufts-jr-59-1.html"
+ },
+ {
+  "name": "Asa Tufts of Malden (1766&ndash;1840)",
+  "slug": "asa-tufts-59-2",
+  "born": "1766",
+  "died": "1840",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 59-2",
+  "town": "Malden",
+  "profile": "profiles/asa-tufts-59-2.html"
+ },
+ {
+  "name": "Josiah Tufts of Malden and Farmington (1769&ndash;1842)",
+  "slug": "josiah-tufts-59-3",
+  "born": "1769",
+  "died": "1842",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 59-3",
+  "town": "Malden; Farmington, Maine",
+  "profile": "profiles/josiah-tufts-59-3.html"
  }
 ]
