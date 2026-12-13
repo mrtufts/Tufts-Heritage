@@ -781,6 +781,16 @@
   "profile": "profiles/gorham-tufts-1824.html"
  },
  {
+  "name": "Gorham Tufts (1846&ndash;1930)",
+  "slug": "gorham-tufts-1846",
+  "born": "1846",
+  "died": "1930",
+  "era": "19th Century",
+  "line": "Son of Gorham Tufts and Esther Clark; grandson of Peter Tufts the Surveyor",
+  "town": "New Albany, Indiana",
+  "profile": "profiles/gorham-tufts-1846.html"
+ },
+ {
   "name": "Ann Tufts Richardson (b. 1757)",
   "slug": "ann-tufts-richardson",
   "born": "1757",
