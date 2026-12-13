@@ -1921,6 +1921,30 @@
       "license": "Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:A_plan_of_the_town_%26_harbour_of_Halifax_in_Nova_Scotia._LOC_2017585996.jpg",
       "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/plan-halifax-harbour-dartmouth-1760.jpg"
+    },
+    "gloucester-1836-lane-lithograph.jpg": {
+      "path": "assets/images/gloucester-1836-lane-lithograph.jpg",
+      "title": "View of the Town of Gloucester, Massachusetts (1836)",
+      "creator": "Fitz Henry Lane; Pendleton's Lithography, Boston (Cape Ann Museum); photo Daderot",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:View_of_the_Town_of_Gloucester,_Massachusetts,_by_Fitz_Henry_Lane,_1836,_colored_lithograph_on_paper_by_Pendleton%27s_Lithography,_Boston_-_Cape_Ann_Museum_-_Gloucester,_MA_-_DSC01117.jpg",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gloucester-1836-lane-lithograph.jpg"
+    },
+    "brig-the-guide-binks-1828.jpg": {
+      "path": "assets/images/brig-the-guide-binks-1828.jpg",
+      "title": "The English Brig The Guide entering the River Elbe (1828), comparable example only",
+      "creator": "Thomas A. Binks",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Thomas_A._Binks_-_The_English_Brig_%27The_Guide%27_entering_the_River_Elbe_in_Germany_(1828).jpg",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/brig-the-guide-binks-1828.jpg"
+    },
+    "liverpool-from-the-mersey-wallis-1829.jpg": {
+      "path": "assets/images/liverpool-from-the-mersey-wallis-1829.jpg",
+      "title": "Liverpool, from the Mersey, No. IV (1829)",
+      "creator": "Robert William Wallis; Yale Center for British Art",
+      "license": "CC0",
+      "source": "https://commons.wikimedia.org/wiki/File:Robert_Wallis_-_Liverpool,_from_the_Mersey,_No_IV_-_B1998.14.854_-_Yale_Center_for_British_Art.jpg",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/liverpool-from-the-mersey-wallis-1829.jpg"
     }
   },
   "base": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev",
@@ -1955,6 +1979,7 @@
     "assets/images/bell-rock-cemetery-malden-phelan.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/bell-rock-cemetery-malden-phelan.jpg",
     "assets/images/benedict-arnold-hart-1776.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/benedict-arnold-hart-1776.jpg",
     "assets/images/boston-bachmann-1850.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/boston-bachmann-1850.jpg",
+    "assets/images/brig-the-guide-binks-1828.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/brig-the-guide-binks-1828.jpg",
     "assets/images/buckman-tavern-lexington.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/buckman-tavern-lexington.jpg",
     "assets/images/bunker-hill-plan-clinton-1775.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/bunker-hill-plan-clinton-1775.jpg",
     "assets/images/burgoyne-reynolds-c1766.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/burgoyne-reynolds-c1766.jpg",
@@ -2058,6 +2083,7 @@
     "assets/images/gates-stuart-c1794.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gates-stuart-c1794.jpg",
     "assets/images/generic-shield.svg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/generic-shield.svg",
     "assets/images/gershom-cutter-house-medford-turnpike.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gershom-cutter-house-medford-turnpike.jpg",
+    "assets/images/gloucester-1836-lane-lithograph.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gloucester-1836-lane-lithograph.jpg",
     "assets/images/gorham-fairview-cemetery-new-albany.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gorham-fairview-cemetery-new-albany.jpg",
     "assets/images/gorham-new-albany-ohio-river.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gorham-new-albany-ohio-river.jpg",
     "assets/images/gorham-new-orleans-view-1851.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gorham-new-orleans-view-1851.jpg",
@@ -2088,6 +2114,7 @@
     "assets/images/letters/cotton-tufts-warren-1774-07-22.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/letters/cotton-tufts-warren-1774-07-22.jpg",
     "assets/images/lexington-battle-green.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/lexington-battle-green.jpg",
     "assets/images/littleton-sarah-tufts-whitcomb-p503-clip.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/littleton-sarah-tufts-whitcomb-p503-clip.jpg",
+    "assets/images/liverpool-from-the-mersey-wallis-1829.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/liverpool-from-the-mersey-wallis-1829.jpg",
     "assets/images/lynn-whitefield-1849.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/lynn-whitefield-1849.jpg",
     "assets/images/malden-revolution-tablet-shannon-tufts.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/malden-revolution-tablet-shannon-tufts.jpg",
     "assets/images/map-charlestown-1818-peter-tufts.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/map-charlestown-1818-peter-tufts.jpg",
