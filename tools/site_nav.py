@@ -17,7 +17,7 @@ def _sn_files():
     root = _sn_pl.Path(".")
     out = []
     for pat in ("*.html", "generations/*.html", "profiles/*.html", "stories/*.html"):
-        out += [str(p) for p in sorted(root.glob(pat)) if not p.name.startswith("_")]
+        out += [str(p) for p in sorted(root.glob(pat)) if not p.name.startswith("_") and str(p) not in ("research-tasks.html",)]  # unlinked Research Tasks page
     return out
 
 def _sn_main(h):
