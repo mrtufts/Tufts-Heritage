@@ -68,6 +68,7 @@ table.conflict th,table.conflict td{border:1px solid var(--gold);padding:.4rem .
 .gallery .figs{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.25rem}
 .hfig{box-sizing:border-box;overflow:hidden;width:fit-content;max-width:100%;margin:0;background:var(--parchment,#f3e7c9);border:1px solid #c9a24a;padding:.6rem;box-shadow:0 2px 6px rgba(46,48,52,.25)}
 .hfig img{box-sizing:border-box;display:block;width:auto;max-width:100%;height:auto;border:2px solid #6d1a24}
+.hfig figcaption .rw-icon,figcaption .rw-icon{display:none}
 .hfig figcaption{width:0;min-width:100%;font-size:.92rem;margin-top:.5rem;line-height:1.35}
 .hfig .credit{display:block;font-size:.8rem;color:#2e3034;margin-top:.35rem;font-style:italic}
 

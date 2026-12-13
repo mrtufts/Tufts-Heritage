@@ -35,8 +35,20 @@ def _add_icon_to_anchor(attrs, inner, slug, pre):
         inner = inner + icon
     return f'<a {attrs}>{inner}</a>'
 
+def _rw_caption_spans(html):
+    return [(m.start(), m.end()) for m in re.finditer(r'<figcaption\b.*?</figcaption>', html, re.S | re.I)]
+
+def RW_strip_caption_icons(html):
+    """Service icons belong beside names in running text and headings, never inside a figure caption,
+    where the figure's image CSS would enlarge them. Profile links in captions are kept."""
+    def _strip(m):
+        return re.sub(r'\s*<img\b[^>]*\bclass="rw-icon"[^>]*>', '', m.group(0))
+    return re.sub(r'<figcaption\b.*?</figcaption>', _strip, html, flags=re.S | re.I)
+
 def RW_apply(html, pre, path=None):
-    """Insert icons beside veteran names in profile links, alias links, titles, and plain-name mentions. Idempotent."""
+    """Insert icons beside veteran names in profile links, alias links, titles, and plain-name mentions. Idempotent.
+    Figure captions are left without icons."""
+    html = RW_strip_caption_icons(html)
     def _sub_profile(m):
         attrs, slug, inner = m.group(1), m.group(2), m.group(3)
         out = _add_icon_to_anchor(attrs, inner, slug, pre)
@@ -74,12 +86,14 @@ def RW_apply(html, pre, path=None):
             r'(?:(?:\s|&nbsp;)*\((?:1728)(?:&ndash;|–|-)(?:1791)\))?'
         )
         def _plain(m):
+            if any(a <= m.start() < b for a, b in _rw_caption_spans(html)):
+                return m.group(0)
             after = html[m.end():m.end()+250]
             if re.match(r'(?:\s*</[^>]+>)?\s*<img class="rw-icon"', after):
                 return m.group(0)
             return m.group(0) + icon
         html = name_re.sub(_plain, html)
-    return html
+    return RW_strip_caption_icons(html)
 
 def RW_finalize():
     root = pathlib.Path(".")
