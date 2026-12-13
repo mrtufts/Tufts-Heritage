@@ -224,7 +224,8 @@
   "era": "Colonial",
   "line": "Tufts Kinsmen family no. 36-1",
   "town": "Menotomy (Arlington)",
-  "profile": "profiles/lydia-tufts-perry-36-1.html"
+  "profile": "profiles/lydia-tufts-perry-36-1.html",
+  "new": true
  },
  {
   "name": "Gershom Tufts",
@@ -234,7 +235,8 @@
   "era": "Colonial",
   "line": "Tufts Kinsmen family no. 36-3",
   "town": "Medford; Dartmouth, Nova Scotia",
-  "profile": "profiles/gershom-tufts-36-3.html"
+  "profile": "profiles/gershom-tufts-36-3.html",
+  "new": true
  },
  {
   "name": "Elizabeth (Tufts) Teel",
@@ -244,7 +246,8 @@
   "era": "Colonial",
   "line": "Tufts Kinsmen family no. 36-5",
   "town": "Medford",
-  "profile": "profiles/elizabeth-tufts-teel-36-5.html"
+  "profile": "profiles/elizabeth-tufts-teel-36-5.html",
+  "new": true
  },
  {
   "name": "Ruth (Tufts) Binford",
@@ -254,7 +257,8 @@
   "era": "The Revolution",
   "line": "Tufts Kinsmen family no. 36-9",
   "town": "Medford",
-  "profile": "profiles/ruth-tufts-binford-36-9.html"
+  "profile": "profiles/ruth-tufts-binford-36-9.html",
+  "new": true
  },
  {
   "name": "William Tufts Jr. (1736&ndash;1782)",
@@ -356,6 +360,26 @@
   "rw": "musket"
  },
  {
+  "name": "Hannah (Tufts) Thompson (1757&ndash;1836)",
+  "slug": "hannah-tufts-thompson-44-1",
+  "born": "1757",
+  "died": "1836",
+  "era": "The Revolution",
+  "line": "Tufts Kinsmen family no. 44-1",
+  "town": "Medford",
+  "profile": "profiles/hannah-tufts-thompson-44-1.html"
+ },
+ {
+  "name": "Susanna Tufts (1759&ndash;1852)",
+  "slug": "susanna-tufts-44-2",
+  "born": "1759",
+  "died": "1852",
+  "era": "The Revolution",
+  "line": "Tufts Kinsmen family no. 44-2",
+  "town": "Medford",
+  "profile": "profiles/susanna-tufts-44-2.html"
+ },
+ {
   "name": "Samuel Tufts 3rd (1761&ndash;1803)",
   "slug": "samuel-tufts-44-3",
   "born": "1761",
@@ -365,6 +389,16 @@
   "town": "Medford",
   "profile": "profiles/samuel-tufts-44-3.html",
   "rw": "musket"
+ },
+ {
+  "name": "Gershom Tufts (1767&ndash;1835)",
+  "slug": "gershom-tufts-44-6",
+  "born": "1767",
+  "died": "1835",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 44-6",
+  "town": "Medford; Roxbury",
+  "profile": "profiles/gershom-tufts-44-6.html"
  },
  {
   "name": "John Tufts (of Prospect Hill)",
