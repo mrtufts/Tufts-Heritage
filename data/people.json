@@ -193,7 +193,7 @@
   "new": true
  },
  {
-  "name": "Jonathan Tufts",
+  "name": "Jonathan Tufts (1739&ndash;1784)",
   "slug": "jonathan-tufts-36-8",
   "born": "1739",
   "died": "1784",
@@ -2820,5 +2820,95 @@
   "line": "Tufts Kinsmen family no. 64-10",
   "town": "Malden",
   "profile": "profiles/joseph-warren-tufts-64-10.html"
+ },
+ {
+  "name": "Jonathan Tufts Jr. (1764&ndash;1842)",
+  "slug": "jonathan-tufts-jr-85-1",
+  "born": "1764",
+  "died": "1842",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 85-1",
+  "town": "Medford",
+  "profile": "profiles/jonathan-tufts-jr-85-1.html"
+ },
+ {
+  "name": "Elizabeth (Tufts) Parker (1765&ndash;1817)",
+  "slug": "elizabeth-tufts-parker-85-2",
+  "born": "1765",
+  "died": "1817",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 85-2",
+  "town": "Medford; West Cambridge",
+  "profile": "profiles/elizabeth-tufts-parker-85-2.html"
+ },
+ {
+  "name": "Eleazer Tufts (1767&ndash;1787)",
+  "slug": "eleazer-tufts-85-3",
+  "born": "1767",
+  "died": "1787",
+  "era": "The Revolution",
+  "line": "Tufts Kinsmen family no. 85-3",
+  "town": "Medford",
+  "profile": "profiles/eleazer-tufts-85-3.html"
+ },
+ {
+  "name": "Charles Tufts (1770&ndash;1848)",
+  "slug": "charles-tufts-85-4",
+  "born": "1770",
+  "died": "1848",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 85-4",
+  "town": "Medford",
+  "profile": "profiles/charles-tufts-85-4.html"
+ },
+ {
+  "name": "Simon Tufts, Brickmaker (1772&ndash;1841)",
+  "slug": "simon-tufts-85-5",
+  "born": "1772",
+  "died": "1841",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 85-5",
+  "town": "Medford; Charlestown",
+  "profile": "profiles/simon-tufts-85-5.html"
+ },
+ {
+  "name": "Ammi Tufts, Shoemaker, of Lynn (1773&ndash;1854)",
+  "slug": "ammi-tufts-85-6",
+  "born": "1773",
+  "died": "1854",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 85-6",
+  "town": "Medford; Lynn",
+  "profile": "profiles/ammi-tufts-85-6.html"
+ },
+ {
+  "name": "Ezekiel Tufts (1779&ndash;1781)",
+  "slug": "ezekiel-tufts-85-8",
+  "born": "1779",
+  "died": "1781",
+  "era": "The Revolution",
+  "line": "Tufts Kinsmen family no. 85-8",
+  "town": "Medford",
+  "profile": "profiles/ezekiel-tufts-85-8.html"
+ },
+ {
+  "name": "Ezekiel Tufts (1782&ndash;1782)",
+  "slug": "ezekiel-tufts-85-9",
+  "born": "1782",
+  "died": "1782",
+  "era": "The Revolution",
+  "line": "Tufts Kinsmen family no. 85-9",
+  "town": "Medford",
+  "profile": "profiles/ezekiel-tufts-85-9.html"
+ },
+ {
+  "name": "Amos Tufts (1784&ndash;1785)",
+  "slug": "amos-tufts-85-10",
+  "born": "1784",
+  "died": "1785",
+  "era": "The Revolution",
+  "line": "Tufts Kinsmen family no. 85-10",
+  "town": "Medford",
+  "profile": "profiles/amos-tufts-85-10.html"
  }
 ]
