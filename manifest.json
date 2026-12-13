@@ -1945,6 +1945,14 @@
       "license": "CC0",
       "source": "https://commons.wikimedia.org/wiki/File:Robert_Wallis_-_Liverpool,_from_the_Mersey,_No_IV_-_B1998.14.854_-_Yale_Center_for_British_Art.jpg",
       "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/liverpool-from-the-mersey-wallis-1829.jpg"
+    },
+    "portland-merchants-exchange-1846.jpg": {
+      "path": "assets/images/portland-merchants-exchange-1846.jpg",
+      "title": "Exchange Street and the Merchants' Exchange, Portland, Maine (1846)",
+      "creator": "Unknown daguerreotypist (Maine Historical Society); HABS ME-133 copy photograph, Library of Congress",
+      "license": "No known restrictions",
+      "source": "https://www.loc.gov/pictures/item/me0027.photos.087833p/",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/portland-merchants-exchange-1846.jpg"
     }
   },
   "base": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev",
@@ -2191,6 +2199,7 @@
     "assets/images/placeholder-india-pattern-brown-bess-nmah.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/placeholder-india-pattern-brown-bess-nmah.jpg",
     "assets/images/plan-halifax-harbour-dartmouth-1760.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/plan-halifax-harbour-dartmouth-1760.jpg",
     "assets/images/plan-of-malden-1795-peter-tufts-jr.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/plan-of-malden-1795-peter-tufts-jr.jpg",
+    "assets/images/portland-merchants-exchange-1846.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/portland-merchants-exchange-1846.jpg",
     "assets/images/prospect-hill-monument.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/prospect-hill-monument.jpg",
     "assets/images/royall-house-1920.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/royall-house-1920.jpg",
     "assets/images/royall-house-east-facade.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/royall-house-east-facade.jpg",

@@ -2540,5 +2540,65 @@
   "line": "Tufts Kinsmen family no. 191-6",
   "town": "Medford",
   "profile": "profiles/lucy-tufts-191-6.html"
+ },
+ {
+  "name": "Elizabeth (Tufts) Richardson (1789&ndash;1860)",
+  "slug": "elizabeth-tufts-richardson-110-1",
+  "born": "1789",
+  "died": "1860",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 110-1",
+  "town": "Charlestown; Medford",
+  "profile": "profiles/elizabeth-tufts-richardson-110-1.html"
+ },
+ {
+  "name": "Samuel Tufts (1791&ndash;1876)",
+  "slug": "samuel-tufts-110-2",
+  "born": "1791",
+  "died": "1876",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 110-2",
+  "town": "Charlestown; Wilmington",
+  "profile": "profiles/samuel-tufts-110-2.html"
+ },
+ {
+  "name": "William Tufts (1792&ndash;1793)",
+  "slug": "william-tufts-110-3",
+  "born": "1792",
+  "died": "1793",
+  "era": "18th Century",
+  "line": "Tufts Kinsmen family no. 110-3",
+  "town": "Charlestown",
+  "profile": "profiles/william-tufts-110-3.html"
+ },
+ {
+  "name": "Susan (Tufts) Morrill Eames Morrill (1794&ndash;1880)",
+  "slug": "susan-tufts-morrill-110-4",
+  "born": "1794",
+  "died": "1880",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 110-4",
+  "town": "Charlestown; Wilmington",
+  "profile": "profiles/susan-tufts-morrill-110-4.html"
+ },
+ {
+  "name": "John Tufts (1796&ndash;1804)",
+  "slug": "john-tufts-110-5",
+  "born": "1796",
+  "died": "1804",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 110-5",
+  "town": "Charlestown; Medford",
+  "profile": "profiles/john-tufts-110-5.html"
+ },
+ {
+  "name": "Hannah (Tufts) Stimpson (1799&ndash;1853)",
+  "slug": "hannah-tufts-stimpson-110-6",
+  "born": "1799",
+  "died": "1853",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 110-6",
+  "town": "Charlestown; Gloucester",
+  "profile": "profiles/hannah-tufts-stimpson-110-6.html"
  }
 ]
