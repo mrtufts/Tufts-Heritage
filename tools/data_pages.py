@@ -14,6 +14,19 @@ DP_PEOPLE = json.loads(DP_PEOPLE_TEXT)
 DP_FLAGGED = set(json.load(open("data/review-flagged.json")))
 
 
+def h1_life_years(h1):
+    """(born, died) from a life-years parenthesis in the h1, e.g. "Name (1728–1797)"; None when the h1
+    has no complete pair of years (a Harvard class year, "b. 1757" or "d. 1800" alone do not count)."""
+    t = re.sub(r"<[^>]+>", "", h1 or "")
+    for grp in re.findall(r"\(([^()]*)\)", t):
+        if "harvard" in grp.lower():
+            continue
+        m = re.fullmatch(r"\s*(?:c\.\s*|ca\.\s*)?((?:1[5-9]|20)\d\d)\s*(?:&ndash;|&#8211;|\u2013|\u2014|-)\s*(?:c\.\s*|ca\.\s*)?((?:1[5-9]|20)\d\d)\s*", grp)
+        if m and int(m.group(2)) > int(m.group(1)):
+            return {"born": int(m.group(1)), "died": int(m.group(2))}
+    return None
+
+
 def era_span_html(meta):
     """Thin lifespan bar for the profile header. Uses meta era_span when present; otherwise derives
     the birth and death years from the profile's dates line (meta "sub") (Dec 9, 2026)."""
@@ -21,7 +34,9 @@ def era_span_html(meta):
     if es is False:   # explicit opt-out: no bar (e.g. death year unconfirmed)
         return ""
     if es is None and meta:
-        es = era_span_from_dates(meta.get("sub", ""))
+        # The h1's life years come first, so the bar always agrees with the heading (Old Style double dates
+        # such as 1703/4 print the Kinsmen year in the h1); then the dates line (Dec 13, 2026).
+        es = h1_life_years(meta.get("h1", "")) or era_span_from_dates(meta.get("sub", ""))
     if not isinstance(es, dict) or "born" not in es or "died" not in es:
         return ""
     try:
@@ -116,7 +131,12 @@ def header_sub_line(h1, sub):
                for p in re.findall(r"\(([^()]*)\)", h1 or "")):
         return sub
     parts = re.split(_HDR_SEP, sub or "", maxsplit=1)
-    places = parts[1].strip() if len(parts) == 2 else ""
+    if len(parts) == 2:
+        places = parts[1].strip()
+    elif re.search(r"\b(?:1[5-9]|20)\d\d\b", sub or ""):
+        places = ""                      # a dates-only line: the h1 already has them
+    else:
+        places = (sub or "").strip()     # a places-only line (new profiles): keep it
     return places or None
 
 
@@ -186,12 +206,11 @@ def dp_apply_main():
                 else:
                     h = re.sub(r'(<header[^>]*>.*?<h1>).*?(</h1>)(.*?\n\s*<div>).*?(</div>)',
                                lambda mo: mo.group(1) + m["h1"] + mo.group(2) + mo.group(3) + _subline + mo.group(4), h, count=1, flags=re.S)
-        if path.startswith("profiles/"):   # review flag: profile pages with no picture (same rule as site_nav)
-            h = h.replace('<span class="review-flag" title="Flagged for review" aria-hidden="true"></span>', "", 1)
-            if path[9:-5] in DP_FLAGGED or path in SN_FLAGGED or not re.search(r"<img(?![^>]*rw-icon)", h[h.find("<main>"):]):
-                h = re.sub(r"(<header[^>]*>.*?</h1>)", r'\1<span class="review-flag" title="Flagged for review" aria-hidden="true"></span>', h, count=1, flags=re.S)
+        # The gold "flagged for review" glyph is no longer drawn in any header: it looked like a second
+        # service icon beside the name (Dec 13, 2026). Pages needing review are listed by header_audit.py.
+        h = re.sub(r'<span class="review-flag"[^>]*></span>', "", h)
 
-        # Optional era-span bar, only when the profile meta opts in.
+        # Era-span bar: from meta era_span, else the dates line, else the h1 life years (opt-out: era_span false).
         h = re.sub(r'\s*<div class="era-span"[^>]*>.*?</div>(?=\s*</header>)', '', h, count=1, flags=re.S)
         _bar = era_span_html(m if path.startswith("profiles/") else None)
         if _bar:

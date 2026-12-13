@@ -205,8 +205,7 @@ def SN_finalize():
         h = h.replace('<header class="chainmail">', '<header class="chainmail" id="top">', 1) if 'id="top"' not in h else h
         h = _sn_re.sub(r'(<img\b[^>]*?\balt=")([^"]*<[^"]*)(")', lambda mo: mo.group(1) + _sn_strip(mo.group(2)) + mo.group(3), h)
         if f in SN_FLAGGED or (f.startswith("profiles/") and not _sn_re.search(r"<img(?![^>]*rw-icon)", h[h.find("<main>"):])):
-            if 'class="review-flag"' not in h:
-                h = _sn_re.sub(r"(<header[^>]*>.*?</h1>)", r'\1<span class="review-flag" title="Flagged for review" aria-hidden="true"></span>', h, count=1, flags=_sn_re.S)
+            pass   # the header glyph is retired (Dec 13, 2026); header_audit.py lists pages needing review
             stats["flagged"] = stats.get("flagged", 0) + 1
         h = RW_apply(h, pre, f)
         open(f, "w").write(h)

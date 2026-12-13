@@ -255,3 +255,15 @@ import os
 if os.environ.get("PROFILE_FORMAT", "1") != "0":
     exec(open("tools/profile_format.py").read().split('if __name__ == "__main__":')[0])
     print("profile_format:", format_all("profiles"), "profiles re-ordered")
+
+# Header audit (Dec 13, 2026): every profile header must meet the one standard in tools/header_audit.py.
+# The build fails loudly on any deviation; HEADER_AUDIT=warn prints without failing.
+import subprocess as _ha_sp, sys as _ha_sys
+_ha = _ha_sp.run([_ha_sys.executable, "tools/header_audit.py", "."], capture_output=True, text=True)
+print(_ha.stdout, end="")
+if _ha.returncode != 0:
+    print("!" * 70)
+    print("HEADER AUDIT FAILED: fix the generator or the profile data, not the built HTML")
+    print("!" * 70)
+    if os.environ.get("HEADER_AUDIT", "fail") != "warn":
+        raise SystemExit(1)
