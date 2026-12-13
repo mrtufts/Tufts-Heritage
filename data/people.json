@@ -2910,5 +2910,105 @@
   "line": "Tufts Kinsmen family no. 85-10",
   "town": "Medford",
   "profile": "profiles/amos-tufts-85-10.html"
+ },
+ {
+  "name": "Isaac Tufts, Farmer of Charlestown (1772&ndash;1856)",
+  "slug": "isaac-tufts-54-4",
+  "born": "1772",
+  "died": "1856",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 54-4",
+  "town": "Charlestown (Somerville); Medford",
+  "profile": "profiles/isaac-tufts-54-4.html"
+ },
+ {
+  "name": "Anna (Tufts) Tufts (1776&ndash;1805)",
+  "slug": "anna-tufts-129-3",
+  "born": "1776",
+  "died": "1805",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 129-3",
+  "town": "Medford; Charlestown (Somerville); Cambridge",
+  "profile": "profiles/anna-tufts-129-3.html"
+ },
+ {
+  "name": "Anna (Tufts) Rand (1798&ndash;1881)",
+  "slug": "anna-tufts-rand-137-1",
+  "born": "1798",
+  "died": "1881",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 137-1",
+  "town": "Charlestown (Somerville); Cambridge",
+  "profile": "profiles/anna-tufts-rand-137-1.html"
+ },
+ {
+  "name": "Martha Tufts (1800&ndash;1884)",
+  "slug": "martha-tufts-137-2",
+  "born": "1800",
+  "died": "1884",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 137-2",
+  "town": "Charlestown (Somerville)",
+  "profile": "profiles/martha-tufts-137-2.html"
+ },
+ {
+  "name": "Eleanor Tufts (1802&ndash;1805)",
+  "slug": "eleanor-tufts-137-3",
+  "born": "1802",
+  "died": "1805",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 137-3",
+  "town": "Charlestown (Somerville)",
+  "profile": "profiles/eleanor-tufts-137-3.html"
+ },
+ {
+  "name": "Sally Tufts (1804&ndash;1805)",
+  "slug": "sally-tufts-137-4",
+  "born": "1804",
+  "died": "1805",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 137-4",
+  "town": "Charlestown (Somerville)",
+  "profile": "profiles/sally-tufts-137-4.html"
+ },
+ {
+  "name": "William Tufts, Tea Merchant (b. 1797)",
+  "slug": "william-tufts-66-1",
+  "born": "1797",
+  "died": "",
+  "era": "The Revolution",
+  "line": "Tufts Kinsmen family no. 66-1",
+  "town": "Baltimore, Md.; Cecil County, Md.",
+  "profile": "profiles/william-tufts-66-1.html"
+ },
+ {
+  "name": "Abigail Tufts (b. 1777)",
+  "slug": "abigail-tufts-67-1",
+  "born": "1777",
+  "died": "",
+  "era": "The Revolution",
+  "line": "Tufts Kinsmen family no. 67-1",
+  "town": "Ashford (Eastford), Conn.",
+  "profile": "profiles/abigail-tufts-67-1.html"
+ },
+ {
+  "name": "Sally (Tufts) Bentley (b. 1783)",
+  "slug": "sally-tufts-bentley-67-2",
+  "born": "1783",
+  "died": "",
+  "era": "The Revolution",
+  "line": "Tufts Kinsmen family no. 67-2",
+  "town": "Ashford (Eastford), Conn.; Sand Lake, N.Y.",
+  "profile": "profiles/sally-tufts-bentley-67-2.html"
+ },
+ {
+  "name": "Samuel Tufts, Miller of Malden (1759&ndash;1819)",
+  "slug": "samuel-tufts-43-2",
+  "born": "1759",
+  "died": "1819",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 43-2",
+  "town": "Medford; Malden; Westford",
+  "profile": "profiles/samuel-tufts-43-2.html"
  }
 ]
