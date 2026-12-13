@@ -367,7 +367,8 @@
   "era": "The Revolution",
   "line": "Tufts Kinsmen family no. 44-1",
   "town": "Medford",
-  "profile": "profiles/hannah-tufts-thompson-44-1.html"
+  "profile": "profiles/hannah-tufts-thompson-44-1.html",
+  "new": true
  },
  {
   "name": "Susanna Tufts (1759&ndash;1852)",
@@ -377,7 +378,8 @@
   "era": "The Revolution",
   "line": "Tufts Kinsmen family no. 44-2",
   "town": "Medford",
-  "profile": "profiles/susanna-tufts-44-2.html"
+  "profile": "profiles/susanna-tufts-44-2.html",
+  "new": true
  },
  {
   "name": "Samuel Tufts 3rd (1761&ndash;1803)",
@@ -388,7 +390,8 @@
   "line": "Tufts Kinsmen family no. 44-3",
   "town": "Medford",
   "profile": "profiles/samuel-tufts-44-3.html",
-  "rw": "musket"
+  "rw": "musket",
+  "new": true
  },
  {
   "name": "Gershom Tufts (1767&ndash;1835)",
@@ -398,7 +401,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 44-6",
   "town": "Medford; Roxbury",
-  "profile": "profiles/gershom-tufts-44-6.html"
+  "profile": "profiles/gershom-tufts-44-6.html",
+  "new": true
  },
  {
   "name": "John Tufts (of Prospect Hill)",
@@ -2276,5 +2280,95 @@
   "line": "Second wife of Peter Tufts the Surveyor; daughter of Deacon Ephraim Cutter",
   "town": "Menotomy, Charlestown and Cambridge, Mass.",
   "profile": "profiles/anna-cutter-tufts.html"
+ },
+ {
+  "name": "Tabitha (Binford) Tufts (1724&ndash;1806)",
+  "slug": "tabitha-binford-tufts",
+  "born": "1724",
+  "died": "1806",
+  "era": "The Revolution",
+  "line": "Wife of James Tufts Jr. (36-2)",
+  "town": "Medford",
+  "profile": "profiles/tabitha-binford-tufts.html"
+ },
+ {
+  "name": "Mary (Tufts) Collins (1752&ndash;1793)",
+  "slug": "mary-tufts-collins-82-2",
+  "born": "1752",
+  "died": "1793",
+  "era": "The Revolution",
+  "line": "Tufts Kinsmen family no. 82-2",
+  "town": "Medford; Gloucester",
+  "profile": "profiles/mary-tufts-collins-82-2.html"
+ },
+ {
+  "name": "Mercy (Tufts) Porter Waite (1765&ndash;1808)",
+  "slug": "mercy-tufts-porter-waite-82-7",
+  "born": "1765",
+  "died": "1808",
+  "era": "The Revolution",
+  "line": "Tufts Kinsmen family no. 82-7",
+  "town": "Medford",
+  "profile": "profiles/mercy-tufts-porter-waite-82-7.html"
+ },
+ {
+  "name": "Nathan Tufts, Pumpmaker (1772&ndash;1816)",
+  "slug": "nathan-tufts-46-1",
+  "born": "1772",
+  "died": "1816",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 46-1",
+  "town": "Medford",
+  "profile": "profiles/nathan-tufts-46-1.html"
+ },
+ {
+  "name": "Joseph Tufts (1776&ndash;1809)",
+  "slug": "joseph-tufts-46-4",
+  "born": "1776",
+  "died": "1809",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 46-4",
+  "town": "Medford",
+  "profile": "profiles/joseph-tufts-46-4.html"
+ },
+ {
+  "name": "Hephzibah (Tufts) Manning (1777&ndash;1855)",
+  "slug": "hephzibah-tufts-manning-46-5",
+  "born": "1777",
+  "died": "1855",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 46-5",
+  "town": "Medford",
+  "profile": "profiles/hephzibah-tufts-manning-46-5.html"
+ },
+ {
+  "name": "Elizabeth (Tufts) Waite (1779&ndash;1871)",
+  "slug": "elizabeth-tufts-waite-46-6",
+  "born": "1779",
+  "died": "1871",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 46-6",
+  "town": "Medford",
+  "profile": "profiles/elizabeth-tufts-waite-46-6.html"
+ },
+ {
+  "name": "Ezekiel Tufts, Sailor (1780&ndash;1826)",
+  "slug": "ezekiel-tufts-46-7",
+  "born": "1780",
+  "died": "1826",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 46-7",
+  "town": "Medford",
+  "profile": "profiles/ezekiel-tufts-46-7.html"
+ },
+ {
+  "name": "Andrew Tufts, Mariner (1782&ndash;1822)",
+  "slug": "andrew-tufts-46-8",
+  "born": "1782",
+  "died": "1822",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 46-8",
+  "town": "Medford",
+  "profile": "profiles/andrew-tufts-46-8.html"
  }
 ]
