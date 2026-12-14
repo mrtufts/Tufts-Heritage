@@ -1961,6 +1961,30 @@
       "license": "No known restrictions on publication",
       "source": "https://www.loc.gov/pictures/item/98504708/",
       "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/baltimore-from-federal-hill-1831.jpg"
+    },
+    "cleveland-bank-st-clair-1833.jpg": {
+      "path": "assets/images/cleveland-bank-st-clair-1833.jpg",
+      "title": "Cleveland, Ohio, from the corner of Bank and St. Clair Streets, looking east (1833)",
+      "creator": "Unknown artist, 1833 (Library of Congress LCCN 2003674253)",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Cleveland,_Ohio._From_the_corner_of_Bank_and_St_Clair_Sts_looking_east_LCCN2003674253.jpg",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/cleveland-bank-st-clair-1833.jpg"
+    },
+    "milwaukee-birdseye-1858.jpg": {
+      "path": "assets/images/milwaukee-birdseye-1858.jpg",
+      "title": "Bird's-eye view of Milwaukee, Wisconsin, 1858",
+      "creator": "Lithograph, 1858",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Milwaukee_1858.jpg",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/milwaukee-birdseye-1858.jpg"
+    },
+    "westford-town-common-daderot.jpg": {
+      "path": "assets/images/westford-town-common-daderot.jpg",
+      "title": "Westford Town Common, Westford, Massachusetts",
+      "creator": "Daderot",
+      "license": "CC0 1.0",
+      "source": "https://commons.wikimedia.org/wiki/File:War_Memorial_on_Westford_Town_Common_-_Westford,_Massachusetts_-_DSC09031.jpg",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/westford-town-common-daderot.jpg"
     }
   },
   "base": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev",
@@ -2007,6 +2031,7 @@
     "assets/images/charles-tufts-c1860.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/charles-tufts-c1860.jpg",
     "assets/images/chart-desbarres-boston-harbour-1775.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/chart-desbarres-boston-harbour-1775.jpg",
     "assets/images/chelsea-creek-1775.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/chelsea-creek-1775.jpg",
+    "assets/images/cleveland-bank-st-clair-1833.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/cleveland-bank-st-clair-1833.jpg",
     "assets/images/clip-bg-1770-07-23-harvard-masters.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/clip-bg-1770-07-23-harvard-masters.jpg",
     "assets/images/clip-bg-1770-09-03-simon-tufts-justice.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/clip-bg-1770-09-03-simon-tufts-justice.jpg",
     "assets/images/clip-bg-1771-06-17-william-tufts-jun.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/clip-bg-1771-06-17-william-tufts-jun.jpg",
@@ -2176,6 +2201,7 @@
     "assets/images/michigan-map-1831.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/michigan-map-1831.jpg",
     "assets/images/mill-prison-diary-russell-1781-07-08.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/mill-prison-diary-russell-1781-07-08.jpg",
     "assets/images/mill-prison-diary-russell-1781-10-01.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/mill-prison-diary-russell-1781-10-01.jpg",
+    "assets/images/milwaukee-birdseye-1858.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/milwaukee-birdseye-1858.jpg",
     "assets/images/mmn-157811-francis-tufts-orderly-book-1783.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/mmn-157811-francis-tufts-orderly-book-1783.jpg",
     "assets/images/monmouth-battle-plan-1778.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/monmouth-battle-plan-1778.jpg",
     "assets/images/monson-first-congregational-church.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/monson-first-congregational-church.jpg",
@@ -2253,6 +2279,7 @@
     "assets/images/washington-before-boston-medal.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/washington-before-boston-medal.jpg",
     "assets/images/washington-peale-1776.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/washington-peale-1776.jpg",
     "assets/images/west-point-c1780.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/west-point-c1780.jpg",
+    "assets/images/westford-town-common-daderot.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/westford-town-common-daderot.jpg",
     "assets/images/weymouth-first-church.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/weymouth-first-church.jpg",
     "assets/images/weymouth-town-receipt-tufts-whitten-1833.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/weymouth-town-receipt-tufts-whitten-1833.jpg",
     "assets/images/white-plains-plan-1796.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/white-plains-plan-1796.jpg",

@@ -3010,5 +3010,45 @@
   "line": "Tufts Kinsmen family no. 43-2",
   "town": "Medford; Malden; Westford",
   "profile": "profiles/samuel-tufts-43-2.html"
+ },
+ {
+  "name": "Samuel Tufts, Miller of Cleveland (1783&ndash;1862)",
+  "slug": "samuel-tufts-106-1",
+  "born": "1783",
+  "died": "1862",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 106-1",
+  "town": "Malden; Cleveland, Ohio",
+  "profile": "profiles/samuel-tufts-106-1.html"
+ },
+ {
+  "name": "Mary Paul (Tufts) Newhall (1785&ndash;1817)",
+  "slug": "mary-paul-tufts-newhall-106-2",
+  "born": "1785",
+  "died": "1817",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 106-2",
+  "town": "Malden",
+  "profile": "profiles/mary-paul-tufts-newhall-106-2.html"
+ },
+ {
+  "name": "Amos Tufts, Harbor Builder of Milwaukee (1789&ndash;1854)",
+  "slug": "amos-tufts-106-3",
+  "born": "1789",
+  "died": "1854",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 106-3",
+  "town": "Malden; Milwaukee, Wis.",
+  "profile": "profiles/amos-tufts-106-3.html"
+ },
+ {
+  "name": "Lois (Tufts) Davis (1798&ndash;1868)",
+  "slug": "lois-tufts-davis-106-6",
+  "born": "1798",
+  "died": "1868",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 106-6",
+  "town": "Malden; Westford",
+  "profile": "profiles/lois-tufts-davis-106-6.html"
  }
 ]
