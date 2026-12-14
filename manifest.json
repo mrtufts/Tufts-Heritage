@@ -2089,6 +2089,54 @@
       "license": "Public domain",
       "source": "https://archive.org/details/historicalcollec00barb_0/page/n449",
       "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/barber-1839-southern-view-of-medford-p414.jpg"
+    },
+    "barber-1839-western-view-washington-square-salem-p225.jpg": {
+      "path": "assets/images/barber-1839-western-view-washington-square-salem-p225.jpg",
+      "title": "Western view of Washington Square, Salem (Barber, Historical Collections of Massachusetts, 1839, p. 225)",
+      "creator": "J. W. Barber",
+      "license": "Public domain",
+      "source": "https://archive.org/details/historicalcollec00barb_0/page/n248",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/barber-1839-western-view-washington-square-salem-p225.jpg"
+    },
+    "barber-1839-southern-view-central-woburn-p443.jpg": {
+      "path": "assets/images/barber-1839-southern-view-central-woburn-p443.jpg",
+      "title": "Southern view in the central part of Woburn (Barber, Historical Collections of Massachusetts, 1839, p. 443)",
+      "creator": "J. W. Barber",
+      "license": "Public domain",
+      "source": "https://archive.org/details/historicalcollec00barb_0/page/n478",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/barber-1839-southern-view-central-woburn-p443.jpg"
+    },
+    "barber-1839-harvard-university-cambridge-p357.jpg": {
+      "path": "assets/images/barber-1839-harvard-university-cambridge-p357.jpg",
+      "title": "Harvard University, Cambridge (Barber, Historical Collections of Massachusetts, 1839, p. 357)",
+      "creator": "J. W. Barber",
+      "license": "Public domain",
+      "source": "https://archive.org/details/historicalcollec00barb_0/page/n386",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/barber-1839-harvard-university-cambridge-p357.jpg"
+    },
+    "barber-1839-southern-view-state-house-boston-p542.jpg": {
+      "path": "assets/images/barber-1839-southern-view-state-house-boston-p542.jpg",
+      "title": "Southern view of the State-house in Boston (Barber, Historical Collections of Massachusetts, 1839, p. 542)",
+      "creator": "J. W. Barber",
+      "license": "Public domain",
+      "source": "https://archive.org/details/historicalcollec00barb_0/page/n583",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/barber-1839-southern-view-state-house-boston-p542.jpg"
+    },
+    "barber-1839-side-view-quincy-market-boston-p544.jpg": {
+      "path": "assets/images/barber-1839-side-view-quincy-market-boston-p544.jpg",
+      "title": "Side view of Quincy Market, Boston (Barber, Historical Collections of Massachusetts, 1839, p. 544)",
+      "creator": "J. W. Barber",
+      "license": "Public domain",
+      "source": "https://archive.org/details/historicalcollec00barb_0/page/n585",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/barber-1839-side-view-quincy-market-boston-p544.jpg"
+    },
+    "corey-1899-spot-pond-1885-p54.jpg": {
+      "path": "assets/images/corey-1899-spot-pond-1885-p54.jpg",
+      "title": "Spot Pond, 1885 (Corey, History of Malden, 1899, p. 54)",
+      "creator": "Unidentified artist (signature not read); published by D. P. Corey",
+      "license": "Public domain",
+      "source": "https://archive.org/details/historyofmaldenm00corey/page/n81",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/corey-1899-spot-pond-1885-p54.jpg"
     }
   },
   "base": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev",
@@ -2120,8 +2168,13 @@
     "assets/images/arms-blacksmiths-company.png": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/arms-blacksmiths-company.png",
     "assets/images/baltimore-from-federal-hill-1831.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/baltimore-from-federal-hill-1831.jpg",
     "assets/images/bancroft-letter-to-mr-tufts-1903-11-03.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/bancroft-letter-to-mr-tufts-1903-11-03.jpg",
+    "assets/images/barber-1839-harvard-university-cambridge-p357.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/barber-1839-harvard-university-cambridge-p357.jpg",
+    "assets/images/barber-1839-side-view-quincy-market-boston-p544.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/barber-1839-side-view-quincy-market-boston-p544.jpg",
+    "assets/images/barber-1839-southern-view-central-woburn-p443.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/barber-1839-southern-view-central-woburn-p443.jpg",
     "assets/images/barber-1839-southern-view-of-malden-p410.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/barber-1839-southern-view-of-malden-p410.jpg",
     "assets/images/barber-1839-southern-view-of-medford-p414.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/barber-1839-southern-view-of-medford-p414.jpg",
+    "assets/images/barber-1839-southern-view-state-house-boston-p542.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/barber-1839-southern-view-state-house-boston-p542.jpg",
+    "assets/images/barber-1839-western-view-washington-square-salem-p225.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/barber-1839-western-view-washington-square-salem-p225.jpg",
     "assets/images/battle-of-rhode-island-1779.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/battle-of-rhode-island-1779.jpg",
     "assets/images/bell-rock-cemetery-malden-phelan.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/bell-rock-cemetery-malden-phelan.jpg",
     "assets/images/benedict-arnold-hart-1776.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/benedict-arnold-hart-1776.jpg",
@@ -2189,6 +2242,7 @@
     "assets/images/clip-spy-simon-tufts-store-ad.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/clip-spy-simon-tufts-store-ad.jpg",
     "assets/images/concord-retreat-map-nps.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/concord-retreat-map-nps.jpg",
     "assets/images/constitution-guerriere-birch-1812.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/constitution-guerriere-birch-1812.jpg",
+    "assets/images/corey-1899-spot-pond-1885-p54.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/corey-1899-spot-pond-1885-p54.jpg",
     "assets/images/cotton-tufts-als-1785-universityarchives.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/cotton-tufts-als-1785-universityarchives.jpg",
     "assets/images/cotton-tufts-als-1799-icollector.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/cotton-tufts-als-1799-icollector.jpg",
     "assets/images/cotton-tufts-greenleaf-1804-crop-face.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/cotton-tufts-greenleaf-1804-crop-face.jpg",
