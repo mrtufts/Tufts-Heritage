@@ -2073,6 +2073,22 @@
       "license": "Public domain",
       "source": "https://oldprintshop.com/product/152021?inventoryno=95534",
       "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/harvard-colleges-cambridge-1795.jpg"
+    },
+    "barber-1839-southern-view-of-malden-p410.jpg": {
+      "path": "assets/images/barber-1839-southern-view-of-malden-p410.jpg",
+      "title": "Southern view of Malden (Barber, Historical Collections of Massachusetts, 1839, p. 410)",
+      "creator": "J. W. Barber",
+      "license": "Public domain",
+      "source": "https://archive.org/details/historicalcollec00barb_0/page/n445",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/barber-1839-southern-view-of-malden-p410.jpg"
+    },
+    "barber-1839-southern-view-of-medford-p414.jpg": {
+      "path": "assets/images/barber-1839-southern-view-of-medford-p414.jpg",
+      "title": "Southern view of Medford (Barber, Historical Collections of Massachusetts, 1839, p. 414)",
+      "creator": "J. W. Barber",
+      "license": "Public domain",
+      "source": "https://archive.org/details/historicalcollec00barb_0/page/n449",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/barber-1839-southern-view-of-medford-p414.jpg"
     }
   },
   "base": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev",
@@ -2104,6 +2120,8 @@
     "assets/images/arms-blacksmiths-company.png": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/arms-blacksmiths-company.png",
     "assets/images/baltimore-from-federal-hill-1831.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/baltimore-from-federal-hill-1831.jpg",
     "assets/images/bancroft-letter-to-mr-tufts-1903-11-03.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/bancroft-letter-to-mr-tufts-1903-11-03.jpg",
+    "assets/images/barber-1839-southern-view-of-malden-p410.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/barber-1839-southern-view-of-malden-p410.jpg",
+    "assets/images/barber-1839-southern-view-of-medford-p414.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/barber-1839-southern-view-of-medford-p414.jpg",
     "assets/images/battle-of-rhode-island-1779.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/battle-of-rhode-island-1779.jpg",
     "assets/images/bell-rock-cemetery-malden-phelan.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/bell-rock-cemetery-malden-phelan.jpg",
     "assets/images/benedict-arnold-hart-1776.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/benedict-arnold-hart-1776.jpg",
