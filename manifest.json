@@ -2033,6 +2033,46 @@
       "license": "Public domain",
       "source": "https://catalog.bostonathenaeum.org/Record/ba414363",
       "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/charlestown-navy-yard-interior-gleasons-1851.jpg"
+    },
+    "salem-vue-optique-leizelt.jpg": {
+      "path": "assets/images/salem-vue-optique-leizelt.jpg",
+      "title": "Vue de Salem (optical print, Augsburg, about 1770s; date unverified)",
+      "creator": "Balthasar Friedrich Leizelt, Collection des Prospects; copy supplied by Shannon Tufts",
+      "license": "Public domain",
+      "source": "",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/salem-vue-optique-leizelt.jpg"
+    },
+    "charlestown-navy-yard-ropewalk-gleasons-1852.jpg": {
+      "path": "assets/images/charlestown-navy-yard-ropewalk-gleasons-1852.jpg",
+      "title": "View of the Ropewalk, at the Charlestown Navy Yard (Gleason's Pictorial, 18 Sept. 1852, p. 185)",
+      "creator": "William Warren (artist), Frank Leslie (engraver)",
+      "license": "Public domain",
+      "source": "https://catalog.bostonathenaeum.org/Record/ba414364",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/charlestown-navy-yard-ropewalk-gleasons-1852.jpg"
+    },
+    "making-hay-homer-harpers-weekly-1872.jpg": {
+      "path": "assets/images/making-hay-homer-harpers-weekly-1872.jpg",
+      "title": "Making Hay (Harper's Weekly, 6 July 1872, p. 529)",
+      "creator": "Winslow Homer",
+      "license": "Public domain",
+      "source": "https://americanart.si.edu/artwork/making-hay-harpers-weekly-july-6-1872-37023",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/making-hay-homer-harpers-weekly-1872.jpg"
+    },
+    "the-mowers-wood-engraving.jpg": {
+      "path": "assets/images/the-mowers-wood-engraving.jpg",
+      "title": "The Mowers (nineteenth-century wood engraving; artist and date unverified)",
+      "creator": "Not identified",
+      "license": "Public domain",
+      "source": "",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/the-mowers-wood-engraving.jpg"
+    },
+    "harvard-colleges-cambridge-1795.jpg": {
+      "path": "assets/images/harvard-colleges-cambridge-1795.jpg",
+      "title": "View of the colleges at Cambridge, about 1795 (identification unverified)",
+      "creator": "Not identified; compare Samuel Hill's engraving for The Massachusetts Magazine",
+      "license": "Public domain",
+      "source": "https://oldprintshop.com/product/152021?inventoryno=95534",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/harvard-colleges-cambridge-1795.jpg"
     }
   },
   "base": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev",
@@ -2079,6 +2119,7 @@
     "assets/images/cape-town-samuel-davis.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/cape-town-samuel-davis.jpg",
     "assets/images/charles-tufts-c1860.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/charles-tufts-c1860.jpg",
     "assets/images/charlestown-navy-yard-interior-gleasons-1851.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/charlestown-navy-yard-interior-gleasons-1851.jpg",
+    "assets/images/charlestown-navy-yard-ropewalk-gleasons-1852.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/charlestown-navy-yard-ropewalk-gleasons-1852.jpg",
     "assets/images/chart-desbarres-boston-harbour-1775.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/chart-desbarres-boston-harbour-1775.jpg",
     "assets/images/chelsea-creek-1775.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/chelsea-creek-1775.jpg",
     "assets/images/cleveland-bank-st-clair-1833.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/cleveland-bank-st-clair-1833.jpg",
@@ -2183,6 +2224,7 @@
     "assets/images/granary-burying-ground.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/granary-burying-ground.jpg",
     "assets/images/griffin-keene-1904-p405-zachariah-tufts.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/griffin-keene-1904-p405-zachariah-tufts.jpg",
     "assets/images/halifax-1764.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/halifax-1764.jpg",
+    "assets/images/harvard-colleges-cambridge-1795.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/harvard-colleges-cambridge-1795.jpg",
     "assets/images/henry-knox-stuart.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/henry-knox-stuart.jpg",
     "assets/images/henry-tufts-narrative-1807-crop-title.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/henry-tufts-narrative-1807-crop-title.jpg",
     "assets/images/henry-tufts-narrative-1807.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/henry-tufts-narrative-1807.jpg",
@@ -2209,6 +2251,7 @@
     "assets/images/littleton-sarah-tufts-whitcomb-p503-clip.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/littleton-sarah-tufts-whitcomb-p503-clip.jpg",
     "assets/images/liverpool-from-the-mersey-wallis-1829.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/liverpool-from-the-mersey-wallis-1829.jpg",
     "assets/images/lynn-whitefield-1849.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/lynn-whitefield-1849.jpg",
+    "assets/images/making-hay-homer-harpers-weekly-1872.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/making-hay-homer-harpers-weekly-1872.jpg",
     "assets/images/malden-revolution-tablet-shannon-tufts.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/malden-revolution-tablet-shannon-tufts.jpg",
     "assets/images/map-charlestown-1818-peter-tufts.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/map-charlestown-1818-peter-tufts.jpg",
     "assets/images/map-charlestown-1848-tufts-mill-pond.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/map-charlestown-1848-tufts-mill-pond.jpg",
@@ -2297,6 +2340,7 @@
     "assets/images/salem-jail-1908.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/salem-jail-1908.jpg",
     "assets/images/salem-street-burying-ground-marker.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/salem-street-burying-ground-marker.jpg",
     "assets/images/salem-street-patriots-tablet.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/salem-street-patriots-tablet.jpg",
+    "assets/images/salem-vue-optique-leizelt.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/salem-vue-optique-leizelt.jpg",
     "assets/images/samuel-tufts-harvard-square-billhead-1885.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/samuel-tufts-harvard-square-billhead-1885.jpg",
     "assets/images/samuel-tufts-indenture-1766.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/samuel-tufts-indenture-1766.jpg",
     "assets/images/samuel-tufts-newburyport-1766-back.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/samuel-tufts-newburyport-1766-back.jpg",
@@ -2316,6 +2360,7 @@
     "assets/images/st-georges-bermuda-1614.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/st-georges-bermuda-1614.jpg",
     "assets/images/susanna-warner-tufts-dar-1905.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/susanna-warner-tufts-dar-1905.jpg",
     "assets/images/t-tufts-and-co-alstead-letterhead-1873.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/t-tufts-and-co-alstead-letterhead-1873.jpg",
+    "assets/images/the-mowers-wood-engraving.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/the-mowers-wood-engraving.jpg",
     "assets/images/ticonderoga-fort.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/ticonderoga-fort.jpg",
     "assets/images/tide-mill-nathan-tufts-charlestown.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/tide-mill-nathan-tufts-charlestown.jpg",
     "assets/images/timothy-tufts-house-elm-street-1904-postcard.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/timothy-tufts-house-elm-street-1904-postcard.jpg",
