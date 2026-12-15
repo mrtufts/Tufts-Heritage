@@ -1198,12 +1198,23 @@
  {
   "name": "Deacon Richard Tufts of Lynn",
   "slug": "richard-tufts-lynn",
-  "born": "",
-  "died": "",
+  "born": "1797",
+  "died": "1880",
   "era": "19th Century",
-  "line": "Son of David Tufts, a Revolutionary corporal; deacon of the First Church of Lynn; father of Gardiner Tufts",
+  "line": "Son of Cpl. David Tufts; deacon of the First Church of Lynn; father of Col. Gardiner Tufts",
   "town": "Lynn, Mass.",
   "profile": "profiles/richard-tufts-lynn.html"
+ },
+ {
+  "name": "Col. Gardiner Tufts (1828&ndash;1891)",
+  "slug": "gardiner-tufts-241-2",
+  "born": "1828",
+  "died": "1891",
+  "era": "19th Century",
+  "line": "Son of Deacon Richard Tufts of Lynn; Massachusetts military agent at Washington in the Civil War; first superintendent of the Massachusetts Reformatory at Concord",
+  "town": "Lynn; Washington, D.C.; Monson; Concord, Mass.",
+  "profile": "profiles/gardiner-tufts-241-2.html",
+  "ws": "Civil War"
  },
  {
   "name": "Ichabod Tufts (1731&ndash;1775?)",
