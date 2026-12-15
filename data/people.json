@@ -435,7 +435,8 @@
   "line": "Tufts Kinsmen family no. 22-1",
   "town": "Windham, Conn.; Ashford; Stephentown, N.Y.; Ludlow, Mass.",
   "profile": "profiles/john-tufts-22-1.html",
-  "rw": "musket"
+  "rw": "musket",
+  "new": true
  },
  {
   "name": "Thomas Tufts (of Lee, N.H.)",
@@ -564,7 +565,8 @@
   "line": "Undetermined",
   "town": "Medford",
   "profile": "profiles/daniel-tufts.html",
-  "rw": "pistol"
+  "rw": "pistol",
+  "new": true
  },
  {
   "name": "Hutchinson Tufts (1743&ndash;1800)",
@@ -932,7 +934,8 @@
   "era": "19th Century",
   "line": "Son of Nathan Tufts, cordwainer and farmer of Medford; brother of Daniel and Deacon Amos",
   "town": "Charlestown, Mass.",
-  "profile": "profiles/nathan-tufts-1764.html"
+  "profile": "profiles/nathan-tufts-1764.html",
+  "new": true
  },
  {
   "name": "Susanna Warner Tufts (1746&ndash;1832)",
@@ -1138,7 +1141,8 @@
   "era": "19th Century",
   "line": "Son of Jonathan and Elizabeth (Holden) Tufts; tavern keeper and owner of the &ldquo;Tufts mills&rdquo; in West Cambridge",
   "town": "Medford; West Cambridge (now Arlington), Mass.",
-  "profile": "profiles/john-tufts-1776.html"
+  "profile": "profiles/john-tufts-1776.html",
+  "new": true
  },
  {
   "name": "Rev. John Tufts (Harvard 1708)",
@@ -1553,7 +1557,8 @@
   "era": "The Revolution",
   "line": "Daughter of James and Tabitha (Binford) Tufts; first wife of Joseph Tufts (1760&ndash;1818)",
   "town": "Medford and Charlestown (now Somerville), Mass.",
-  "profile": "profiles/abigail-tufts-1761.html"
+  "profile": "profiles/abigail-tufts-1761.html",
+  "new": true
  },
  {
   "name": "Katherine (Tufts) Tufts (b. 1734)",
@@ -2289,7 +2294,8 @@
   "era": "The Revolution",
   "line": "Wife of James Tufts Jr. (36-2)",
   "town": "Medford",
-  "profile": "profiles/tabitha-binford-tufts.html"
+  "profile": "profiles/tabitha-binford-tufts.html",
+  "new": true
  },
  {
   "name": "Mary (Tufts) Collins (1752&ndash;1793)",
@@ -2299,7 +2305,8 @@
   "era": "The Revolution",
   "line": "Tufts Kinsmen family no. 82-2",
   "town": "Medford; Gloucester",
-  "profile": "profiles/mary-tufts-collins-82-2.html"
+  "profile": "profiles/mary-tufts-collins-82-2.html",
+  "new": true
  },
  {
   "name": "Mercy (Tufts) Porter Waite (1765&ndash;1808)",
@@ -2309,7 +2316,8 @@
   "era": "The Revolution",
   "line": "Tufts Kinsmen family no. 82-7",
   "town": "Medford",
-  "profile": "profiles/mercy-tufts-porter-waite-82-7.html"
+  "profile": "profiles/mercy-tufts-porter-waite-82-7.html",
+  "new": true
  },
  {
   "name": "Nathan Tufts, Pumpmaker (1772&ndash;1816)",
@@ -2319,7 +2327,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 46-1",
   "town": "Medford",
-  "profile": "profiles/nathan-tufts-46-1.html"
+  "profile": "profiles/nathan-tufts-46-1.html",
+  "new": true
  },
  {
   "name": "Joseph Tufts (1776&ndash;1809)",
@@ -2329,7 +2338,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 46-4",
   "town": "Medford",
-  "profile": "profiles/joseph-tufts-46-4.html"
+  "profile": "profiles/joseph-tufts-46-4.html",
+  "new": true
  },
  {
   "name": "Hephzibah (Tufts) Manning (1777&ndash;1855)",
@@ -2339,7 +2349,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 46-5",
   "town": "Medford",
-  "profile": "profiles/hephzibah-tufts-manning-46-5.html"
+  "profile": "profiles/hephzibah-tufts-manning-46-5.html",
+  "new": true
  },
  {
   "name": "Elizabeth (Tufts) Waite (1779&ndash;1871)",
@@ -2349,7 +2360,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 46-6",
   "town": "Medford",
-  "profile": "profiles/elizabeth-tufts-waite-46-6.html"
+  "profile": "profiles/elizabeth-tufts-waite-46-6.html",
+  "new": true
  },
  {
   "name": "Ezekiel Tufts, Sailor (1780&ndash;1826)",
@@ -2359,7 +2371,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 46-7",
   "town": "Medford",
-  "profile": "profiles/ezekiel-tufts-46-7.html"
+  "profile": "profiles/ezekiel-tufts-46-7.html",
+  "new": true
  },
  {
   "name": "Andrew Tufts, Mariner (1782&ndash;1822)",
@@ -2369,7 +2382,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 46-8",
   "town": "Medford",
-  "profile": "profiles/andrew-tufts-46-8.html"
+  "profile": "profiles/andrew-tufts-46-8.html",
+  "new": true
  },
  {
   "name": "Daniel Tufts (1759&ndash;1826)",
@@ -2379,7 +2393,8 @@
   "era": "The Revolution",
   "line": "Tufts Kinsmen family no. 82-5",
   "town": "Medford",
-  "profile": "profiles/daniel-tufts-82-5.html"
+  "profile": "profiles/daniel-tufts-82-5.html",
+  "new": true
  },
  {
   "name": "Almanza Tufts, Tailor and Deacon (1800&ndash;1879)",
@@ -2389,7 +2404,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 119-1",
   "town": "Royalston; Illinois",
-  "profile": "profiles/almanza-tufts-119-1.html"
+  "profile": "profiles/almanza-tufts-119-1.html",
+  "new": true
  },
  {
   "name": "Nathan Augustine Tufts, Painter (1803&ndash;1874)",
@@ -2399,7 +2415,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 119-2",
   "town": "Charlestown; Fitchburg",
-  "profile": "profiles/nathan-augustine-tufts-119-2.html"
+  "profile": "profiles/nathan-augustine-tufts-119-2.html",
+  "new": true
  },
  {
   "name": "Moses Bucknam Tufts (1800&ndash;1870)",
@@ -2409,7 +2426,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 120-1",
   "town": "Lynn",
-  "profile": "profiles/moses-bucknam-tufts-120-1.html"
+  "profile": "profiles/moses-bucknam-tufts-120-1.html",
+  "new": true
  },
  {
   "name": "Nancy (Tufts) Webster (1801&ndash;1883)",
@@ -2419,7 +2437,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 120-2",
   "town": "Medford; Boston",
-  "profile": "profiles/nancy-tufts-webster-120-2.html"
+  "profile": "profiles/nancy-tufts-webster-120-2.html",
+  "new": true
  },
  {
   "name": "Joseph Tufts (1802&ndash;1826)",
@@ -2429,7 +2448,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 120-3",
   "town": "Medford",
-  "profile": "profiles/joseph-tufts-1802.html"
+  "profile": "profiles/joseph-tufts-1802.html",
+  "new": true
  },
  {
   "name": "Hephzibah (Tufts) Blake (1803&ndash;1889)",
@@ -2439,7 +2459,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 120-4",
   "town": "Medford; Brooklyn",
-  "profile": "profiles/hephzibah-tufts-blake-120-4.html"
+  "profile": "profiles/hephzibah-tufts-blake-120-4.html",
+  "new": true
  },
  {
   "name": "Elizabeth (Tufts) Morse (1807&ndash;1868)",
@@ -2449,7 +2470,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 120-5",
   "town": "Medford; Boston",
-  "profile": "profiles/elizabeth-tufts-morse-120-5.html"
+  "profile": "profiles/elizabeth-tufts-morse-120-5.html",
+  "new": true
  },
  {
   "name": "Angeline Hunt (Tufts) Snelling (1808&ndash;1888)",
@@ -2459,7 +2481,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 121-2",
   "town": "Portland, Maine; Boston",
-  "profile": "profiles/angeline-tufts-snelling-121-2.html"
+  "profile": "profiles/angeline-tufts-snelling-121-2.html",
+  "new": true
  },
  {
   "name": "Christina Anna (Tufts) Barnes (1809&ndash;1866)",
@@ -2469,7 +2492,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 121-3",
   "town": "Portland, Maine; Boston",
-  "profile": "profiles/christina-tufts-barnes-121-3.html"
+  "profile": "profiles/christina-tufts-barnes-121-3.html",
+  "new": true
  },
  {
   "name": "Ellen Maria (Tufts) Oakes Pond Kingsbury (b. 1814)",
@@ -2479,7 +2503,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 121-4",
   "town": "Portland, Maine; Franklin",
-  "profile": "profiles/ellen-maria-tufts-pond-121-4.html"
+  "profile": "profiles/ellen-maria-tufts-pond-121-4.html",
+  "new": true
  },
  {
   "name": "Cornelius Tufts (1786&ndash;1850)",
@@ -2489,7 +2514,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 191-1",
   "town": "Medford",
-  "profile": "profiles/cornelius-tufts-191-1.html"
+  "profile": "profiles/cornelius-tufts-191-1.html",
+  "new": true
  },
  {
   "name": "Rhoda (Tufts) Hill (1788&ndash;1818)",
@@ -2499,7 +2525,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 191-2",
   "town": "Medford",
-  "profile": "profiles/rhoda-tufts-hill-191-2.html"
+  "profile": "profiles/rhoda-tufts-hill-191-2.html",
+  "new": true
  },
  {
   "name": "Ruth (Tufts) Osgood (1790&ndash;1869)",
@@ -2509,7 +2536,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 191-3",
   "town": "Medford",
-  "profile": "profiles/ruth-tufts-osgood-191-3.html"
+  "profile": "profiles/ruth-tufts-osgood-191-3.html",
+  "new": true
  },
  {
   "name": "Tryphena (Tufts) Henry (1793&ndash;1817)",
@@ -2519,7 +2547,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 191-4",
   "town": "Medford",
-  "profile": "profiles/tryphena-tufts-henry-191-4.html"
+  "profile": "profiles/tryphena-tufts-henry-191-4.html",
+  "new": true
  },
  {
   "name": "Pamelia Wyman (Tufts) Henry (1796&ndash;1885)",
@@ -2529,7 +2558,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 191-5",
   "town": "Medford; Boston",
-  "profile": "profiles/pamelia-wyman-tufts-henry-191-5.html"
+  "profile": "profiles/pamelia-wyman-tufts-henry-191-5.html",
+  "new": true
  },
  {
   "name": "Lucy Tufts (1799&ndash;1816)",
@@ -2539,7 +2569,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 191-6",
   "town": "Medford",
-  "profile": "profiles/lucy-tufts-191-6.html"
+  "profile": "profiles/lucy-tufts-191-6.html",
+  "new": true
  },
  {
   "name": "Elizabeth (Tufts) Richardson (1789&ndash;1860)",
@@ -2549,7 +2580,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 110-1",
   "town": "Charlestown; Medford",
-  "profile": "profiles/elizabeth-tufts-richardson-110-1.html"
+  "profile": "profiles/elizabeth-tufts-richardson-110-1.html",
+  "new": true
  },
  {
   "name": "Samuel Tufts (1791&ndash;1876)",
@@ -2559,7 +2591,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 110-2",
   "town": "Charlestown; Wilmington",
-  "profile": "profiles/samuel-tufts-110-2.html"
+  "profile": "profiles/samuel-tufts-110-2.html",
+  "new": true
  },
  {
   "name": "William Tufts (1792&ndash;1793)",
@@ -2569,7 +2602,8 @@
   "era": "18th Century",
   "line": "Tufts Kinsmen family no. 110-3",
   "town": "Charlestown",
-  "profile": "profiles/william-tufts-110-3.html"
+  "profile": "profiles/william-tufts-110-3.html",
+  "new": true
  },
  {
   "name": "Susan (Tufts) Morrill Eames Morrill (1794&ndash;1880)",
@@ -2579,7 +2613,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 110-4",
   "town": "Charlestown; Wilmington",
-  "profile": "profiles/susan-tufts-morrill-110-4.html"
+  "profile": "profiles/susan-tufts-morrill-110-4.html",
+  "new": true
  },
  {
   "name": "John Tufts (1796&ndash;1804)",
@@ -2589,7 +2624,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 110-5",
   "town": "Charlestown; Medford",
-  "profile": "profiles/john-tufts-110-5.html"
+  "profile": "profiles/john-tufts-110-5.html",
+  "new": true
  },
  {
   "name": "Hannah (Tufts) Stimpson (1799&ndash;1853)",
@@ -2599,7 +2635,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 110-6",
   "town": "Charlestown; Gloucester",
-  "profile": "profiles/hannah-tufts-stimpson-110-6.html"
+  "profile": "profiles/hannah-tufts-stimpson-110-6.html",
+  "new": true
  },
  {
   "name": "Samuel Tufts (1790&ndash;1812)",
@@ -2609,7 +2646,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 112-1",
   "town": "Roxbury; Medford",
-  "profile": "profiles/samuel-tufts-112-1.html"
+  "profile": "profiles/samuel-tufts-112-1.html",
+  "new": true
  },
  {
   "name": "Lucy (Tufts) Blanchard Wood (1791&ndash;1854)",
@@ -2619,7 +2657,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 112-2",
   "town": "Roxbury; Malden",
-  "profile": "profiles/lucy-tufts-blanchard-112-2.html"
+  "profile": "profiles/lucy-tufts-blanchard-112-2.html",
+  "new": true
  },
  {
   "name": "Hannah Tufts (1793&ndash;1883)",
@@ -2629,7 +2668,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 112-3",
   "town": "Medford; Chelsea",
-  "profile": "profiles/hannah-tufts-112-3.html"
+  "profile": "profiles/hannah-tufts-112-3.html",
+  "new": true
  },
  {
   "name": "Elizabeth Tufts (1796&ndash;1815)",
@@ -2639,7 +2679,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 112-4",
   "town": "Medford",
-  "profile": "profiles/elizabeth-tufts-112-4.html"
+  "profile": "profiles/elizabeth-tufts-112-4.html",
+  "new": true
  },
  {
   "name": "Rebecca Burroughs (Tufts) Low (1798&ndash;1877)",
@@ -2649,7 +2690,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 112-5",
   "town": "Medford; Boston; Chelsea",
-  "profile": "profiles/rebecca-burroughs-tufts-low-112-5.html"
+  "profile": "profiles/rebecca-burroughs-tufts-low-112-5.html",
+  "new": true
  },
  {
   "name": "Caleb Tufts (1800&ndash;1822)",
@@ -2659,7 +2701,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 112-6",
   "town": "Medford",
-  "profile": "profiles/caleb-tufts-112-6.html"
+  "profile": "profiles/caleb-tufts-112-6.html",
+  "new": true
  },
  {
   "name": "Fanny (Tufts) Mirick (1802&ndash;1852)",
@@ -2669,7 +2712,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 112-7",
   "town": "Medford; Charlestown",
-  "profile": "profiles/fanny-tufts-mirick-112-7.html"
+  "profile": "profiles/fanny-tufts-mirick-112-7.html",
+  "new": true
  },
  {
   "name": "Joseph Tufts (1807&ndash;1844)",
@@ -2679,7 +2723,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 112-8",
   "town": "Medford; Newton",
-  "profile": "profiles/joseph-tufts-112-8.html"
+  "profile": "profiles/joseph-tufts-112-8.html",
+  "new": true
  },
  {
   "name": "Susanna Tufts (1810&ndash;1828)",
@@ -2689,7 +2734,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 112-9",
   "town": "Medford",
-  "profile": "profiles/susanna-tufts-112-9.html"
+  "profile": "profiles/susanna-tufts-112-9.html",
+  "new": true
  },
  {
   "name": "John Tufts Jr. of Malden (1764&ndash;1845)",
@@ -2699,7 +2745,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 59-1",
   "town": "Malden",
-  "profile": "profiles/john-tufts-jr-59-1.html"
+  "profile": "profiles/john-tufts-jr-59-1.html",
+  "new": true
  },
  {
   "name": "Asa Tufts of Malden (1766&ndash;1840)",
@@ -2709,7 +2756,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 59-2",
   "town": "Malden",
-  "profile": "profiles/asa-tufts-59-2.html"
+  "profile": "profiles/asa-tufts-59-2.html",
+  "new": true
  },
  {
   "name": "Josiah Tufts of Malden and Farmington (1769&ndash;1842)",
@@ -2719,7 +2767,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 59-3",
   "town": "Malden; Farmington, Maine",
-  "profile": "profiles/josiah-tufts-59-3.html"
+  "profile": "profiles/josiah-tufts-59-3.html",
+  "new": true
  },
  {
   "name": "Stephen Tufts (1774&ndash;1779)",
@@ -2729,7 +2778,8 @@
   "era": "The Revolution",
   "line": "Tufts Kinsmen family no. 64-1",
   "town": "Malden",
-  "profile": "profiles/stephen-tufts-64-1.html"
+  "profile": "profiles/stephen-tufts-64-1.html",
+  "new": true
  },
  {
   "name": "John Tufts (1776&ndash;1779)",
@@ -2739,7 +2789,8 @@
   "era": "The Revolution",
   "line": "Tufts Kinsmen family no. 64-2",
   "town": "Malden",
-  "profile": "profiles/john-tufts-64-2.html"
+  "profile": "profiles/john-tufts-64-2.html",
+  "new": true
  },
  {
   "name": "Stephen Tufts, Sexton, of West Cambridge (1779&ndash;1826)",
@@ -2749,7 +2800,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 64-3",
   "town": "Malden; West Cambridge",
-  "profile": "profiles/stephen-tufts-64-3.html"
+  "profile": "profiles/stephen-tufts-64-3.html",
+  "new": true
  },
  {
   "name": "Hannah (Tufts) Shute (1781&ndash;1842)",
@@ -2759,7 +2811,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 64-4",
   "town": "Malden",
-  "profile": "profiles/hannah-tufts-shute-64-4.html"
+  "profile": "profiles/hannah-tufts-shute-64-4.html",
+  "new": true
  },
  {
   "name": "Rebecca (Tufts) Paine (1784&ndash;1820)",
@@ -2769,7 +2822,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 64-5",
   "town": "Malden",
-  "profile": "profiles/rebecca-tufts-paine-64-5.html"
+  "profile": "profiles/rebecca-tufts-paine-64-5.html",
+  "new": true
  },
  {
   "name": "Nancy (Tufts) Watkins (1786&ndash;1862)",
@@ -2779,7 +2833,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 64-6",
   "town": "Malden",
-  "profile": "profiles/nancy-tufts-watkins-64-6.html"
+  "profile": "profiles/nancy-tufts-watkins-64-6.html",
+  "new": true
  },
  {
   "name": "Simon Tufts, Farmer, of Malden (1788&ndash;1868)",
@@ -2789,7 +2844,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 64-7",
   "town": "Malden",
-  "profile": "profiles/simon-tufts-64-7.html"
+  "profile": "profiles/simon-tufts-64-7.html",
+  "new": true
  },
  {
   "name": "Sarah (Tufts) Newhall (1790&ndash;1833)",
@@ -2799,7 +2855,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 64-8",
   "town": "Malden",
-  "profile": "profiles/sarah-tufts-newhall-64-8.html"
+  "profile": "profiles/sarah-tufts-newhall-64-8.html",
+  "new": true
  },
  {
   "name": "Mary (Tufts) Cole (b. 1792)",
@@ -2809,7 +2866,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 64-9",
   "town": "Malden; Paterson, N.J.",
-  "profile": "profiles/mary-tufts-cole-64-9.html"
+  "profile": "profiles/mary-tufts-cole-64-9.html",
+  "new": true
  },
  {
   "name": "Joseph Warren Tufts (1795&ndash;1868)",
@@ -2819,7 +2877,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 64-10",
   "town": "Malden",
-  "profile": "profiles/joseph-warren-tufts-64-10.html"
+  "profile": "profiles/joseph-warren-tufts-64-10.html",
+  "new": true
  },
  {
   "name": "Jonathan Tufts Jr. (1764&ndash;1842)",
@@ -2829,7 +2888,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 85-1",
   "town": "Medford",
-  "profile": "profiles/jonathan-tufts-jr-85-1.html"
+  "profile": "profiles/jonathan-tufts-jr-85-1.html",
+  "new": true
  },
  {
   "name": "Elizabeth (Tufts) Parker (1765&ndash;1817)",
@@ -2839,7 +2899,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 85-2",
   "town": "Medford; West Cambridge",
-  "profile": "profiles/elizabeth-tufts-parker-85-2.html"
+  "profile": "profiles/elizabeth-tufts-parker-85-2.html",
+  "new": true
  },
  {
   "name": "Eleazer Tufts (1767&ndash;1787)",
@@ -2849,7 +2910,8 @@
   "era": "The Revolution",
   "line": "Tufts Kinsmen family no. 85-3",
   "town": "Medford",
-  "profile": "profiles/eleazer-tufts-85-3.html"
+  "profile": "profiles/eleazer-tufts-85-3.html",
+  "new": true
  },
  {
   "name": "Charles Tufts (1770&ndash;1848)",
@@ -2859,7 +2921,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 85-4",
   "town": "Medford",
-  "profile": "profiles/charles-tufts-85-4.html"
+  "profile": "profiles/charles-tufts-85-4.html",
+  "new": true
  },
  {
   "name": "Simon Tufts, Brickmaker (1772&ndash;1841)",
@@ -2869,7 +2932,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 85-5",
   "town": "Medford; Charlestown",
-  "profile": "profiles/simon-tufts-85-5.html"
+  "profile": "profiles/simon-tufts-85-5.html",
+  "new": true
  },
  {
   "name": "Ammi Tufts, Shoemaker, of Lynn (1773&ndash;1854)",
@@ -2879,7 +2943,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 85-6",
   "town": "Medford; Lynn",
-  "profile": "profiles/ammi-tufts-85-6.html"
+  "profile": "profiles/ammi-tufts-85-6.html",
+  "new": true
  },
  {
   "name": "Ezekiel Tufts (1779&ndash;1781)",
@@ -2889,7 +2954,8 @@
   "era": "The Revolution",
   "line": "Tufts Kinsmen family no. 85-8",
   "town": "Medford",
-  "profile": "profiles/ezekiel-tufts-85-8.html"
+  "profile": "profiles/ezekiel-tufts-85-8.html",
+  "new": true
  },
  {
   "name": "Ezekiel Tufts (1782&ndash;1782)",
@@ -2899,7 +2965,8 @@
   "era": "The Revolution",
   "line": "Tufts Kinsmen family no. 85-9",
   "town": "Medford",
-  "profile": "profiles/ezekiel-tufts-85-9.html"
+  "profile": "profiles/ezekiel-tufts-85-9.html",
+  "new": true
  },
  {
   "name": "Amos Tufts (1784&ndash;1785)",
@@ -2909,7 +2976,8 @@
   "era": "The Revolution",
   "line": "Tufts Kinsmen family no. 85-10",
   "town": "Medford",
-  "profile": "profiles/amos-tufts-85-10.html"
+  "profile": "profiles/amos-tufts-85-10.html",
+  "new": true
  },
  {
   "name": "Isaac Tufts, Farmer of Charlestown (1772&ndash;1856)",
@@ -2919,7 +2987,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 54-4",
   "town": "Charlestown (Somerville); Medford",
-  "profile": "profiles/isaac-tufts-54-4.html"
+  "profile": "profiles/isaac-tufts-54-4.html",
+  "new": true
  },
  {
   "name": "Anna (Tufts) Tufts (1776&ndash;1805)",
@@ -2929,7 +2998,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 129-3",
   "town": "Medford; Charlestown (Somerville); Cambridge",
-  "profile": "profiles/anna-tufts-129-3.html"
+  "profile": "profiles/anna-tufts-129-3.html",
+  "new": true
  },
  {
   "name": "Anna (Tufts) Rand (1798&ndash;1881)",
@@ -2939,7 +3009,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 137-1",
   "town": "Charlestown (Somerville); Cambridge",
-  "profile": "profiles/anna-tufts-rand-137-1.html"
+  "profile": "profiles/anna-tufts-rand-137-1.html",
+  "new": true
  },
  {
   "name": "Martha Tufts (1800&ndash;1884)",
@@ -2949,7 +3020,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 137-2",
   "town": "Charlestown (Somerville)",
-  "profile": "profiles/martha-tufts-137-2.html"
+  "profile": "profiles/martha-tufts-137-2.html",
+  "new": true
  },
  {
   "name": "Eleanor Tufts (1802&ndash;1805)",
@@ -2959,7 +3031,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 137-3",
   "town": "Charlestown (Somerville)",
-  "profile": "profiles/eleanor-tufts-137-3.html"
+  "profile": "profiles/eleanor-tufts-137-3.html",
+  "new": true
  },
  {
   "name": "Sally Tufts (1804&ndash;1805)",
@@ -2969,7 +3042,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 137-4",
   "town": "Charlestown (Somerville)",
-  "profile": "profiles/sally-tufts-137-4.html"
+  "profile": "profiles/sally-tufts-137-4.html",
+  "new": true
  },
  {
   "name": "William Tufts, Tea Merchant (b. 1797)",
@@ -2979,7 +3053,8 @@
   "era": "The Revolution",
   "line": "Tufts Kinsmen family no. 66-1",
   "town": "Baltimore, Md.; Cecil County, Md.",
-  "profile": "profiles/william-tufts-66-1.html"
+  "profile": "profiles/william-tufts-66-1.html",
+  "new": true
  },
  {
   "name": "Abigail Tufts (b. 1777)",
@@ -2989,7 +3064,8 @@
   "era": "The Revolution",
   "line": "Tufts Kinsmen family no. 67-1",
   "town": "Ashford (Eastford), Conn.",
-  "profile": "profiles/abigail-tufts-67-1.html"
+  "profile": "profiles/abigail-tufts-67-1.html",
+  "new": true
  },
  {
   "name": "Sally (Tufts) Bentley (b. 1783)",
@@ -2999,7 +3075,8 @@
   "era": "The Revolution",
   "line": "Tufts Kinsmen family no. 67-2",
   "town": "Ashford (Eastford), Conn.; Sand Lake, N.Y.",
-  "profile": "profiles/sally-tufts-bentley-67-2.html"
+  "profile": "profiles/sally-tufts-bentley-67-2.html",
+  "new": true
  },
  {
   "name": "Samuel Tufts, Miller of Malden (1759&ndash;1819)",
@@ -3009,7 +3086,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 43-2",
   "town": "Medford; Malden; Westford",
-  "profile": "profiles/samuel-tufts-43-2.html"
+  "profile": "profiles/samuel-tufts-43-2.html",
+  "new": true
  },
  {
   "name": "Samuel Tufts, Miller of Cleveland (1783&ndash;1862)",
@@ -3019,7 +3097,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 106-1",
   "town": "Malden; Cleveland, Ohio",
-  "profile": "profiles/samuel-tufts-106-1.html"
+  "profile": "profiles/samuel-tufts-106-1.html",
+  "new": true
  },
  {
   "name": "Mary Paul (Tufts) Newhall (1785&ndash;1817)",
@@ -3029,7 +3108,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 106-2",
   "town": "Malden",
-  "profile": "profiles/mary-paul-tufts-newhall-106-2.html"
+  "profile": "profiles/mary-paul-tufts-newhall-106-2.html",
+  "new": true
  },
  {
   "name": "Amos Tufts, Harbor Builder of Milwaukee (1789&ndash;1854)",
@@ -3039,7 +3119,8 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 106-3",
   "town": "Malden; Milwaukee, Wis.",
-  "profile": "profiles/amos-tufts-106-3.html"
+  "profile": "profiles/amos-tufts-106-3.html",
+  "new": true
  },
  {
   "name": "Lois (Tufts) Davis (1798&ndash;1868)",
@@ -3049,6 +3130,37 @@
   "era": "19th Century",
   "line": "Tufts Kinsmen family no. 106-6",
   "town": "Malden; Westford",
-  "profile": "profiles/lois-tufts-davis-106-6.html"
+  "profile": "profiles/lois-tufts-davis-106-6.html",
+  "new": true
+ },
+ {
+  "name": "Martha &ldquo;Patty&rdquo; Tufts (1791&ndash;1818)",
+  "slug": "martha-tufts-106-4",
+  "born": "1791",
+  "died": "1818",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 106-4",
+  "town": "Malden; Westford",
+  "profile": "profiles/martha-tufts-106-4.html"
+ },
+ {
+  "name": "Andrew Tufts (1793&ndash;1818)",
+  "slug": "andrew-tufts-106-5",
+  "born": "1793",
+  "died": "1818",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 106-5",
+  "town": "Malden; Westford",
+  "profile": "profiles/andrew-tufts-106-5.html"
+ },
+ {
+  "name": "Alfred Tufts (1802&ndash;1864)",
+  "slug": "alfred-tufts-106-7",
+  "born": "1802",
+  "died": "1864",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 106-7",
+  "town": "Malden; Lynn; Aylmer, Que.; Mobile, Ala.",
+  "profile": "profiles/alfred-tufts-106-7.html"
  }
 ]
