@@ -2,7 +2,7 @@
 Runs after all older passes: parses each finished profile's <main>, sorts every
 block into the fixed order, merges Unverified flags into one Open questions box,
 and removes exact repeats. Nothing is rewritten; blocks are moved or de-duplicated.
-Order: Vital facts, Summary, Life story, Revolutionary service, Family,
+Order: Vital facts, Summary, Life story, Revolutionary service, [war service: War of 1812 / Civil War / Military], Family,
 Artifacts and portraits, Further topics, Sources, Open questions, See also."""
 import re, sys, os
 from bs4 import BeautifulSoup, NavigableString
@@ -10,6 +10,7 @@ from bs4 import BeautifulSoup, NavigableString
 SUMMARY = {"narrative-summary", "summary"}
 FAMILY = {"family", "spouses"}
 SERVICE = {"service"}
+SERVICE_WAR = {"service-war"}   # service in a war after the Revolution: h2 "War of 1812 service", "Civil War service", ... "Military service"
 IDS = {"ids"}
 UNV = {"unverified"}
 ART = {"artifacts", "images", "letters-at-auction", "portraits", "pictures"}
@@ -111,7 +112,9 @@ def _fold_spouses(fam, spsec, new):
             for c in list(BeautifulSoup(h, "html.parser").contents): p.append(c)
             if not p.get_text(strip=True): p.decompose()
 
-ALLOWED_H2 = ["Summary", "Life story", "Revolutionary service", "Family", "Artifacts and portraits",
+WAR_H2 = ["War of 1812 service", "Mexican War service", "Civil War service", "Spanish-American War service",
+          "World War I service", "World War II service", "Military service"]
+ALLOWED_H2 = ["Summary", "Life story", "Revolutionary service"] + WAR_H2 + ["Family", "Artifacts and portraits",
               "Further topics", "Sources", "Open questions", "See also", "Vital facts"]
 ART_TITLE = re.compile(r"artifact|portrait|letters and papers|auction|relic|photograph|likeness|silhouette|\bimages?\b", re.I)
 
@@ -177,7 +180,7 @@ def _format_once(html, slug):
     S = BeautifulSoup("", "html.parser")
     def new(tag, **kw):
         t = S.new_tag(tag, **kw); return t
-    b = {k: [] for k in ("top", "facts", "summary", "life", "service", "family", "art",
+    b = {k: [] for k in ("top", "facts", "summary", "life", "service", "service2", "family", "art",
                          "further", "sources", "see", "foot")}
     flags, last, prev = [], "top", None
     for el in list(soup.contents):
@@ -208,6 +211,8 @@ def _format_once(html, slug):
             b["family"].append((title, sec)); last = "family"
         elif k0 in SERVICE:
             b["service"].append(sec); last = "service"
+        elif k0 in SERVICE_WAR:
+            b["service2"].append((title, sec)); last = "service2"
         elif k0 in IDS:
             b["facts"].append((title, sec)); last = "facts"
         elif k0 in UNV:
@@ -285,6 +290,10 @@ def _format_once(html, slug):
             s = section("service", "Revolutionary service")
             for c in list(sec.contents): s.append(c)
             sections.append(s)
+    for title, sec in b["service2"]:
+        s = section("service-war", title if re.sub(r"^[^A-Za-z]+", "", title).strip() in WAR_H2 else "Military service")
+        for c in list(sec.contents): s.append(c)
+        sections.append(s)
     seelinks = []
     if b["family"]:
         s = section("family", "Family")
@@ -380,10 +389,10 @@ def _format_once(html, slug):
     def add(sec, label):
         new_main.append(sec); toc_items.append((sec.get("id"), label))
     labels = {"facts": "Vital facts", "summary": "Summary", "life": "Life story", "service": "Revolutionary service",
-              "family": "Family", "artifacts": "Artifacts and portraits", "topics": "Further topics"}
+              "family": "Family", "artifacts": "Artifacts and portraits", "topics": "Further topics", "service-war": None}
     for s_ in list(tmp.contents):
         if getattr(s_, "name", None) == "section" and s_.get("id") in labels and s_.get("id") != "facts":
-            add(s_, labels[s_["id"]])
+            add(s_, labels[s_["id"]] or s_.find("h2").get_text(" ", strip=True))
     if len(src_ul.contents):
         s = section("sources", "Sources"); s.append(src_ul); add(s, "Sources")
     if items:

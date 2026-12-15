@@ -8,7 +8,8 @@ from urllib.parse import urlparse, unquote
 from bs4 import BeautifulSoup
 
 BASE = re.search(r'ASSET_BASE_URL\s*=\s*"([^"]*)"', open("config.js").read()).group(1).rstrip("/")
-ORDER = ["Summary", "Life story", "Revolutionary service", "Family", "Artifacts and portraits",
+ORDER = ["Summary", "Life story", "Revolutionary service", "War of 1812 service", "Mexican War service", "Civil War service",
+         "Spanish-American War service", "World War I service", "World War II service", "Military service", "Family", "Artifacts and portraits",
          "Further topics", "Sources", "Open questions", "See also", "Vital facts"]
 WORKFLOW = re.compile(r"\b(?:bot|handoff|queued?|to-?do|research queue|ledger|routine|daily run|batch|pending approval|"
                       r"awaiting (?:approval|decision)|owner approv|draft|placeholder|lorem|TBD|FIXME|new-findings|"

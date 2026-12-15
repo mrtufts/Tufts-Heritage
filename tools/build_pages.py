@@ -60,7 +60,7 @@ def _rw_icon_ver():
 
 _ICON_SRC_RE = re.compile(
     r'(?P<pre>(?:src|href)=")'
-    r'(?P<url>(?:https?://[^"/]+/|(?:\.\./)*)assets/icons/(?:musket|pistol)\.svg)'
+    r'(?P<url>(?:https?://[^"/]+/|(?:\.\./)*)assets/icons/(?:musket|pistol|sabre)\.svg)'
     r'(?:\?v=[a-f0-9]+)?'
     r'(?P<post>")'
 )

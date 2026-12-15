@@ -6,8 +6,8 @@
 The one header standard (see HANDOFF.md, "Profile header standard"):
   1. kicker, then the h1 (name plus life years in parentheses when known), then the places sub-line,
      then the era-span bar, in that order, all inside <header>.
-  2. At most ONE service icon (musket or pistol), inside the h1, and only when the person has a service
-     record (data/rw_service.json). None in the sub-line, and no other icon, flag or image in the header
+  2. At most ONE service icon (musket or pistol; sabre for a later war), inside the h1, and only when the person has a
+     service record (data/rw_service.json or data/ws_service.json). None in the sub-line, and no other icon, flag or image in the header
      besides the crest.
   3. The sub-line (a plain <div>) shows the places from the profile's dates/places line. When the h1
      already carries life years it holds no year at all, so dates appear once. It is present whenever the
@@ -159,6 +159,10 @@ def audit_page(root, path, rw):
 
 def audit(root="."):
     rw = dict(json.load(open(os.path.join(root, "data", "rw_service.json"))))
+    _ws = os.path.join(root, "data", "ws_service.json")      # later-war service (sabre icon), same one-icon rule
+    if os.path.exists(_ws):
+        for _s in json.load(open(_ws)):
+            rw.setdefault(_s, "sabre")
     for rec in json.load(open(os.path.join(root, "data", "people.json"))):
         if rec.get("rw"):
             rw.setdefault(rec["slug"], rec["rw"])

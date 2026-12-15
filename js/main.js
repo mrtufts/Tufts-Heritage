@@ -25,7 +25,7 @@ function assetUrl(path) {
   } else {
     url = base + "/" + path;
   }
-  if (/(?:^|\/)icons\/(musket|pistol)\.svg$/.test(path)) {
+  if (/(?:^|\/)icons\/(musket|pistol|sabre)\.svg$/.test(path)) {
     url += (url.indexOf("?") === -1 ? "?" : "&") + "v=" + RW_ICON_VER;
   }
   return url;
@@ -116,6 +116,17 @@ function initPeople() {
           img.title = label;
           img.setAttribute("aria-label", label);
           a.appendChild(img);
+        } else if (x.ws) {
+          var wimg = document.createElement("img");
+          wimg.className = "rw-icon";
+          wimg.src = assetUrl("icons/sabre.svg");
+          wimg.alt = "";
+          wimg.width = 22;
+          wimg.height = 10;
+          var wlabel = x.ws + " service";
+          wimg.title = wlabel;
+          wimg.setAttribute("aria-label", wlabel);
+          a.appendChild(wimg);
         }
         li.appendChild(a);
         li.appendChild(document.createTextNode(" (" + (x.born || "?") + "–" + (x.died || "?") + ")" + (x.era ? " · " + decodeEntities(x.era) : "") + (x.line ? " · " + decodeEntities(x.line) : "")));

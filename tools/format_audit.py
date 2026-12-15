@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Format audit of every built page (figures, captions, credits, doubled punctuation/quotes/dates in headers,
-service-section placement). Run from the repo root after the build:  python3 tools/format_audit.py [--json out.json]
+war-service section placement: right after Life story / Revolutionary service). Run from the repo root after the build:  python3 tools/format_audit.py [--json out.json]
 Complements tools/site_audit.py (h2 order, open-questions box, links, images) and tools/header_audit.py (headers)."""
 import os, re, sys, json, collections
 from bs4 import BeautifulSoup
 
 YEAR = re.compile(r"\b(1[5-9]\d\d|20\d\d)\b")
 REV_FROM, REV_TO = 1765, 1783
+WAR_H2 = ["War of 1812 service", "Mexican War service", "Civil War service", "Spanish-American War service",
+          "World War I service", "World War II service", "Military service"]   # allowed h2 for service in a war after the Revolution
 
 def pages():
     for root, ds, fs in os.walk("."):
@@ -70,6 +72,20 @@ def audit(path, html):
         sub = [d for d in hd.find_all("div") if not d.get("class")]
         if h1 and sub and YEAR.search(txt(h1)) and re.search(r"\b(1[5-9]\d\d)\s*[\u2013-]\s*\d{4}", txt(sub[0])):
             P.append(("header-dates", "years in sub-line and h1: " + txt(sub[0])[:60]))
+    # war-service placement: a section for a war after the Revolution (h2 "War of 1812 service", "Civil War service",
+    # ... "Military service", id service-war) sits right after the Revolutionary service slot: after Life story, or after
+    # Revolutionary service when the profile has one, and before Family
+    if path.startswith("profiles/"):
+        h2s = [re.sub(r"^[^A-Za-z]+", "", txt(h)) for h in main.find_all("h2")]
+        wars = [i for i, h in enumerate(h2s) if h in WAR_H2]
+        sw = main.find("section", id="service-war")
+        if sw and not wars: P.append(("service-placement", "section#service-war without an allowed war heading"))
+        for i in wars:
+            if i == 0 or h2s[i - 1] not in ("Life story", "Revolutionary service"):
+                P.append(("service-placement", f"war-service heading '{h2s[i]}' not right after Life story / Revolutionary service"))
+            if i + 1 >= len(h2s) or h2s[i + 1] == "Revolutionary service":
+                P.append(("service-placement", f"war-service heading '{h2s[i]}' not before Family"))
+        if len(wars) > 1: P.append(("service-placement", "more than one war-service section"))
     return P
 
 if __name__ == "__main__":

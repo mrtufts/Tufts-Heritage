@@ -281,6 +281,8 @@ page("people.html", "People | Tufts Lineage &amp; Legacy", "A&ndash;Z Index", "P
   <p class="rw-legend" role="note"><strong>Revolutionary War key:</strong>
     <img class="rw-icon" src="{P}assets/icons/musket.svg" width="22" height="10" alt=""> musket &mdash; extensive military service;
     <img class="rw-icon" src="{P}assets/icons/pistol.svg" width="22" height="10" alt=""> pistol &mdash; limited service or support of the war effort (including civil office, financing, supply, or care of the wounded).</p>
+  <p class="rw-legend" role="note"><strong>Later wars key:</strong>
+    <img class="rw-icon" src="{P}assets/icons/sabre.svg" width="22" height="10" alt=""> sabre &mdash; military service in a war after the Revolution (the War of 1812 or the Civil War); hold the pointer over the icon to see which war.</p>
   <div id="people-list"><p class="note">Loading&hellip;</p></div>
   <p class="note">Where several men shared a name, their records are listed together on one page but kept separate, so different people are never combined.</p>
 </section>''')

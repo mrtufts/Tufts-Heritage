@@ -794,7 +794,8 @@
   "era": "19th Century",
   "line": "Son of Gorham Tufts and Esther Clark; grandson of Peter Tufts the Surveyor",
   "town": "New Albany, Indiana",
-  "profile": "profiles/gorham-tufts-1846.html"
+  "profile": "profiles/gorham-tufts-1846.html",
+  "ws": "Civil War"
  },
  {
   "name": "Ann Tufts Richardson (b. 1757)",
@@ -1661,7 +1662,8 @@
   "era": "19th Century",
   "line": "Son of Peter Tufts Jr.; settled in New York State; land agent",
   "town": "Medford, Mass.; later Utica and LeRoy, N.Y.",
-  "profile": "profiles/thomas-tufts-1785.html"
+  "profile": "profiles/thomas-tufts-1785.html",
+  "ws": "War of 1812"
  },
  {
   "name": "Aaron Tufts (1793&ndash;1881)",
@@ -1671,7 +1673,8 @@
   "era": "19th Century",
   "line": "Son of Peter Tufts Jr.; farmer who settled in New York State",
   "town": "Medford, Mass.; later Pavilion, Genesee County, N.Y.",
-  "profile": "profiles/aaron-tufts-1793.html"
+  "profile": "profiles/aaron-tufts-1793.html",
+  "ws": "War of 1812"
  },
  {
   "name": "Lucy Quincy Tufts (1729&ndash;1785)",
@@ -1761,7 +1764,8 @@
   "era": "19th Century",
   "line": "Justice of the peace and woolen manufacturer of Tuftsville, Dudley; son of Aaron and Mary (Stone) Tufts",
   "town": "Charlestown (Somerville), Mass.; Dudley, Mass.",
-  "profile": "profiles/aaron-tufts-dudley.html"
+  "profile": "profiles/aaron-tufts-dudley.html",
+  "ws": "War of 1812"
  },
  {
   "name": "Gardner Tufts (1793&ndash;1863)",
@@ -1772,7 +1776,8 @@
   "line": "Tufts Kinsmen family no. 98-2; son of Lieut. Francis Tufts (41-4)",
   "town": "Boston; Newton",
   "profile": "profiles/gardner-tufts-98-2.html",
-  "new": true
+  "new": true,
+  "ws": "War of 1812"
  },
  {
   "name": "Gardner Tufts of an 1811 cotton letter",

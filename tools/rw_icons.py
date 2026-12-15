@@ -1,7 +1,13 @@
 # Revolutionary War icons: musket = extensive military service;
 # pistol = limited service or support of the war effort.
+# Later wars: sabre = service in a war after the Revolution (data/ws_service.json; the tooltip names the war).
 import re, json, pathlib
 RW_SERVICE = json.load(open("data/rw_service.json"))
+# Service in a war after the Revolution (War of 1812, Civil War, ...): slug -> war name. One generic "sabre" icon,
+# same size and style as the musket and pistol; the tooltip names the war ("War of 1812 service").
+# A person with Revolutionary service keeps the musket or pistol (one icon per name); the war section on the page names the later war.
+WS_SERVICE = json.load(open("data/ws_service.json"))
+WS_KIND = "sabre"
 RW_LABEL = {
     "musket": "Revolutionary War service: extensive",
     "pistol": "Revolutionary War service: limited service or support of the war effort",
@@ -11,12 +17,21 @@ RW_HREF_SLUG = {
     "generations/colonial.html#peter-1728": "peter-tufts-winter-hill",
 }
 
-def RW_icon(slug, pre="{P}"):
+def _kind_label(slug):
     kind = RW_SERVICE.get(slug)
+    if kind:
+        return kind, RW_LABEL[kind]
+    war = WS_SERVICE.get(slug)
+    if war:
+        return WS_KIND, f"{war} service"
+    return None, None
+
+def RW_icon(slug, pre="{P}"):
+    kind, label = _kind_label(slug)
     if not kind:
         return ""
     return (f'<img class="rw-icon" src="{pre}assets/icons/{kind}.svg" width="22" height="10" alt="" '
-            f'title="{RW_LABEL[kind]}" aria-label="{RW_LABEL[kind]}">')
+            f'title="{label}" aria-label="{label}">')
 
 def RW_mark(kind, pre="{P}"):
     """Icon for an individual service entry on a composite page (not keyed to a slug)."""
@@ -26,7 +41,7 @@ def RW_mark(kind, pre="{P}"):
             f'title="{RW_LABEL[kind]}" aria-label="{RW_LABEL[kind]}">')
 
 def _add_icon_to_anchor(attrs, inner, slug, pre):
-    if slug not in RW_SERVICE or 'class="rw-icon"' in inner:
+    if (slug not in RW_SERVICE and slug not in WS_SERVICE) or 'class="rw-icon"' in inner:
         return None
     icon = RW_icon(slug, pre)
     if re.search(r'<h[1-6]\b', inner, re.I):
@@ -73,7 +88,7 @@ def RW_apply(html, pre, path=None):
     if path and path.startswith("profiles/") and path.endswith(".html"):
         slug = path[len("profiles/"):-5]
         hm = re.search(r'<header[^>]*>.*?<h1>(.*?)</h1>', html, re.S)
-        if slug in RW_SERVICE and hm and 'class="rw-icon"' not in hm.group(1):
+        if (slug in RW_SERVICE or slug in WS_SERVICE) and hm and 'class="rw-icon"' not in hm.group(1):
             html = re.sub(r'(<header[^>]*>\s*.*?<h1>)(.*?)(</h1>)',
                           lambda m: m.group(1) + m.group(2) + RW_icon(slug, pre) + m.group(3),
                           html, count=1, flags=re.S)
@@ -117,6 +132,14 @@ def RW_finalize():
                 changed = True
         elif "rw" in rec:
             rec.pop("rw")
+            changed = True
+        war = WS_SERVICE.get(rec.get("slug")) if not kind else None
+        if war:
+            if rec.get("ws") != war:
+                rec["ws"] = war
+                changed = True
+        elif "ws" in rec:
+            rec.pop("ws")
             changed = True
     if changed:
         people_path.write_text(json.dumps(people, indent=2) + "\n")
