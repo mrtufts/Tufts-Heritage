@@ -267,3 +267,14 @@ if _ha.returncode != 0:
     print("!" * 70)
     if os.environ.get("HEADER_AUDIT", "fail") != "warn":
         raise SystemExit(1)
+
+# Format audit (Dec 15, 2026): figures need an image (or video/map), a caption and a span.credit source beside it;
+# no doubled periods after abbreviations. FORMAT_AUDIT=warn prints without failing.
+_fa = _ha_sp.run([_ha_sys.executable, "tools/format_audit.py"], capture_output=True, text=True)
+print(_fa.stdout, end="")
+if _fa.returncode != 0:
+    print("!" * 70)
+    print("FORMAT AUDIT FAILED: fix the generator or the page data, not the built HTML")
+    print("!" * 70)
+    if os.environ.get("FORMAT_AUDIT", "fail") != "warn":
+        raise SystemExit(1)
