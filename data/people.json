@@ -3160,6 +3160,17 @@
   "profile": "profiles/martha-tufts-106-4.html"
  },
  {
+  "name": "Grimes Tufts, cordwainer (1773&ndash;1805)",
+  "slug": "grimes-tufts-96-2",
+  "born": "1773",
+  "died": "1805",
+  "era": "19th Century",
+  "line": "Tufts Kinsmen family no. 96-2; son of Lieut. Grimes Tufts",
+  "town": "Lynn, Mass.",
+  "profile": "profiles/grimes-tufts-96-2.html",
+  "new": true
+},
+{
   "name": "Andrew Tufts (1793&ndash;1818)",
   "slug": "andrew-tufts-106-5",
   "born": "1793",
