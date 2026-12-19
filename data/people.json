@@ -3247,7 +3247,8 @@
     "era": "19th Century",
     "line": "Peter (1617) → Jonathan → James → William → Lieut. Grimes → Grimes",
     "town": "Lynn, Danvers and Salem, Mass.",
-    "profile": "profiles/grimes-tufts-231-3.html"
+    "profile": "profiles/grimes-tufts-231-3.html",
+    "new": true
   },
   {
     "name": "Eliza (Tufts) Sweetser (1800–after 1841)",
@@ -3257,7 +3258,8 @@
     "era": "19th Century",
     "line": "Peter (1617) → Jonathan → James → William → Lieut. Grimes → Ivory",
     "town": "Salem and Lynn, Mass.; Danville, Vt.",
-    "profile": "profiles/eliza-tufts-sweetser-232-2.html"
+    "profile": "profiles/eliza-tufts-sweetser-232-2.html",
+    "new": true
   },
   {
     "name": "Sarah Turell (Tufts) Floyd (1802–c. 1839–45)",
@@ -3267,7 +3269,8 @@
     "era": "19th Century",
     "line": "Peter (1617) → Jonathan → James → William → Lieut. Grimes → Ivory",
     "town": "Lynn, Mass.; Albany, N.Y.",
-    "profile": "profiles/sarah-turell-tufts-floyd-232-3.html"
+    "profile": "profiles/sarah-turell-tufts-floyd-232-3.html",
+    "new": true
   },
   {
     "name": "Aaron Tufts (1805–1836)",
@@ -3277,6 +3280,57 @@
     "era": "19th Century",
     "line": "Peter (1617) → Jonathan → James → William → Lieut. Grimes → Ivory",
     "town": "Saugus and Lynn, Mass.",
-    "profile": "profiles/aaron-tufts-232-5.html"
+    "profile": "profiles/aaron-tufts-232-5.html",
+    "new": true
+  },
+  {
+    "name": "Albert Tufts (1809–1845)",
+    "slug": "albert-tufts-233-1",
+    "born": "1809",
+    "died": "1845",
+    "era": "19th Century",
+    "line": "Peter (1617) → Jonathan → James → William → Lieut. Grimes → Ivory",
+    "town": "Salem and Cambridge, Mass.",
+    "profile": "profiles/albert-tufts-233-1.html"
+  },
+  {
+    "name": "Francis Henry Tufts (1811–1886)",
+    "slug": "francis-henry-tufts-233-2",
+    "born": "1811",
+    "died": "1886",
+    "era": "19th Century",
+    "line": "Peter (1617) → Jonathan → James → William → Lieut. Grimes → Ivory",
+    "town": "Salem and East Cambridge, Mass.",
+    "profile": "profiles/francis-henry-tufts-233-2.html"
+  },
+  {
+    "name": "Sarah Turell (Tufts) Sumner (1813–1839)",
+    "slug": "sarah-turell-tufts-sumner-233-3",
+    "born": "1813",
+    "died": "1839",
+    "era": "19th Century",
+    "line": "Peter (1617) → Jonathan → James → William → Lieut. Grimes → Ivory",
+    "town": "Salem and Lynn, Mass.",
+    "profile": "profiles/sarah-turell-tufts-sumner-233-3.html"
+  },
+  {
+    "name": "Ebenezer Turell Tufts (1815–1871)",
+    "slug": "ebenezer-turell-tufts-233-4",
+    "born": "1815",
+    "died": "1871",
+    "era": "19th Century",
+    "line": "Peter (1617) → Jonathan → James → William → Lieut. Grimes → Ivory",
+    "town": "Salem and Cambridge, Mass.",
+    "profile": "profiles/ebenezer-turell-tufts-233-4.html"
+  },
+  {
+    "name": "Nancy Turell (Tufts) Hobbs (1817–1848)",
+    "slug": "nancy-turell-tufts-hobbs-233-5",
+    "born": "1817",
+    "died": "1848",
+    "era": "19th Century",
+    "line": "Peter (1617) → Jonathan → James → William → Lieut. Grimes → Ivory",
+    "town": "Marblehead and Cambridge, Mass.",
+    "profile": "profiles/nancy-turell-tufts-hobbs-233-5.html"
   }
 ]
