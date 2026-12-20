@@ -3421,5 +3421,75 @@
     "line": "Tufts Kinsmen family no. 99-3",
     "town": "Lynn, Mass.",
     "profile": "profiles/samuel-tufts-99-3.html"
+  },
+  {
+    "name": "Lucy (Tufts) Sawyer (1807–1884)",
+    "slug": "lucy-tufts-sawyer-138-1",
+    "born": "1807",
+    "died": "1884",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 138-1",
+    "town": "Charlestown, Fairhaven, Cambridge, and Somerville, Mass.",
+    "profile": "profiles/lucy-tufts-sawyer-138-1.html"
+  },
+  {
+    "name": "Mary Tufts (1810–1862)",
+    "slug": "mary-tufts-138-2",
+    "born": "1810",
+    "died": "1862",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 138-2",
+    "town": "Charlestown (Somerville), Mass.",
+    "profile": "profiles/mary-tufts-138-2.html"
+  },
+  {
+    "name": "Louisa (Tufts) Sawyer (1812–1890)",
+    "slug": "louisa-tufts-sawyer-138-3",
+    "born": "1812",
+    "died": "1890",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 138-3",
+    "town": "Charlestown and Somerville, Mass.",
+    "profile": "profiles/louisa-tufts-sawyer-138-3.html"
+  },
+  {
+    "name": "Isaac Grandville Tufts Jr. (1814–1876)",
+    "slug": "isaac-grandville-tufts-jr-138-4",
+    "born": "1814",
+    "died": "1876",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 138-4",
+    "town": "Charlestown, Boston, and Cambridge, Mass.",
+    "profile": "profiles/isaac-grandville-tufts-jr-138-4.html"
+  },
+  {
+    "name": "Anna Maria (Tufts) Sawyer (1816–1871)",
+    "slug": "anna-maria-tufts-sawyer-138-5",
+    "born": "1816",
+    "died": "1871",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 138-5",
+    "town": "Charlestown and Somerville, Mass.",
+    "profile": "profiles/anna-maria-tufts-sawyer-138-5.html"
+  },
+  {
+    "name": "Timothy Tufts, Inventor (1818–1910)",
+    "slug": "timothy-tufts-138-6",
+    "born": "1818",
+    "died": "1910",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 138-6",
+    "town": "Charlestown and Somerville, Mass.",
+    "profile": "profiles/timothy-tufts-138-6.html"
+  },
+  {
+    "name": "George Tufts (1822–1889)",
+    "slug": "george-tufts-138-7",
+    "born": "1822",
+    "died": "1889",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 138-7",
+    "town": "Charlestown and Somerville, Mass.",
+    "profile": "profiles/george-tufts-138-7.html"
   }
 ]
