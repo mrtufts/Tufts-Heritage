@@ -3701,5 +3701,105 @@
     "line": "Tufts Kinsmen family no. 104-1",
     "town": "Pembroke, N.H.",
     "profile": "profiles/sally-tufts-104-1.html"
+  },
+  {
+    "name": "Hannah (Tufts) Smith (1776–1862)",
+    "slug": "hannah-tufts-smith-91-1",
+    "born": "1776",
+    "died": "1862",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 91-1",
+    "town": "New Gloucester and Portland, Maine",
+    "profile": "profiles/hannah-tufts-smith-91-1.html"
+  },
+  {
+    "name": "Abigail (Tufts) Atwood (1778–1841)",
+    "slug": "abigail-tufts-atwood-91-2",
+    "born": "1778",
+    "died": "1841",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 91-2",
+    "town": "New Gloucester, Maine",
+    "profile": "profiles/abigail-tufts-atwood-91-2.html"
+  },
+  {
+    "name": "Esther (Tufts) Nash (1779–1812)",
+    "slug": "esther-tufts-nash-91-3",
+    "born": "1779",
+    "died": "1812",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 91-3",
+    "town": "New Gloucester and Gray, Maine",
+    "profile": "profiles/esther-tufts-nash-91-3.html"
+  },
+  {
+    "name": "Rebecca (Tufts) Megquire (b. 1782)",
+    "slug": "rebecca-tufts-megquire-91-4",
+    "born": "1782",
+    "died": "",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 91-4",
+    "town": "New Gloucester, Maine",
+    "profile": "profiles/rebecca-tufts-megquire-91-4.html"
+  },
+  {
+    "name": "John Tufts Jr. (1784–1847)",
+    "slug": "john-tufts-jr-91-5",
+    "born": "1784",
+    "died": "1847",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 91-5",
+    "town": "New Gloucester, Maine",
+    "profile": "profiles/john-tufts-jr-91-5.html"
+  },
+  {
+    "name": "Sarah “Sally” (Tufts) Bradbury (b. 1786)",
+    "slug": "sarah-tufts-bradbury-91-6",
+    "born": "1786",
+    "died": "",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 91-6",
+    "town": "New Gloucester, Maine",
+    "profile": "profiles/sarah-tufts-bradbury-91-6.html"
+  },
+  {
+    "name": "Betsey (Tufts) Munro (b. 1788)",
+    "slug": "betsey-tufts-munro-91-7",
+    "born": "1788",
+    "died": "",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 91-7",
+    "town": "New Gloucester, Maine",
+    "profile": "profiles/betsey-tufts-munro-91-7.html"
+  },
+  {
+    "name": "Mary “Polly” (Tufts) Damon (1790–1816)",
+    "slug": "mary-tufts-damon-91-8",
+    "born": "1790",
+    "died": "1816",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 91-8",
+    "town": "New Gloucester and Gray, Maine",
+    "profile": "profiles/mary-tufts-damon-91-8.html"
+  },
+  {
+    "name": "Simeon Tufts (b. 1794)",
+    "slug": "simeon-tufts-91-9",
+    "born": "1794",
+    "died": "",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 91-9",
+    "town": "New Gloucester, Maine",
+    "profile": "profiles/simeon-tufts-91-9.html"
+  },
+  {
+    "name": "Joanna (Tufts) Johnson (1797–1873)",
+    "slug": "joanna-tufts-johnson-91-10",
+    "born": "1797",
+    "died": "1873",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 91-10",
+    "town": "New Gloucester and Portland, Maine",
+    "profile": "profiles/joanna-tufts-johnson-91-10.html"
   }
 ]
