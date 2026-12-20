@@ -3346,7 +3346,8 @@
     "era": "19th Century",
     "line": "Peter (1617) → Jonathan → James → William → Lieut. Grimes → Aaron",
     "town": "Salem, Mass.",
-    "profile": "profiles/mary-ann-tufts-arrington-234-1.html"
+    "profile": "profiles/mary-ann-tufts-arrington-234-1.html",
+    "new": true
   },
   {
     "name": "Sarah Burden (Tufts) Pitman (1807–1890s)",
@@ -3356,7 +3357,8 @@
     "era": "19th Century",
     "line": "Peter (1617) → Jonathan → James → William → Lieut. Grimes → William",
     "town": "Salem, Mass. and Detroit, Mich.",
-    "profile": "profiles/sarah-burden-tufts-pitman-235-1.html"
+    "profile": "profiles/sarah-burden-tufts-pitman-235-1.html",
+    "new": true
   },
   {
     "name": "Richard Palmer Tufts (1813–1859)",
@@ -3366,7 +3368,8 @@
     "era": "19th Century",
     "line": "Peter (1617) → Jonathan → James → William → Lieut. Grimes → William",
     "town": "Salem and Danvers, Mass.",
-    "profile": "profiles/richard-palmer-tufts-235-3.html"
+    "profile": "profiles/richard-palmer-tufts-235-3.html",
+    "new": true
   },
   {
     "name": "Samuel C. Tufts (1816–1864)",
@@ -3376,6 +3379,47 @@
     "era": "19th Century",
     "line": "Peter (1617) → Jonathan → James → William → Lieut. Grimes → William",
     "town": "Salem and Cambridge, Mass.",
-    "profile": "profiles/samuel-c-tufts-235-5.html"
+    "profile": "profiles/samuel-c-tufts-235-5.html",
+    "new": true
+  },
+  {
+    "name": "Capt. Andrew William Tufts (1799–1855)",
+    "slug": "andrew-william-tufts-107-3",
+    "born": "1799",
+    "died": "1855",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 107-3",
+    "town": "Worcester and Lynn, Mass.; New Orleans and Jackson, La.",
+    "profile": "profiles/andrew-william-tufts-107-3.html"
+  },
+  {
+    "name": "Jane (Tufts) Lewis Mansfield Putnam (1789–1837)",
+    "slug": "jane-tufts-lewis-mansfield-putnam-99-1",
+    "born": "1789",
+    "died": "1837",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 99-1",
+    "town": "Lynn and Saugus, Mass.",
+    "profile": "profiles/jane-tufts-lewis-mansfield-putnam-99-1.html"
+  },
+  {
+    "name": "David Tufts Jr. (1791–1833)",
+    "slug": "david-tufts-jr-99-2",
+    "born": "1791",
+    "died": "1833",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 99-2",
+    "town": "Lynn, Mass.",
+    "profile": "profiles/david-tufts-jr-99-2.html"
+  },
+  {
+    "name": "Samuel Tufts (1794–1853)",
+    "slug": "samuel-tufts-99-3",
+    "born": "1794",
+    "died": "1853",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 99-3",
+    "town": "Lynn, Mass.",
+    "profile": "profiles/samuel-tufts-99-3.html"
   }
 ]
