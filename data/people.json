@@ -5081,5 +5081,55 @@
     "line": "(TKA-255-6)",
     "town": "Cincinnati, Ohio; New Orleans, La.",
     "profile": "profiles/andrew-william-tufts-jr-255-6.html"
+  },
+  {
+    "name": "Susanna (Tufts) Richardson (1756&ndash;1806)",
+    "slug": "susanna-tufts-richardson-93-2",
+    "born": "1756",
+    "died": "1806",
+    "era": "The Revolution",
+    "line": "(TKA-93-2)",
+    "town": "Medford; Billerica, Mass.",
+    "profile": "profiles/susanna-tufts-richardson-93-2.html"
+  },
+  {
+    "name": "Eleanor (Tufts) Green (b. 1759)",
+    "slug": "eleanor-tufts-green-93-3",
+    "born": "1759",
+    "died": "",
+    "era": "The Revolution",
+    "line": "(TKA-93-3)",
+    "town": "Medford, Mass.",
+    "profile": "profiles/eleanor-tufts-green-93-3.html"
+  },
+  {
+    "name": "William Tufts, Distiller (1764&ndash;1806)",
+    "slug": "william-tufts-93-5",
+    "born": "1764",
+    "died": "1806",
+    "era": "19th Century",
+    "line": "(TKA-93-5)",
+    "town": "Medford; Boston, Mass.",
+    "profile": "profiles/william-tufts-93-5.html"
+  },
+  {
+    "name": "Aaron Tufts, Soldier (baptized 1740)",
+    "slug": "aaron-tufts-40-4",
+    "born": "1740",
+    "died": "",
+    "era": "Colonial",
+    "line": "(TKA-40-4)",
+    "town": "Medford; Lancaster, Mass.",
+    "profile": "profiles/aaron-tufts-40-4.html"
+  },
+  {
+    "name": "Aaron Tufts of Eastford (1726&ndash;1809)",
+    "slug": "aaron-tufts-1726",
+    "born": "1726",
+    "died": "1809",
+    "era": "Colonial",
+    "line": "(TKA-7-8)",
+    "town": "Medford, Mass.; Ashford (Eastford), Conn.",
+    "profile": "profiles/aaron-tufts-1726.html"
   }
 ]

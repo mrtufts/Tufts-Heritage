@@ -163,7 +163,8 @@ def run():
         curk = {re.sub(r"^https?://(www\.)?", "", re.sub(r"^(\.\./)+", "", c[1])).rstrip("/") for c in cur}
         items = cur + [i for i in collect(soup, s) if re.sub(r"^https?://(www\.)?", "", re.sub(r"^(\.\./)+", "", i[1])).rstrip("/") not in curk]
         sec = section(items, "../")
-        div = re.search(r'<svg class="divider".*?</svg>', t, flags=re.S).group(0)
+        _dm = re.search(r'<svg class="divider".*?</svg>', t, flags=re.S)
+        div = _dm.group(0) if _dm else ''  # profiles built without a divider (Families 249-255) get the section without one
         if s in BLOG_KEEP: sec = sec.replace("</section>", '<div class="flag"><h3>&#9873; Unverified</h3><p>' + BLOG_KEEP[s][2] + '</p></div></section>', 1)
         t = re.sub(r'<a href="https?://tuftsgenealogy\.blogspot\.com[^"]*">(.*?)</a>', r"\1", t) if s not in BLOG_KEEP else t
         t = t.replace("</main>", div + "\n" + sec + "\n</main>", 1)
