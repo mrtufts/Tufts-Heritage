@@ -3541,5 +3541,95 @@
     "line": "Tufts Kinsmen family no. 86-7",
     "town": "Medford, Mass.",
     "profile": "profiles/abigail-tufts-86-7.html"
+  },
+  {
+    "name": "George Tufts Jr. (1768–1818)",
+    "slug": "george-tufts-jr-95-1",
+    "born": "1768",
+    "died": "1818",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 95-1",
+    "town": "Medford, Boston, Billerica, and Concord, Mass.",
+    "profile": "profiles/george-tufts-jr-95-1.html"
+  },
+  {
+    "name": "Joseph Tufts Jr., Cooper (1770–1824)",
+    "slug": "joseph-tufts-jr-95-2",
+    "born": "1770",
+    "died": "1824",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 95-2",
+    "town": "Medford and Boston, Mass.",
+    "profile": "profiles/joseph-tufts-jr-95-2.html"
+  },
+  {
+    "name": "Elizabeth “Betsy” Tufts (1778–1796)",
+    "slug": "elizabeth-tufts-95-4",
+    "born": "1778",
+    "died": "1796",
+    "era": "The Revolution",
+    "line": "Tufts Kinsmen family no. 95-4",
+    "town": "Medford, Mass.",
+    "profile": "profiles/elizabeth-tufts-95-4.html"
+  },
+  {
+    "name": "John Tufts (1781–1826)",
+    "slug": "john-tufts-95-5",
+    "born": "1781",
+    "died": "1826",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 95-5",
+    "town": "Medford, Mass.",
+    "profile": "profiles/john-tufts-95-5.html"
+  },
+  {
+    "name": "Call Tufts (1785–after 1858)",
+    "slug": "call-tufts-95-6",
+    "born": "1785",
+    "died": "",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 95-6",
+    "town": "Medford, Billerica, and Lowell, Mass.",
+    "profile": "profiles/call-tufts-95-6.html"
+  },
+  {
+    "name": "Mildred (Tufts) Bates (1756–1785)",
+    "slug": "mildred-tufts-bates-88-1",
+    "born": "1756",
+    "died": "1785",
+    "era": "The Revolution",
+    "line": "Tufts Kinsmen family no. 88-1",
+    "town": "Boston, Mass.",
+    "profile": "profiles/mildred-tufts-bates-88-1.html"
+  },
+  {
+    "name": "Hannah Tufts (1762–1804)",
+    "slug": "hannah-tufts-88-2",
+    "born": "1762",
+    "died": "1804",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 88-2",
+    "town": "Boston, Mass.",
+    "profile": "profiles/hannah-tufts-88-2.html"
+  },
+  {
+    "name": "Mary (Tufts) Bradford (abt. 1762–1828)",
+    "slug": "mary-tufts-bradford-88-3",
+    "born": "1762",
+    "died": "1828",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 88-3",
+    "town": "Boston, Mass.",
+    "profile": "profiles/mary-tufts-bradford-88-3.html"
+  },
+  {
+    "name": "Ann (Tufts) Merchant Bradford (abt. 1764–1826)",
+    "slug": "ann-tufts-merchant-bradford-88-4",
+    "born": "1764",
+    "died": "1826",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 88-4",
+    "town": "Boston, Mass.",
+    "profile": "profiles/ann-tufts-merchant-bradford-88-4.html"
   }
 ]
