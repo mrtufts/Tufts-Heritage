@@ -4811,5 +4811,45 @@
     "line": "(TKA-209-7)",
     "town": "West Cambridge (now Arlington); Boston; East Cambridge",
     "profile": "profiles/caroline-tufts-ryan-209-7.html"
+  },
+  {
+    "name": "Samuel Tufts Jr., Shoemaker (1817&ndash;1902)",
+    "slug": "samuel-tufts-jr-257-1",
+    "born": "1817",
+    "died": "1902",
+    "era": "19th Century",
+    "line": "(TKA-257-1)",
+    "town": "Wilmington; Lynn; Woburn",
+    "profile": "profiles/samuel-tufts-jr-257-1.html"
+  },
+  {
+    "name": "Allen Tufts, Cordwainer (b. 1822)",
+    "slug": "allen-tufts-257-4",
+    "born": "1822",
+    "died": "",
+    "era": "19th Century",
+    "line": "(TKA-257-4)",
+    "town": "Maine; Woburn; Mill Creek, Pa.",
+    "profile": "profiles/allen-tufts-257-4.html"
+  },
+  {
+    "name": "Joseph Warren Tufts, Railway Conductor (1831&ndash;1894)",
+    "slug": "joseph-warren-tufts-259-1",
+    "born": "1831",
+    "died": "1894",
+    "era": "19th Century",
+    "line": "(TKA-259-1)",
+    "town": "Newton; Boston; Somerville",
+    "profile": "profiles/joseph-warren-tufts-259-1.html"
+  },
+  {
+    "name": "Eliza Matilda (Tufts) Eaton (1840&ndash;1865)",
+    "slug": "eliza-matilda-tufts-eaton-260-1",
+    "born": "1840",
+    "died": "1865",
+    "era": "19th Century",
+    "line": "(TKA-260-1)",
+    "town": "Brookline; Worcester; Boston",
+    "profile": "profiles/eliza-matilda-tufts-eaton-260-1.html"
   }
 ]
