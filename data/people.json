@@ -95,7 +95,7 @@
     "born": "1713",
     "died": "1783",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 13-6",
+    "line": "(TKA-13-6)",
     "town": "Charlestown; Medford",
     "profile": "profiles/william-tufts-13-6.html",
     "rw": "musket"
@@ -106,7 +106,7 @@
     "born": "1731",
     "died": "1778",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 15-2",
+    "line": "(TKA-15-2)",
     "town": "Medford",
     "profile": "profiles/joseph-tufts-jr-15-2.html",
     "rw": "pistol"
@@ -117,7 +117,7 @@
     "born": "1732",
     "died": "1818",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 15-3",
+    "line": "(TKA-15-3)",
     "town": "Medford",
     "profile": "profiles/samuel-tufts-15-3.html",
     "rw": "pistol",
@@ -129,7 +129,7 @@
     "born": "1741",
     "died": "1784",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 15-7",
+    "line": "(TKA-15-7)",
     "town": "Medford",
     "profile": "profiles/nathan-tufts-15-7.html",
     "rw": "pistol",
@@ -141,7 +141,7 @@
     "born": "1744",
     "died": "1833",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 20-1",
+    "line": "(TKA-20-1)",
     "town": "Medford; Lincoln Co., Me.; Farmington, Me.; Ohio",
     "profile": "profiles/francis-tufts-20-1.html",
     "rw": "musket"
@@ -152,7 +152,7 @@
     "born": "1704",
     "died": "1769",
     "era": "Colonial",
-    "line": "Tufts Kinsmen family no. 13-1",
+    "line": "(TKA-13-1)",
     "town": "Medford",
     "profile": "profiles/james-tufts-13-1.html",
     "new": true
@@ -163,7 +163,7 @@
     "born": "1705",
     "died": "1753",
     "era": "Colonial",
-    "line": "Tufts Kinsmen family no. 13-1 (wife)",
+    "line": "(TKA-13-1) (wife)",
     "town": "Medford",
     "profile": "profiles/lydia-hall-tufts.html",
     "new": true
@@ -174,7 +174,7 @@
     "born": "1726",
     "died": "1786",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 36-2",
+    "line": "(TKA-36-2)",
     "town": "Medford",
     "profile": "profiles/james-tufts-jr-36-2.html",
     "rw": "pistol",
@@ -186,7 +186,7 @@
     "born": "1737",
     "died": "1809",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 36-7",
+    "line": "(TKA-36-7)",
     "town": "Medford",
     "profile": "profiles/ebenezer-tufts-36-7.html",
     "rw": "pistol",
@@ -198,7 +198,7 @@
     "born": "1739",
     "died": "1784",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 36-8",
+    "line": "(TKA-36-8)",
     "town": "Medford",
     "profile": "profiles/jonathan-tufts-36-8.html",
     "rw": "pistol",
@@ -210,7 +210,7 @@
     "born": "1744",
     "died": "1823",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 36-10",
+    "line": "(TKA-36-10)",
     "town": "Medford",
     "profile": "profiles/isaac-tufts-36-10.html",
     "rw": "musket",
@@ -222,7 +222,7 @@
     "born": "1724",
     "died": "1799",
     "era": "Colonial",
-    "line": "Tufts Kinsmen family no. 36-1",
+    "line": "(TKA-36-1)",
     "town": "Menotomy (Arlington)",
     "profile": "profiles/lydia-tufts-perry-36-1.html",
     "new": true
@@ -233,7 +233,7 @@
     "born": "1728",
     "died": "1797",
     "era": "Colonial",
-    "line": "Tufts Kinsmen family no. 36-3",
+    "line": "(TKA-36-3)",
     "town": "Medford; Dartmouth, Nova Scotia",
     "profile": "profiles/gershom-tufts-36-3.html",
     "new": true
@@ -244,7 +244,7 @@
     "born": "1733",
     "died": "1754",
     "era": "Colonial",
-    "line": "Tufts Kinsmen family no. 36-5",
+    "line": "(TKA-36-5)",
     "town": "Medford",
     "profile": "profiles/elizabeth-tufts-teel-36-5.html",
     "new": true
@@ -255,7 +255,7 @@
     "born": "1742",
     "died": "1818",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 36-9",
+    "line": "(TKA-36-9)",
     "town": "Medford",
     "profile": "profiles/ruth-tufts-binford-36-9.html",
     "new": true
@@ -266,7 +266,7 @@
     "born": "1736",
     "died": "1782",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 40-2",
+    "line": "(TKA-40-2)",
     "town": "Medford",
     "profile": "profiles/william-tufts-40-2.html",
     "rw": "pistol"
@@ -277,7 +277,7 @@
     "born": "1744",
     "died": "1805",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 40-6",
+    "line": "(TKA-40-6)",
     "town": "Medford; Chelsea; Newcastle, Me.",
     "profile": "profiles/moses-tufts-40-6.html",
     "rw": "musket"
@@ -288,7 +288,7 @@
     "born": "1747",
     "died": "1796",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 40-7",
+    "line": "(TKA-40-7)",
     "town": "Medford; Concord",
     "profile": "profiles/george-tufts-40-7.html",
     "rw": "musket"
@@ -299,7 +299,7 @@
     "born": "1748",
     "died": "1808",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 40-8",
+    "line": "(TKA-40-8)",
     "town": "Medford; Lynn",
     "profile": "profiles/grimes-tufts-40-8.html",
     "rw": "musket",
@@ -311,7 +311,7 @@
     "born": "1752",
     "died": "1815",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 41-2",
+    "line": "(TKA-41-2)",
     "town": "Medford",
     "profile": "profiles/samuel-tufts-41-2.html",
     "rw": "musket"
@@ -322,7 +322,7 @@
     "born": "1756",
     "died": "1823",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 41-4",
+    "line": "(TKA-41-4)",
     "town": "Lancaster; Boston",
     "profile": "profiles/francis-tufts-41-4.html",
     "rw": "musket",
@@ -334,7 +334,7 @@
     "born": "1788",
     "died": "1866",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 98-1; son of Lieut. Francis Tufts (41-4)",
+    "line": "(TKA-98-1); son of Lieut. Francis Tufts (41-4)",
     "town": "Boston; East Weymouth",
     "profile": "profiles/francis-tufts-98-1.html"
   },
@@ -344,7 +344,7 @@
     "born": "1763",
     "died": "1823",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 41-7",
+    "line": "(TKA-41-7)",
     "town": "Medford; Billerica; Lynn",
     "profile": "profiles/david-tufts-41-7.html",
     "rw": "musket",
@@ -356,7 +356,7 @@
     "born": "1761",
     "died": "1836",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 43-3",
+    "line": "(TKA-43-3)",
     "town": "Medford; Worcester",
     "profile": "profiles/andrew-tufts-43-3.html",
     "rw": "musket"
@@ -367,7 +367,7 @@
     "born": "1757",
     "died": "1836",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 44-1",
+    "line": "(TKA-44-1)",
     "town": "Medford",
     "profile": "profiles/hannah-tufts-thompson-44-1.html",
     "new": true
@@ -378,7 +378,7 @@
     "born": "1759",
     "died": "1852",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 44-2",
+    "line": "(TKA-44-2)",
     "town": "Medford",
     "profile": "profiles/susanna-tufts-44-2.html",
     "new": true
@@ -389,7 +389,7 @@
     "born": "1761",
     "died": "1803",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 44-3",
+    "line": "(TKA-44-3)",
     "town": "Medford",
     "profile": "profiles/samuel-tufts-44-3.html",
     "rw": "musket",
@@ -401,7 +401,7 @@
     "born": "1767",
     "died": "1835",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 44-6",
+    "line": "(TKA-44-6)",
     "town": "Medford; Roxbury",
     "profile": "profiles/gershom-tufts-44-6.html",
     "new": true
@@ -412,7 +412,7 @@
     "born": "",
     "died": "",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 49-2",
+    "line": "(TKA-49-2)",
     "town": "Prospect Hill (Somerville)",
     "profile": "profiles/john-tufts-49-2.html",
     "rw": "pistol"
@@ -434,7 +434,7 @@
     "born": "1755",
     "died": "",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 22-1",
+    "line": "(TKA-22-1)",
     "town": "Windham, Conn.; Ashford; Stephentown, N.Y.; Ludlow, Mass.",
     "profile": "profiles/john-tufts-22-1.html",
     "rw": "musket",
@@ -446,7 +446,7 @@
     "born": "1757",
     "died": "1834",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 25-3",
+    "line": "(TKA-25-3)",
     "town": "Lee, N.H.",
     "profile": "profiles/thomas-tufts-25-3.html",
     "rw": "pistol"
@@ -457,7 +457,7 @@
     "born": "1759",
     "died": "",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 25-4",
+    "line": "(TKA-25-4)",
     "town": "Lee, N.H.",
     "profile": "profiles/eliphalet-tufts-25-4.html",
     "rw": "musket"
@@ -468,7 +468,7 @@
     "born": "1758",
     "died": "1819",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 28-11",
+    "line": "(TKA-28-11)",
     "town": "Nova Scotia; Boston; near Quoddy Point, Me.",
     "profile": "profiles/samuel-tufts-28-11.html"
   },
@@ -478,7 +478,7 @@
     "born": "1750",
     "died": "1801",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 29-1",
+    "line": "(TKA-29-1)",
     "town": "Medford; Boston; Cape Town",
     "profile": "profiles/simon-tufts-29-1.html"
   },
@@ -488,7 +488,7 @@
     "born": "1750",
     "died": "1848",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 35-8",
+    "line": "(TKA-35-8)",
     "town": "Schoharie, N.Y.; Ohio; Elkhart, Ind.",
     "profile": "profiles/william-tuffs-35-8.html",
     "rw": "pistol"
@@ -499,7 +499,7 @@
     "born": "1752",
     "died": "1827",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 35-9",
+    "line": "(TKA-35-9)",
     "town": "Portsmouth, N.H.; Bethel, Vt.",
     "profile": "profiles/nathan-tuffs-35-9.html",
     "rw": "musket"
@@ -1786,7 +1786,7 @@
     "born": "1793",
     "died": "1863",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 98-2; son of Lieut. Francis Tufts (41-4)",
+    "line": "(TKA-98-2); son of Lieut. Francis Tufts (41-4)",
     "town": "Boston; Newton",
     "profile": "profiles/gardner-tufts-98-2.html",
     "new": true,
@@ -2235,7 +2235,7 @@
     "born": "1751",
     "died": "1834",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 82-1",
+    "line": "(TKA-82-1)",
     "town": "Medford",
     "profile": "profiles/elizabeth-tufts-82-1.html",
     "new": true
@@ -2246,7 +2246,7 @@
     "born": "1735",
     "died": "1795",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 36-6",
+    "line": "(TKA-36-6)",
     "town": "Medford",
     "profile": "profiles/hannah-tufts-36-6.html",
     "new": true
@@ -2321,7 +2321,7 @@
     "born": "1752",
     "died": "1793",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 82-2",
+    "line": "(TKA-82-2)",
     "town": "Medford; Gloucester",
     "profile": "profiles/mary-tufts-collins-82-2.html",
     "new": true
@@ -2332,7 +2332,7 @@
     "born": "1765",
     "died": "1808",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 82-7",
+    "line": "(TKA-82-7)",
     "town": "Medford",
     "profile": "profiles/mercy-tufts-porter-waite-82-7.html",
     "new": true
@@ -2343,7 +2343,7 @@
     "born": "1772",
     "died": "1816",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 46-1",
+    "line": "(TKA-46-1)",
     "town": "Medford",
     "profile": "profiles/nathan-tufts-46-1.html",
     "new": true
@@ -2354,7 +2354,7 @@
     "born": "1776",
     "died": "1809",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 46-4",
+    "line": "(TKA-46-4)",
     "town": "Medford",
     "profile": "profiles/joseph-tufts-46-4.html",
     "new": true
@@ -2365,7 +2365,7 @@
     "born": "1777",
     "died": "1855",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 46-5",
+    "line": "(TKA-46-5)",
     "town": "Medford",
     "profile": "profiles/hephzibah-tufts-manning-46-5.html",
     "new": true
@@ -2376,7 +2376,7 @@
     "born": "1779",
     "died": "1871",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 46-6",
+    "line": "(TKA-46-6)",
     "town": "Medford",
     "profile": "profiles/elizabeth-tufts-waite-46-6.html",
     "new": true
@@ -2387,7 +2387,7 @@
     "born": "1780",
     "died": "1826",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 46-7",
+    "line": "(TKA-46-7)",
     "town": "Medford",
     "profile": "profiles/ezekiel-tufts-46-7.html",
     "new": true
@@ -2398,7 +2398,7 @@
     "born": "1782",
     "died": "1822",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 46-8",
+    "line": "(TKA-46-8)",
     "town": "Medford",
     "profile": "profiles/andrew-tufts-46-8.html",
     "new": true
@@ -2409,7 +2409,7 @@
     "born": "1759",
     "died": "1826",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 82-5",
+    "line": "(TKA-82-5)",
     "town": "Medford",
     "profile": "profiles/daniel-tufts-82-5.html",
     "new": true
@@ -2420,7 +2420,7 @@
     "born": "1800",
     "died": "1879",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 119-1",
+    "line": "(TKA-119-1)",
     "town": "Royalston; Illinois",
     "profile": "profiles/almanza-tufts-119-1.html",
     "new": true
@@ -2431,7 +2431,7 @@
     "born": "1803",
     "died": "1874",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 119-2",
+    "line": "(TKA-119-2)",
     "town": "Charlestown; Fitchburg",
     "profile": "profiles/nathan-augustine-tufts-119-2.html",
     "new": true
@@ -2442,7 +2442,7 @@
     "born": "1800",
     "died": "1870",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 120-1",
+    "line": "(TKA-120-1)",
     "town": "Lynn",
     "profile": "profiles/moses-bucknam-tufts-120-1.html",
     "new": true
@@ -2453,7 +2453,7 @@
     "born": "1801",
     "died": "1883",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 120-2",
+    "line": "(TKA-120-2)",
     "town": "Medford; Boston",
     "profile": "profiles/nancy-tufts-webster-120-2.html",
     "new": true
@@ -2464,7 +2464,7 @@
     "born": "1802",
     "died": "1826",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 120-3",
+    "line": "(TKA-120-3)",
     "town": "Medford",
     "profile": "profiles/joseph-tufts-1802.html",
     "new": true
@@ -2475,7 +2475,7 @@
     "born": "1803",
     "died": "1889",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 120-4",
+    "line": "(TKA-120-4)",
     "town": "Medford; Brooklyn",
     "profile": "profiles/hephzibah-tufts-blake-120-4.html",
     "new": true
@@ -2486,7 +2486,7 @@
     "born": "1807",
     "died": "1868",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 120-5",
+    "line": "(TKA-120-5)",
     "town": "Medford; Boston",
     "profile": "profiles/elizabeth-tufts-morse-120-5.html",
     "new": true
@@ -2497,7 +2497,7 @@
     "born": "1808",
     "died": "1888",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 121-2",
+    "line": "(TKA-121-2)",
     "town": "Portland, Maine; Boston",
     "profile": "profiles/angeline-tufts-snelling-121-2.html",
     "new": true
@@ -2508,7 +2508,7 @@
     "born": "1809",
     "died": "1866",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 121-3",
+    "line": "(TKA-121-3)",
     "town": "Portland, Maine; Boston",
     "profile": "profiles/christina-tufts-barnes-121-3.html",
     "new": true
@@ -2519,7 +2519,7 @@
     "born": "1814",
     "died": "",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 121-4",
+    "line": "(TKA-121-4)",
     "town": "Portland, Maine; Franklin",
     "profile": "profiles/ellen-maria-tufts-pond-121-4.html",
     "new": true
@@ -2530,7 +2530,7 @@
     "born": "1786",
     "died": "1850",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 191-1",
+    "line": "(TKA-191-1)",
     "town": "Medford",
     "profile": "profiles/cornelius-tufts-191-1.html",
     "new": true
@@ -2541,7 +2541,7 @@
     "born": "1788",
     "died": "1818",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 191-2",
+    "line": "(TKA-191-2)",
     "town": "Medford",
     "profile": "profiles/rhoda-tufts-hill-191-2.html",
     "new": true
@@ -2552,7 +2552,7 @@
     "born": "1790",
     "died": "1869",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 191-3",
+    "line": "(TKA-191-3)",
     "town": "Medford",
     "profile": "profiles/ruth-tufts-osgood-191-3.html",
     "new": true
@@ -2563,7 +2563,7 @@
     "born": "1793",
     "died": "1817",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 191-4",
+    "line": "(TKA-191-4)",
     "town": "Medford",
     "profile": "profiles/tryphena-tufts-henry-191-4.html",
     "new": true
@@ -2574,7 +2574,7 @@
     "born": "1796",
     "died": "1885",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 191-5",
+    "line": "(TKA-191-5)",
     "town": "Medford; Boston",
     "profile": "profiles/pamelia-wyman-tufts-henry-191-5.html",
     "new": true
@@ -2585,7 +2585,7 @@
     "born": "1799",
     "died": "1816",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 191-6",
+    "line": "(TKA-191-6)",
     "town": "Medford",
     "profile": "profiles/lucy-tufts-191-6.html",
     "new": true
@@ -2596,7 +2596,7 @@
     "born": "1789",
     "died": "1860",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 110-1",
+    "line": "(TKA-110-1)",
     "town": "Charlestown; Medford",
     "profile": "profiles/elizabeth-tufts-richardson-110-1.html",
     "new": true
@@ -2607,7 +2607,7 @@
     "born": "1791",
     "died": "1876",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 110-2",
+    "line": "(TKA-110-2)",
     "town": "Charlestown; Wilmington",
     "profile": "profiles/samuel-tufts-110-2.html",
     "new": true
@@ -2618,7 +2618,7 @@
     "born": "1792",
     "died": "1793",
     "era": "18th Century",
-    "line": "Tufts Kinsmen family no. 110-3",
+    "line": "(TKA-110-3)",
     "town": "Charlestown",
     "profile": "profiles/william-tufts-110-3.html",
     "new": true
@@ -2629,7 +2629,7 @@
     "born": "1794",
     "died": "1880",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 110-4",
+    "line": "(TKA-110-4)",
     "town": "Charlestown; Wilmington",
     "profile": "profiles/susan-tufts-morrill-110-4.html",
     "new": true
@@ -2640,7 +2640,7 @@
     "born": "1796",
     "died": "1804",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 110-5",
+    "line": "(TKA-110-5)",
     "town": "Charlestown; Medford",
     "profile": "profiles/john-tufts-110-5.html",
     "new": true
@@ -2651,7 +2651,7 @@
     "born": "1799",
     "died": "1853",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 110-6",
+    "line": "(TKA-110-6)",
     "town": "Charlestown; Gloucester",
     "profile": "profiles/hannah-tufts-stimpson-110-6.html",
     "new": true
@@ -2662,7 +2662,7 @@
     "born": "1790",
     "died": "1812",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 112-1",
+    "line": "(TKA-112-1)",
     "town": "Roxbury; Medford",
     "profile": "profiles/samuel-tufts-112-1.html",
     "new": true
@@ -2673,7 +2673,7 @@
     "born": "1791",
     "died": "1854",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 112-2",
+    "line": "(TKA-112-2)",
     "town": "Roxbury; Malden",
     "profile": "profiles/lucy-tufts-blanchard-112-2.html",
     "new": true
@@ -2684,7 +2684,7 @@
     "born": "1793",
     "died": "1883",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 112-3",
+    "line": "(TKA-112-3)",
     "town": "Medford; Chelsea",
     "profile": "profiles/hannah-tufts-112-3.html",
     "new": true
@@ -2695,7 +2695,7 @@
     "born": "1796",
     "died": "1815",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 112-4",
+    "line": "(TKA-112-4)",
     "town": "Medford",
     "profile": "profiles/elizabeth-tufts-112-4.html",
     "new": true
@@ -2706,7 +2706,7 @@
     "born": "1798",
     "died": "1877",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 112-5",
+    "line": "(TKA-112-5)",
     "town": "Medford; Boston; Chelsea",
     "profile": "profiles/rebecca-burroughs-tufts-low-112-5.html",
     "new": true
@@ -2717,7 +2717,7 @@
     "born": "1800",
     "died": "1822",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 112-6",
+    "line": "(TKA-112-6)",
     "town": "Medford",
     "profile": "profiles/caleb-tufts-112-6.html",
     "new": true
@@ -2728,7 +2728,7 @@
     "born": "1802",
     "died": "1852",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 112-7",
+    "line": "(TKA-112-7)",
     "town": "Medford; Charlestown",
     "profile": "profiles/fanny-tufts-mirick-112-7.html",
     "new": true
@@ -2739,7 +2739,7 @@
     "born": "1807",
     "died": "1844",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 112-8",
+    "line": "(TKA-112-8)",
     "town": "Medford; Newton",
     "profile": "profiles/joseph-tufts-112-8.html",
     "new": true
@@ -2750,7 +2750,7 @@
     "born": "1810",
     "died": "1828",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 112-9",
+    "line": "(TKA-112-9)",
     "town": "Medford",
     "profile": "profiles/susanna-tufts-112-9.html",
     "new": true
@@ -2761,7 +2761,7 @@
     "born": "1764",
     "died": "1845",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 59-1",
+    "line": "(TKA-59-1)",
     "town": "Malden",
     "profile": "profiles/john-tufts-jr-59-1.html",
     "new": true
@@ -2772,7 +2772,7 @@
     "born": "1766",
     "died": "1840",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 59-2",
+    "line": "(TKA-59-2)",
     "town": "Malden",
     "profile": "profiles/asa-tufts-59-2.html",
     "new": true
@@ -2783,7 +2783,7 @@
     "born": "1769",
     "died": "1842",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 59-3",
+    "line": "(TKA-59-3)",
     "town": "Malden; Farmington, Maine",
     "profile": "profiles/josiah-tufts-59-3.html",
     "new": true
@@ -2794,7 +2794,7 @@
     "born": "1774",
     "died": "1779",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 64-1",
+    "line": "(TKA-64-1)",
     "town": "Malden",
     "profile": "profiles/stephen-tufts-64-1.html",
     "new": true
@@ -2805,7 +2805,7 @@
     "born": "1776",
     "died": "1779",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 64-2",
+    "line": "(TKA-64-2)",
     "town": "Malden",
     "profile": "profiles/john-tufts-64-2.html",
     "new": true
@@ -2816,7 +2816,7 @@
     "born": "1779",
     "died": "1826",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 64-3",
+    "line": "(TKA-64-3)",
     "town": "Malden; West Cambridge",
     "profile": "profiles/stephen-tufts-64-3.html",
     "new": true
@@ -2827,7 +2827,7 @@
     "born": "1781",
     "died": "1842",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 64-4",
+    "line": "(TKA-64-4)",
     "town": "Malden",
     "profile": "profiles/hannah-tufts-shute-64-4.html",
     "new": true
@@ -2838,7 +2838,7 @@
     "born": "1784",
     "died": "1820",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 64-5",
+    "line": "(TKA-64-5)",
     "town": "Malden",
     "profile": "profiles/rebecca-tufts-paine-64-5.html",
     "new": true
@@ -2849,7 +2849,7 @@
     "born": "1786",
     "died": "1862",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 64-6",
+    "line": "(TKA-64-6)",
     "town": "Malden",
     "profile": "profiles/nancy-tufts-watkins-64-6.html",
     "new": true
@@ -2860,7 +2860,7 @@
     "born": "1788",
     "died": "1868",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 64-7",
+    "line": "(TKA-64-7)",
     "town": "Malden",
     "profile": "profiles/simon-tufts-64-7.html",
     "new": true
@@ -2871,7 +2871,7 @@
     "born": "1790",
     "died": "1833",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 64-8",
+    "line": "(TKA-64-8)",
     "town": "Malden",
     "profile": "profiles/sarah-tufts-newhall-64-8.html",
     "new": true
@@ -2882,7 +2882,7 @@
     "born": "1792",
     "died": "",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 64-9",
+    "line": "(TKA-64-9)",
     "town": "Malden; Paterson, N.J.",
     "profile": "profiles/mary-tufts-cole-64-9.html",
     "new": true
@@ -2893,7 +2893,7 @@
     "born": "1795",
     "died": "1868",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 64-10",
+    "line": "(TKA-64-10)",
     "town": "Malden",
     "profile": "profiles/joseph-warren-tufts-64-10.html",
     "new": true
@@ -2904,7 +2904,7 @@
     "born": "1764",
     "died": "1842",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 85-1",
+    "line": "(TKA-85-1)",
     "town": "Medford",
     "profile": "profiles/jonathan-tufts-jr-85-1.html",
     "new": true
@@ -2915,7 +2915,7 @@
     "born": "1765",
     "died": "1817",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 85-2",
+    "line": "(TKA-85-2)",
     "town": "Medford; West Cambridge",
     "profile": "profiles/elizabeth-tufts-parker-85-2.html",
     "new": true
@@ -2926,7 +2926,7 @@
     "born": "1767",
     "died": "1787",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 85-3",
+    "line": "(TKA-85-3)",
     "town": "Medford",
     "profile": "profiles/eleazer-tufts-85-3.html",
     "new": true
@@ -2937,7 +2937,7 @@
     "born": "1770",
     "died": "1848",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 85-4",
+    "line": "(TKA-85-4)",
     "town": "Medford",
     "profile": "profiles/charles-tufts-85-4.html",
     "new": true
@@ -2948,7 +2948,7 @@
     "born": "1772",
     "died": "1841",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 85-5",
+    "line": "(TKA-85-5)",
     "town": "Medford; Charlestown",
     "profile": "profiles/simon-tufts-85-5.html",
     "new": true
@@ -2959,7 +2959,7 @@
     "born": "1773",
     "died": "1854",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 85-6",
+    "line": "(TKA-85-6)",
     "town": "Medford; Lynn",
     "profile": "profiles/ammi-tufts-85-6.html",
     "new": true
@@ -2970,7 +2970,7 @@
     "born": "1779",
     "died": "1781",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 85-8",
+    "line": "(TKA-85-8)",
     "town": "Medford",
     "profile": "profiles/ezekiel-tufts-85-8.html",
     "new": true
@@ -2981,7 +2981,7 @@
     "born": "1782",
     "died": "1782",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 85-9",
+    "line": "(TKA-85-9)",
     "town": "Medford",
     "profile": "profiles/ezekiel-tufts-85-9.html",
     "new": true
@@ -2992,7 +2992,7 @@
     "born": "1784",
     "died": "1785",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 85-10",
+    "line": "(TKA-85-10)",
     "town": "Medford",
     "profile": "profiles/amos-tufts-85-10.html",
     "new": true
@@ -3003,7 +3003,7 @@
     "born": "1772",
     "died": "1856",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 54-4",
+    "line": "(TKA-54-4)",
     "town": "Charlestown (Somerville); Medford",
     "profile": "profiles/isaac-tufts-54-4.html",
     "new": true
@@ -3014,7 +3014,7 @@
     "born": "1776",
     "died": "1805",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 129-3",
+    "line": "(TKA-129-3)",
     "town": "Medford; Charlestown (Somerville); Cambridge",
     "profile": "profiles/anna-tufts-129-3.html",
     "new": true
@@ -3025,7 +3025,7 @@
     "born": "1798",
     "died": "1881",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 137-1",
+    "line": "(TKA-137-1)",
     "town": "Charlestown (Somerville); Cambridge",
     "profile": "profiles/anna-tufts-rand-137-1.html",
     "new": true
@@ -3036,7 +3036,7 @@
     "born": "1800",
     "died": "1884",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 137-2",
+    "line": "(TKA-137-2)",
     "town": "Charlestown (Somerville)",
     "profile": "profiles/martha-tufts-137-2.html",
     "new": true
@@ -3047,7 +3047,7 @@
     "born": "1802",
     "died": "1805",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 137-3",
+    "line": "(TKA-137-3)",
     "town": "Charlestown (Somerville)",
     "profile": "profiles/eleanor-tufts-137-3.html",
     "new": true
@@ -3058,7 +3058,7 @@
     "born": "1804",
     "died": "1805",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 137-4",
+    "line": "(TKA-137-4)",
     "town": "Charlestown (Somerville)",
     "profile": "profiles/sally-tufts-137-4.html",
     "new": true
@@ -3069,7 +3069,7 @@
     "born": "1797",
     "died": "",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 66-1",
+    "line": "(TKA-66-1)",
     "town": "Baltimore, Md.; Cecil County, Md.",
     "profile": "profiles/william-tufts-66-1.html",
     "new": true
@@ -3080,7 +3080,7 @@
     "born": "1777",
     "died": "",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 67-1",
+    "line": "(TKA-67-1)",
     "town": "Ashford (Eastford), Conn.",
     "profile": "profiles/abigail-tufts-67-1.html",
     "new": true
@@ -3091,7 +3091,7 @@
     "born": "1783",
     "died": "",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 67-2",
+    "line": "(TKA-67-2)",
     "town": "Ashford (Eastford), Conn.; Sand Lake, N.Y.",
     "profile": "profiles/sally-tufts-bentley-67-2.html",
     "new": true
@@ -3102,7 +3102,7 @@
     "born": "1759",
     "died": "1819",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 43-2",
+    "line": "(TKA-43-2)",
     "town": "Medford; Malden; Westford",
     "profile": "profiles/samuel-tufts-43-2.html",
     "new": true
@@ -3113,7 +3113,7 @@
     "born": "1783",
     "died": "1862",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 106-1",
+    "line": "(TKA-106-1)",
     "town": "Malden; Cleveland, Ohio",
     "profile": "profiles/samuel-tufts-106-1.html",
     "new": true
@@ -3124,7 +3124,7 @@
     "born": "1785",
     "died": "1817",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 106-2",
+    "line": "(TKA-106-2)",
     "town": "Malden",
     "profile": "profiles/mary-paul-tufts-newhall-106-2.html",
     "new": true
@@ -3135,7 +3135,7 @@
     "born": "1789",
     "died": "1854",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 106-3",
+    "line": "(TKA-106-3)",
     "town": "Malden; Milwaukee, Wis.",
     "profile": "profiles/amos-tufts-106-3.html",
     "new": true
@@ -3146,7 +3146,7 @@
     "born": "1798",
     "died": "1868",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 106-6",
+    "line": "(TKA-106-6)",
     "town": "Malden; Westford",
     "profile": "profiles/lois-tufts-davis-106-6.html",
     "new": true
@@ -3157,7 +3157,7 @@
     "born": "1791",
     "died": "1818",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 106-4",
+    "line": "(TKA-106-4)",
     "town": "Malden; Westford",
     "profile": "profiles/martha-tufts-106-4.html",
     "new": true
@@ -3168,7 +3168,7 @@
     "born": "1773",
     "died": "1805",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 96-2; son of Lieut. Grimes Tufts",
+    "line": "(TKA-96-2); son of Lieut. Grimes Tufts",
     "town": "Lynn, Mass.",
     "profile": "profiles/grimes-tufts-96-2.html",
     "new": true
@@ -3179,7 +3179,7 @@
     "born": "1775",
     "died": "1818",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 96-3; son of Lieut. Grimes Tufts; Salem trader",
+    "line": "(TKA-96-3); son of Lieut. Grimes Tufts; Salem trader",
     "town": "Lynn; Salem, Mass.",
     "profile": "profiles/ivory-tufts-96-3.html",
     "new": true
@@ -3190,7 +3190,7 @@
     "born": "1777",
     "died": "1816",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 96-4; son of Lieut. Grimes Tufts",
+    "line": "(TKA-96-4); son of Lieut. Grimes Tufts",
     "town": "Lynn; Salem, Mass.",
     "profile": "profiles/aaron-tufts-96-4.html",
     "new": true
@@ -3201,7 +3201,7 @@
     "born": "1779",
     "died": "1823",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 96-5; son of Lieut. Grimes Tufts; Salem dry goods merchant",
+    "line": "(TKA-96-5); son of Lieut. Grimes Tufts; Salem dry goods merchant",
     "town": "Lynn; Salem, Mass.",
     "profile": "profiles/william-tufts-96-5.html",
     "new": true
@@ -3212,7 +3212,7 @@
     "born": "1782",
     "died": "1828",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 96-7; daughter of Lieut. Grimes Tufts",
+    "line": "(TKA-96-7); daughter of Lieut. Grimes Tufts",
     "town": "Lynn, Mass.",
     "profile": "profiles/mary-tufts-meek-96-7.html",
     "new": true
@@ -3223,7 +3223,7 @@
     "born": "1793",
     "died": "1818",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 106-5",
+    "line": "(TKA-106-5)",
     "town": "Malden; Westford",
     "profile": "profiles/andrew-tufts-106-5.html",
     "new": true
@@ -3234,7 +3234,7 @@
     "born": "1802",
     "died": "1864",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 106-7",
+    "line": "(TKA-106-7)",
     "town": "Malden; Lynn; Aylmer, Que.; Mobile, Ala.",
     "profile": "profiles/alfred-tufts-106-7.html",
     "new": true
@@ -3388,7 +3388,7 @@
     "born": "1799",
     "died": "1855",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 107-3",
+    "line": "(TKA-107-3)",
     "town": "Worcester and Lynn, Mass.; New Orleans and Jackson, La.",
     "profile": "profiles/andrew-william-tufts-107-3.html"
   },
@@ -3398,7 +3398,7 @@
     "born": "1789",
     "died": "1837",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 99-1",
+    "line": "(TKA-99-1)",
     "town": "Lynn and Saugus, Mass.",
     "profile": "profiles/jane-tufts-lewis-mansfield-putnam-99-1.html"
   },
@@ -3408,7 +3408,7 @@
     "born": "1791",
     "died": "1833",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 99-2",
+    "line": "(TKA-99-2)",
     "town": "Lynn, Mass.",
     "profile": "profiles/david-tufts-jr-99-2.html"
   },
@@ -3418,7 +3418,7 @@
     "born": "1794",
     "died": "1853",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 99-3",
+    "line": "(TKA-99-3)",
     "town": "Lynn, Mass.",
     "profile": "profiles/samuel-tufts-99-3.html"
   },
@@ -3428,7 +3428,7 @@
     "born": "1807",
     "died": "1884",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 138-1",
+    "line": "(TKA-138-1)",
     "town": "Charlestown, Fairhaven, Cambridge, and Somerville, Mass.",
     "profile": "profiles/lucy-tufts-sawyer-138-1.html"
   },
@@ -3438,7 +3438,7 @@
     "born": "1810",
     "died": "1862",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 138-2",
+    "line": "(TKA-138-2)",
     "town": "Charlestown (Somerville), Mass.",
     "profile": "profiles/mary-tufts-138-2.html"
   },
@@ -3448,7 +3448,7 @@
     "born": "1812",
     "died": "1890",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 138-3",
+    "line": "(TKA-138-3)",
     "town": "Charlestown and Somerville, Mass.",
     "profile": "profiles/louisa-tufts-sawyer-138-3.html"
   },
@@ -3458,7 +3458,7 @@
     "born": "1814",
     "died": "1876",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 138-4",
+    "line": "(TKA-138-4)",
     "town": "Charlestown, Boston, and Cambridge, Mass.",
     "profile": "profiles/isaac-grandville-tufts-jr-138-4.html"
   },
@@ -3468,7 +3468,7 @@
     "born": "1816",
     "died": "1871",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 138-5",
+    "line": "(TKA-138-5)",
     "town": "Charlestown and Somerville, Mass.",
     "profile": "profiles/anna-maria-tufts-sawyer-138-5.html"
   },
@@ -3478,7 +3478,7 @@
     "born": "1818",
     "died": "1910",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 138-6",
+    "line": "(TKA-138-6)",
     "town": "Charlestown and Somerville, Mass.",
     "profile": "profiles/timothy-tufts-138-6.html"
   },
@@ -3488,7 +3488,7 @@
     "born": "1822",
     "died": "1889",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 138-7",
+    "line": "(TKA-138-7)",
     "town": "Charlestown and Somerville, Mass.",
     "profile": "profiles/george-tufts-138-7.html"
   },
@@ -3498,7 +3498,7 @@
     "born": "1770",
     "died": "1821",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 86-1",
+    "line": "(TKA-86-1)",
     "town": "Medford and Charlestown (Somerville), Mass.",
     "profile": "profiles/martha-tufts-russell-86-1.html"
   },
@@ -3508,7 +3508,7 @@
     "born": "1771",
     "died": "1788",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 86-2",
+    "line": "(TKA-86-2)",
     "town": "Medford, Mass.",
     "profile": "profiles/isaac-tufts-jr-86-2.html"
   },
@@ -3518,7 +3518,7 @@
     "born": "1776",
     "died": "1823",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 86-5",
+    "line": "(TKA-86-5)",
     "town": "Medford, Mass.",
     "profile": "profiles/seth-tufts-86-5.html"
   },
@@ -3528,7 +3528,7 @@
     "born": "1778",
     "died": "1817",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 86-6",
+    "line": "(TKA-86-6)",
     "town": "Medford, Mass.",
     "profile": "profiles/lydia-hall-tufts-floyd-86-6.html"
   },
@@ -3538,7 +3538,7 @@
     "born": "1782",
     "died": "1815",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 86-7",
+    "line": "(TKA-86-7)",
     "town": "Medford, Mass.",
     "profile": "profiles/abigail-tufts-86-7.html"
   },
@@ -3548,7 +3548,7 @@
     "born": "1768",
     "died": "1818",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 95-1",
+    "line": "(TKA-95-1)",
     "town": "Medford, Boston, Billerica, and Concord, Mass.",
     "profile": "profiles/george-tufts-jr-95-1.html"
   },
@@ -3558,7 +3558,7 @@
     "born": "1770",
     "died": "1824",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 95-2",
+    "line": "(TKA-95-2)",
     "town": "Medford and Boston, Mass.",
     "profile": "profiles/joseph-tufts-jr-95-2.html"
   },
@@ -3568,7 +3568,7 @@
     "born": "1778",
     "died": "1796",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 95-4",
+    "line": "(TKA-95-4)",
     "town": "Medford, Mass.",
     "profile": "profiles/elizabeth-tufts-95-4.html"
   },
@@ -3578,7 +3578,7 @@
     "born": "1781",
     "died": "1826",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 95-5",
+    "line": "(TKA-95-5)",
     "town": "Medford, Mass.",
     "profile": "profiles/john-tufts-95-5.html"
   },
@@ -3588,7 +3588,7 @@
     "born": "1785",
     "died": "",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 95-6",
+    "line": "(TKA-95-6)",
     "town": "Medford, Billerica, and Lowell, Mass.",
     "profile": "profiles/call-tufts-95-6.html"
   },
@@ -3598,7 +3598,7 @@
     "born": "1756",
     "died": "1785",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 88-1",
+    "line": "(TKA-88-1)",
     "town": "Boston, Mass.",
     "profile": "profiles/mildred-tufts-bates-88-1.html"
   },
@@ -3608,7 +3608,7 @@
     "born": "1762",
     "died": "1804",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 88-2",
+    "line": "(TKA-88-2)",
     "town": "Boston, Mass.",
     "profile": "profiles/hannah-tufts-88-2.html"
   },
@@ -3618,7 +3618,7 @@
     "born": "1762",
     "died": "1828",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 88-3",
+    "line": "(TKA-88-3)",
     "town": "Boston, Mass.",
     "profile": "profiles/mary-tufts-bradford-88-3.html"
   },
@@ -3628,7 +3628,7 @@
     "born": "1764",
     "died": "1826",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 88-4",
+    "line": "(TKA-88-4)",
     "town": "Boston, Mass.",
     "profile": "profiles/ann-tufts-merchant-bradford-88-4.html"
   },
@@ -3638,7 +3638,7 @@
     "born": "1779",
     "died": "1854",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 71-1",
+    "line": "(TKA-71-1)",
     "town": "Lee, N.H., and Athens, Maine",
     "profile": "profiles/john-tufts-71-1.html"
   },
@@ -3648,7 +3648,7 @@
     "born": "1780",
     "died": "1800",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 71-2",
+    "line": "(TKA-71-2)",
     "town": "Lee, N.H.",
     "profile": "profiles/david-tufts-71-2.html"
   },
@@ -3658,7 +3658,7 @@
     "born": "1783",
     "died": "",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 71-3",
+    "line": "(TKA-71-3)",
     "town": "Lee, N.H.",
     "profile": "profiles/mary-tufts-boutwell-71-3.html"
   },
@@ -3668,7 +3668,7 @@
     "born": "1785",
     "died": "1853",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 71-4",
+    "line": "(TKA-71-4)",
     "town": "Lee and Middleton, N.H.",
     "profile": "profiles/joseph-davis-tufts-71-4.html"
   },
@@ -3678,7 +3678,7 @@
     "born": "1789",
     "died": "",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 71-5",
+    "line": "(TKA-71-5)",
     "town": "Lee and Epping, N.H.",
     "profile": "profiles/love-tufts-wallace-71-5.html"
   },
@@ -3688,7 +3688,7 @@
     "born": "1805",
     "died": "1885",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 71-6",
+    "line": "(TKA-71-6)",
     "town": "Lee, Farmington, and Wolfeborough, N.H.; North Berwick, Maine",
     "profile": "profiles/david-k-tufts-71-6.html"
   },
@@ -3698,7 +3698,7 @@
     "born": "1774",
     "died": "1784",
     "era": "The Revolution",
-    "line": "Tufts Kinsmen family no. 104-1",
+    "line": "(TKA-104-1)",
     "town": "Pembroke, N.H.",
     "profile": "profiles/sally-tufts-104-1.html"
   },
@@ -3708,7 +3708,7 @@
     "born": "1776",
     "died": "1862",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 91-1",
+    "line": "(TKA-91-1)",
     "town": "New Gloucester and Portland, Maine",
     "profile": "profiles/hannah-tufts-smith-91-1.html"
   },
@@ -3718,7 +3718,7 @@
     "born": "1778",
     "died": "1841",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 91-2",
+    "line": "(TKA-91-2)",
     "town": "New Gloucester, Maine",
     "profile": "profiles/abigail-tufts-atwood-91-2.html"
   },
@@ -3728,7 +3728,7 @@
     "born": "1779",
     "died": "1812",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 91-3",
+    "line": "(TKA-91-3)",
     "town": "New Gloucester and Gray, Maine",
     "profile": "profiles/esther-tufts-nash-91-3.html"
   },
@@ -3738,7 +3738,7 @@
     "born": "1782",
     "died": "",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 91-4",
+    "line": "(TKA-91-4)",
     "town": "New Gloucester, Maine",
     "profile": "profiles/rebecca-tufts-megquire-91-4.html"
   },
@@ -3748,7 +3748,7 @@
     "born": "1784",
     "died": "1847",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 91-5",
+    "line": "(TKA-91-5)",
     "town": "New Gloucester, Maine",
     "profile": "profiles/john-tufts-jr-91-5.html"
   },
@@ -3758,7 +3758,7 @@
     "born": "1786",
     "died": "",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 91-6",
+    "line": "(TKA-91-6)",
     "town": "New Gloucester, Maine",
     "profile": "profiles/sarah-tufts-bradbury-91-6.html"
   },
@@ -3768,7 +3768,7 @@
     "born": "1788",
     "died": "",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 91-7",
+    "line": "(TKA-91-7)",
     "town": "New Gloucester, Maine",
     "profile": "profiles/betsey-tufts-munro-91-7.html"
   },
@@ -3778,7 +3778,7 @@
     "born": "1790",
     "died": "1816",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 91-8",
+    "line": "(TKA-91-8)",
     "town": "New Gloucester and Gray, Maine",
     "profile": "profiles/mary-tufts-damon-91-8.html"
   },
@@ -3788,7 +3788,7 @@
     "born": "1794",
     "died": "",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 91-9",
+    "line": "(TKA-91-9)",
     "town": "New Gloucester, Maine",
     "profile": "profiles/simeon-tufts-91-9.html"
   },
@@ -3798,7 +3798,7 @@
     "born": "1797",
     "died": "1873",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 91-10",
+    "line": "(TKA-91-10)",
     "town": "New Gloucester and Portland, Maine",
     "profile": "profiles/joanna-tufts-johnson-91-10.html"
   },
@@ -3808,7 +3808,7 @@
     "born": "1775",
     "died": "1813",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 190-1",
+    "line": "(TKA-190-1)",
     "town": "Medford, Mass.",
     "profile": "profiles/mary-tufts-reed-190-1.html"
   },
@@ -3818,7 +3818,7 @@
     "born": "1777",
     "died": "1825",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 190-2",
+    "line": "(TKA-190-2)",
     "town": "Medford, Mass.",
     "profile": "profiles/james-tufts-jr-190-2.html"
   },
@@ -3828,7 +3828,7 @@
     "born": "1779",
     "died": "1819",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 190-3",
+    "line": "(TKA-190-3)",
     "town": "Medford, Mass.",
     "profile": "profiles/elizabeth-tufts-newhall-190-3.html"
   },
@@ -3838,7 +3838,7 @@
     "born": "1780",
     "died": "1848",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 190-4",
+    "line": "(TKA-190-4)",
     "town": "Medford, Mass.",
     "profile": "profiles/lucretia-tufts-richardson-190-4.html"
   },
@@ -3848,7 +3848,7 @@
     "born": "1782",
     "died": "1855",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 190-5",
+    "line": "(TKA-190-5)",
     "town": "Medford, Mass.",
     "profile": "profiles/mercy-tufts-190-5.html"
   },
@@ -3858,7 +3858,7 @@
     "born": "1785",
     "died": "1864",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 190-7",
+    "line": "(TKA-190-7)",
     "town": "Medford, Mass.; Willsboro and Keeseville, N.Y.",
     "profile": "profiles/sarah-tufts-townsend-190-7.html"
   },
@@ -3868,7 +3868,7 @@
     "born": "1789",
     "died": "1869",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 190-9",
+    "line": "(TKA-190-9)",
     "town": "Medford and Boston, Mass.",
     "profile": "profiles/frances-tufts-richardson-190-9.html"
   },
@@ -3878,7 +3878,7 @@
     "born": "1792",
     "died": "1837",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 190-11",
+    "line": "(TKA-190-11)",
     "town": "Medford, Mass.",
     "profile": "profiles/lucy-tufts-190-11.html"
   },
@@ -3888,7 +3888,7 @@
     "born": "1798",
     "died": "1832",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 190-12",
+    "line": "(TKA-190-12)",
     "town": "Medford, Mass.; Willsboro and Plattsburgh, N.Y.",
     "profile": "profiles/nancy-tufts-boynton-190-12.html"
   },
@@ -3898,7 +3898,7 @@
     "born": "1781",
     "died": "",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 212-1",
+    "line": "(TKA-212-1)",
     "town": "Billerica and Medford, Mass.; Concord, Vt.",
     "profile": "profiles/hannah-tufts-peirce-212-1.html"
   },
@@ -3908,7 +3908,7 @@
     "born": "1785",
     "died": "1814",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 212-3",
+    "line": "(TKA-212-3)",
     "town": "Pepperell and West Cambridge (Arlington), Mass.",
     "profile": "profiles/william-tufts-212-3.html"
   },
@@ -3918,7 +3918,7 @@
     "born": "c. 1787",
     "died": "1809",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 212-4",
+    "line": "(TKA-212-4)",
     "town": "Massachusetts; Boston, Mass.",
     "profile": "profiles/ebenezer-tufts-212-4.html"
   },
@@ -3928,7 +3928,7 @@
     "born": "1790",
     "died": "",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 212-5",
+    "line": "(TKA-212-5)",
     "town": "Lunenburg, Mass.; Marlborough, N.H.; Concord, Vt.",
     "profile": "profiles/betsey-tufts-greenfield-212-5.html"
   },
@@ -3938,7 +3938,7 @@
     "born": "1794",
     "died": "1860",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 212-6",
+    "line": "(TKA-212-6)",
     "town": "Keene, N.H.; Charlestown, Mass.",
     "profile": "profiles/eliakim-tufts-212-6.html"
   },
@@ -3948,7 +3948,7 @@
     "born": "1795",
     "died": "1874",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 212-7",
+    "line": "(TKA-212-7)",
     "town": "Marlborough, N.H.; Wrentham and Milford, Mass.; Chicago, Ill.",
     "profile": "profiles/lydia-tufts-chapin-212-7.html"
   },
@@ -3958,7 +3958,7 @@
     "born": "1796",
     "died": "",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 212-8",
+    "line": "(TKA-212-8)",
     "town": "Townsend and Wrentham, Mass.; Marlborough, N.H.",
     "profile": "profiles/catherine-tufts-clark-212-8.html"
   },
@@ -3968,7 +3968,7 @@
     "born": "1799",
     "died": "1863",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 212-9",
+    "line": "(TKA-212-9)",
     "town": "Marlborough, N.H.; Wrentham, Mass.; Detroit, Mich.",
     "profile": "profiles/phebe-tufts-sayles-212-9.html"
   },
@@ -3978,7 +3978,7 @@
     "born": "1811",
     "died": "1858",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 237-1",
+    "line": "(TKA-237-1)",
     "town": "Boston and Weymouth, Mass.",
     "profile": "profiles/elizabeth-tufts-237-1.html"
   },
@@ -3988,7 +3988,7 @@
     "born": "c. 1813",
     "died": "1840",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 237-2",
+    "line": "(TKA-237-2)",
     "town": "Boston, Mass.",
     "profile": "profiles/annie-p-tufts-237-2.html"
   },
@@ -3998,7 +3998,7 @@
     "born": "c. 1814",
     "died": "1830",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 237-3",
+    "line": "(TKA-237-3)",
     "town": "Boston and East Weymouth, Mass.",
     "profile": "profiles/abigail-greenleaf-tufts-237-3.html"
   },
@@ -4008,7 +4008,7 @@
     "born": "c. 1817",
     "died": "1838",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 237-4",
+    "line": "(TKA-237-4)",
     "town": "Boston and East Weymouth, Mass.",
     "profile": "profiles/ellen-maria-tufts-237-4.html"
   },
@@ -4018,7 +4018,7 @@
     "born": "1821",
     "died": "1893",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 238-1",
+    "line": "(TKA-238-1)",
     "town": "Boston and West Newton, Mass.; New York, N.Y.",
     "profile": "profiles/gardner-greenleaf-tufts-238-1.html"
   },
@@ -4028,7 +4028,7 @@
     "born": "1823",
     "died": "1894",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 238-2",
+    "line": "(TKA-238-2)",
     "town": "Boston, Charlestown, West Newton, and Medford, Mass.",
     "profile": "profiles/francis-william-tufts-238-2.html"
   },
@@ -4038,7 +4038,7 @@
     "born": "1826",
     "died": "1861",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 238-4",
+    "line": "(TKA-238-4)",
     "town": "Boston and West Newton, Mass.",
     "profile": "profiles/john-tappen-tufts-238-4.html"
   },
@@ -4048,7 +4048,7 @@
     "born": "1833",
     "died": "1881",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 238-7",
+    "line": "(TKA-238-7)",
     "town": "Boston and West Newton, Mass.; Stamford, Conn.",
     "profile": "profiles/caroline-clark-tufts-voorhees-238-7.html"
   },
@@ -4058,7 +4058,7 @@
     "born": "1835",
     "died": "1875",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 238-8",
+    "line": "(TKA-238-8)",
     "town": "Boston, West Newton, Chelsea, and Worcester, Mass.",
     "profile": "profiles/nathaniel-warren-withington-tufts-238-8.html"
   },
@@ -4068,7 +4068,7 @@
     "born": "1837",
     "died": "1920",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 238-9",
+    "line": "(TKA-238-9)",
     "town": "Boston, West Newton, and Worcester, Mass.",
     "profile": "profiles/sarah-elizabeth-tufts-clark-238-9.html"
   },
@@ -4078,7 +4078,7 @@
     "born": "1840",
     "died": "1924",
     "era": "19th Century",
-    "line": "Tufts Kinsmen family no. 238-10",
+    "line": "(TKA-238-10)",
     "town": "Boston, West Newton, and Westborough, Mass.",
     "profile": "profiles/ellen-maria-tufts-238-10.html"
   }
