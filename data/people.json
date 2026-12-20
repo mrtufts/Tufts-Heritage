@@ -3491,5 +3491,55 @@
     "line": "Tufts Kinsmen family no. 138-7",
     "town": "Charlestown and Somerville, Mass.",
     "profile": "profiles/george-tufts-138-7.html"
+  },
+  {
+    "name": "Martha (Tufts) Russell (1770–1821)",
+    "slug": "martha-tufts-russell-86-1",
+    "born": "1770",
+    "died": "1821",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 86-1",
+    "town": "Medford and Charlestown (Somerville), Mass.",
+    "profile": "profiles/martha-tufts-russell-86-1.html"
+  },
+  {
+    "name": "Isaac Tufts Jr. (1771–1788)",
+    "slug": "isaac-tufts-jr-86-2",
+    "born": "1771",
+    "died": "1788",
+    "era": "The Revolution",
+    "line": "Tufts Kinsmen family no. 86-2",
+    "town": "Medford, Mass.",
+    "profile": "profiles/isaac-tufts-jr-86-2.html"
+  },
+  {
+    "name": "Seth Tufts (1776–1823)",
+    "slug": "seth-tufts-86-5",
+    "born": "1776",
+    "died": "1823",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 86-5",
+    "town": "Medford, Mass.",
+    "profile": "profiles/seth-tufts-86-5.html"
+  },
+  {
+    "name": "Lydia Hall (Tufts) Floyd (1778–1817)",
+    "slug": "lydia-hall-tufts-floyd-86-6",
+    "born": "1778",
+    "died": "1817",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 86-6",
+    "town": "Medford, Mass.",
+    "profile": "profiles/lydia-hall-tufts-floyd-86-6.html"
+  },
+  {
+    "name": "Abigail “Nabby” Tufts (1782–1815)",
+    "slug": "abigail-tufts-86-7",
+    "born": "1782",
+    "died": "1815",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 86-7",
+    "town": "Medford, Mass.",
+    "profile": "profiles/abigail-tufts-86-7.html"
   }
 ]
