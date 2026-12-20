@@ -3631,5 +3631,75 @@
     "line": "Tufts Kinsmen family no. 88-4",
     "town": "Boston, Mass.",
     "profile": "profiles/ann-tufts-merchant-bradford-88-4.html"
+  },
+  {
+    "name": "John Tufts (1779–1854)",
+    "slug": "john-tufts-71-1",
+    "born": "1779",
+    "died": "1854",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 71-1",
+    "town": "Lee, N.H., and Athens, Maine",
+    "profile": "profiles/john-tufts-71-1.html"
+  },
+  {
+    "name": "David Tufts (1780–1800)",
+    "slug": "david-tufts-71-2",
+    "born": "1780",
+    "died": "1800",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 71-2",
+    "town": "Lee, N.H.",
+    "profile": "profiles/david-tufts-71-2.html"
+  },
+  {
+    "name": "Mary “Polly” (Tufts) Boutwell (b. 1783)",
+    "slug": "mary-tufts-boutwell-71-3",
+    "born": "1783",
+    "died": "",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 71-3",
+    "town": "Lee, N.H.",
+    "profile": "profiles/mary-tufts-boutwell-71-3.html"
+  },
+  {
+    "name": "Joseph Davis Tufts (1785–1853)",
+    "slug": "joseph-davis-tufts-71-4",
+    "born": "1785",
+    "died": "1853",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 71-4",
+    "town": "Lee and Middleton, N.H.",
+    "profile": "profiles/joseph-davis-tufts-71-4.html"
+  },
+  {
+    "name": "Love (Tufts) Wallace (b. 1789)",
+    "slug": "love-tufts-wallace-71-5",
+    "born": "1789",
+    "died": "",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 71-5",
+    "town": "Lee and Epping, N.H.",
+    "profile": "profiles/love-tufts-wallace-71-5.html"
+  },
+  {
+    "name": "David K. Tufts (1805–1885)",
+    "slug": "david-k-tufts-71-6",
+    "born": "1805",
+    "died": "1885",
+    "era": "19th Century",
+    "line": "Tufts Kinsmen family no. 71-6",
+    "town": "Lee, Farmington, and Wolfeborough, N.H.; North Berwick, Maine",
+    "profile": "profiles/david-k-tufts-71-6.html"
+  },
+  {
+    "name": "Sally Tufts (1774–1784)",
+    "slug": "sally-tufts-104-1",
+    "born": "1774",
+    "died": "1784",
+    "era": "The Revolution",
+    "line": "Tufts Kinsmen family no. 104-1",
+    "town": "Pembroke, N.H.",
+    "profile": "profiles/sally-tufts-104-1.html"
   }
 ]
