@@ -4851,5 +4851,135 @@
     "line": "(TKA-260-1)",
     "town": "Brookline; Worcester; Boston",
     "profile": "profiles/eliza-matilda-tufts-eaton-260-1.html"
+  },
+  {
+    "name": "Samuel Roger Tufts, Farmer (1811&ndash;1875)",
+    "slug": "samuel-roger-tufts-249-1",
+    "born": "1811",
+    "died": "1875",
+    "era": "19th Century",
+    "line": "(TKA-249-1)",
+    "town": "Boston; Ava, Lewis County, and Vernon, N.Y.",
+    "profile": "profiles/samuel-roger-tufts-249-1.html"
+  },
+  {
+    "name": "Martha Freeman (Tufts) Manuel (1812&ndash;1849)",
+    "slug": "martha-freeman-tufts-manuel-249-2",
+    "born": "1812",
+    "died": "1849",
+    "era": "19th Century",
+    "line": "(TKA-249-2)",
+    "town": "Canada; Remsen, Oneida County, N.Y.",
+    "profile": "profiles/martha-freeman-tufts-manuel-249-2.html"
+  },
+  {
+    "name": "John Marshall Tufts, Farmer (1817&ndash;1886)",
+    "slug": "john-marshall-tufts-249-4",
+    "born": "1817",
+    "died": "1886",
+    "era": "19th Century",
+    "line": "(TKA-249-4)",
+    "town": "Canada; Remsen, Oneida County, N.Y.",
+    "profile": "profiles/john-marshall-tufts-249-4.html"
+  },
+  {
+    "name": "William Henry Witherhead Tufts, Mechanic and Carriage Maker (1821&ndash;1894)",
+    "slug": "william-henry-witherhead-tufts-249-5",
+    "born": "1821",
+    "died": "1894",
+    "era": "19th Century",
+    "line": "(TKA-249-5)",
+    "town": "Remsen and Verona, N.Y.",
+    "profile": "profiles/william-henry-witherhead-tufts-249-5.html"
+  },
+  {
+    "name": "Amos Alexander Tufts (1822&ndash;1843)",
+    "slug": "amos-alexander-tufts-249-6",
+    "born": "1822",
+    "died": "1843",
+    "era": "19th Century",
+    "line": "(TKA-249-6)",
+    "town": "Remsen, Oneida County, N.Y.",
+    "profile": "profiles/amos-alexander-tufts-249-6.html"
+  },
+  {
+    "name": "Christina Elizabeth (Tufts) Manuel (1827&ndash;1878)",
+    "slug": "christina-elizabeth-tufts-manuel-249-9",
+    "born": "1827",
+    "died": "1878",
+    "era": "19th Century",
+    "line": "(TKA-249-9)",
+    "town": "Remsen, Oneida County, N.Y.",
+    "profile": "profiles/christina-elizabeth-tufts-manuel-249-9.html"
+  },
+  {
+    "name": "George Washington Tufts (1840&ndash;1908)",
+    "slug": "george-washington-tufts-250-1",
+    "born": "1840",
+    "died": "1908",
+    "era": "19th Century",
+    "line": "(TKA-250-1)",
+    "town": "Cleveland, Ohio; Mason and Lansing, Mich.",
+    "profile": "profiles/george-washington-tufts-250-1.html"
+  },
+  {
+    "name": "Adelaide E. Tufts (1837&ndash;1896)",
+    "slug": "adelaide-tufts-251-1",
+    "born": "1837",
+    "died": "1896",
+    "era": "19th Century",
+    "line": "(TKA-251-1)",
+    "town": "Cleveland, Ohio; New York City",
+    "profile": "profiles/adelaide-tufts-251-1.html"
+  },
+  {
+    "name": "Theodore Amos Tufts, Secretary (1841&ndash;1921)",
+    "slug": "theodore-amos-tufts-251-2",
+    "born": "1841",
+    "died": "1921",
+    "era": "19th Century",
+    "line": "(TKA-251-2)",
+    "town": "Rochester and Newburgh, N.Y.; Brooklyn",
+    "profile": "profiles/theodore-amos-tufts-251-2.html"
+  },
+  {
+    "name": "Alfred Augustus Tufts (1847&ndash;1909)",
+    "slug": "alfred-augustus-tufts-251-3",
+    "born": "1847",
+    "died": "1909",
+    "era": "19th Century",
+    "line": "(TKA-251-3)",
+    "town": "Milwaukee, Wis.; Camden, Ark.",
+    "profile": "profiles/alfred-augustus-tufts-251-3.html"
+  },
+  {
+    "name": "Maria Blanchard (Tufts) Bourne (1830s&ndash;1888)",
+    "slug": "maria-blanchard-tufts-bourne-253-1",
+    "born": "c. 1830",
+    "died": "1888",
+    "era": "19th Century",
+    "line": "(TKA-253-1)",
+    "town": "Quebec; Boston",
+    "profile": "profiles/maria-blanchard-tufts-bourne-253-1.html"
+  },
+  {
+    "name": "Caroline Tufts (1841&ndash;1914)",
+    "slug": "caroline-tufts-253-2",
+    "born": "1841",
+    "died": "1914",
+    "era": "19th Century",
+    "line": "(TKA-253-2)",
+    "town": "Elma, Quebec; Boston",
+    "profile": "profiles/caroline-tufts-253-2.html"
+  },
+  {
+    "name": "Mary Louise (Tufts) Beatty (b. 1850)",
+    "slug": "mary-louise-tufts-beatty-253-3",
+    "born": "1850",
+    "died": "c. 1880",
+    "era": "19th Century",
+    "line": "(TKA-253-3)",
+    "town": "Quebec; Carleton and Saint John, New Brunswick",
+    "profile": "profiles/mary-louise-tufts-beatty-253-3.html"
   }
 ]
