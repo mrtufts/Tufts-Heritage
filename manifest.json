@@ -2137,6 +2137,14 @@
       "license": "Public domain",
       "source": "https://archive.org/details/historyofmaldenm00corey/page/n81",
       "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/corey-1899-spot-pond-1885-p54.jpg"
+    },
+    "lynn-public-library-1907.jpg": {
+      "path": "assets/images/lynn-public-library-1907.jpg",
+      "title": "Lynn Public Library, Lynn, Massachusetts, 1907",
+      "creator": "Postcard (1907), via Wikimedia Commons",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Lynn_Public_Library,_Lynn,_Massachusetts_-_1907_(50919230908).jpg",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/lynn-public-library-1907.jpg"
     }
   },
   "base": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev",
@@ -2361,6 +2369,7 @@
     "assets/images/lexington-battle-green.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/lexington-battle-green.jpg",
     "assets/images/littleton-sarah-tufts-whitcomb-p503-clip.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/littleton-sarah-tufts-whitcomb-p503-clip.jpg",
     "assets/images/liverpool-from-the-mersey-wallis-1829.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/liverpool-from-the-mersey-wallis-1829.jpg",
+    "assets/images/lynn-public-library-1907.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/lynn-public-library-1907.jpg",
     "assets/images/lynn-whitefield-1849.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/lynn-whitefield-1849.jpg",
     "assets/images/making-hay-homer-harpers-weekly-1872.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/making-hay-homer-harpers-weekly-1872.jpg",
     "assets/images/malden-revolution-tablet-shannon-tufts.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/malden-revolution-tablet-shannon-tufts.jpg",

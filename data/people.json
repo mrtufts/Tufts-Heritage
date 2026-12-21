@@ -5131,5 +5131,45 @@
     "line": "(TKA-7-8)",
     "town": "Medford, Mass.; Ashford (Eastford), Conn.",
     "profile": "profiles/aaron-tufts-1726.html"
+  },
+  {
+    "name": "Susan Maria (Tufts) Houghton (1824&ndash;1895)",
+    "slug": "susan-maria-tufts-houghton-241-1",
+    "born": "1824",
+    "died": "1895",
+    "era": "19th Century",
+    "line": "(TKA-241-1); daughter of Deacon Richard Tufts of Lynn; wife of Lynn City Librarian John Clarkson Houghton",
+    "town": "Lynn, Mass.",
+    "profile": "profiles/susan-maria-tufts-houghton-241-1.html"
+  },
+  {
+    "name": "Eliza Ellen (Tufts) French (1830&ndash;1874)",
+    "slug": "eliza-ellen-tufts-french-241-3",
+    "born": "1830",
+    "died": "1874",
+    "era": "19th Century",
+    "line": "(TKA-241-3); daughter of Deacon Richard Tufts of Lynn; wife of Benjamin Vinton French",
+    "town": "Lynn, Mass.",
+    "profile": "profiles/eliza-ellen-tufts-french-241-3.html"
+  },
+  {
+    "name": "Lydia Ann (Tufts) Wales (1833&ndash;1911)",
+    "slug": "lydia-ann-tufts-wales-241-4",
+    "born": "1833",
+    "died": "1911",
+    "era": "19th Century",
+    "line": "(TKA-241-4); daughter of Deacon Richard Tufts of Lynn; wife of John Wales",
+    "town": "Lynn; Newton, Mass.",
+    "profile": "profiles/lydia-ann-tufts-wales-241-4.html"
+  },
+  {
+    "name": "Sarah Brooks Tufts (1835&ndash;1907)",
+    "slug": "sarah-brooks-tufts-241-5",
+    "born": "1835",
+    "died": "1907",
+    "era": "19th Century",
+    "line": "(TKA-241-5); daughter of Deacon Richard Tufts of Lynn; kept the Vine Street family home",
+    "town": "Lynn, Mass.",
+    "profile": "profiles/sarah-brooks-tufts-241-5.html"
   }
 ]
