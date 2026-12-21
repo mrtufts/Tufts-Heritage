@@ -147,12 +147,15 @@ page("index.html", "Tufts Lineage &amp; Legacy", "From Colonial New England Onwa
     <a class="card" href="generations/19th-century.html#charles-tufts"><h3>Charles Tufts and Walnut Hill</h3><p>&ldquo;I will put a light on it.&rdquo; The land that became Tufts College. <em>Tufts Family History</em>, p. 139.</p></a>
     <a class="card" href="generations/colonial.html#anne-adams"><h3>Anne Adams Tufts</h3><p>Nursing the wounded after Bunker Hill, as told in a 1909 newspaper account.</p></a>
   </div>
+  <p class="featured-more"><a href="stories.html#featured-stories">See all Featured Stories &rarr;</a></p>
 </section>
 {DIV}
 <section>
   <h2>Our Standard</h2>
   <p>Every account here is drawn from primary and documented sources. Each book citation shows a page scan or an exact quote with its printed page number. Where a detail cannot yet be verified, we say so. See <a href="sources.html">Sources</a>.</p>
 </section>''')
+
+page("stories.html", "Featured Stories | Tufts Lineage &amp; Legacy", "Stories", "Featured Stories", "Stories from the Tufts family record", "")
 
 page("generations/colonial.html", "Colonial 1638–1765 | Tufts Lineage &amp; Legacy", "Generations", "Colonial Era", "1638&ndash;1765", f'''
 <section id="immigrant"><h2>Peter Tufts the Immigrant</h2>
