@@ -1205,7 +1205,8 @@
     "era": "19th Century",
     "line": "Son of Cpl. David Tufts; deacon of the First Church of Lynn; father of Col. Gardiner Tufts",
     "town": "Lynn, Mass.",
-    "profile": "profiles/richard-tufts-lynn.html"
+    "profile": "profiles/richard-tufts-lynn.html",
+    "new": true
   },
   {
     "name": "Col. Gardiner Tufts (1828&ndash;1891)",
@@ -1216,7 +1217,8 @@
     "line": "Son of Deacon Richard Tufts of Lynn; Massachusetts military agent at Washington in the Civil War; first superintendent of the Massachusetts Reformatory at Concord",
     "town": "Lynn; Washington, D.C.; Monson; Concord, Mass.",
     "profile": "profiles/gardiner-tufts-241-2.html",
-    "ws": "Civil War"
+    "ws": "Civil War",
+    "new": true
   },
   {
     "name": "Ichabod Tufts (1731&ndash;1775?)",
@@ -5140,7 +5142,8 @@
     "era": "19th Century",
     "line": "(TKA-241-1); daughter of Deacon Richard Tufts of Lynn; wife of Lynn City Librarian John Clarkson Houghton",
     "town": "Lynn, Mass.",
-    "profile": "profiles/susan-maria-tufts-houghton-241-1.html"
+    "profile": "profiles/susan-maria-tufts-houghton-241-1.html",
+    "new": true
   },
   {
     "name": "Eliza Ellen (Tufts) French (1830&ndash;1874)",
@@ -5150,7 +5153,8 @@
     "era": "19th Century",
     "line": "(TKA-241-3); daughter of Deacon Richard Tufts of Lynn; wife of Benjamin Vinton French",
     "town": "Lynn, Mass.",
-    "profile": "profiles/eliza-ellen-tufts-french-241-3.html"
+    "profile": "profiles/eliza-ellen-tufts-french-241-3.html",
+    "new": true
   },
   {
     "name": "Lydia Ann (Tufts) Wales (1833&ndash;1911)",
@@ -5160,7 +5164,8 @@
     "era": "19th Century",
     "line": "(TKA-241-4); daughter of Deacon Richard Tufts of Lynn; wife of John Wales",
     "town": "Lynn; Newton, Mass.",
-    "profile": "profiles/lydia-ann-tufts-wales-241-4.html"
+    "profile": "profiles/lydia-ann-tufts-wales-241-4.html",
+    "new": true
   },
   {
     "name": "Sarah Brooks Tufts (1835&ndash;1907)",
@@ -5170,6 +5175,27 @@
     "era": "19th Century",
     "line": "(TKA-241-5); daughter of Deacon Richard Tufts of Lynn; kept the Vine Street family home",
     "town": "Lynn, Mass.",
-    "profile": "profiles/sarah-brooks-tufts-241-5.html"
+    "profile": "profiles/sarah-brooks-tufts-241-5.html",
+    "new": true
+  },
+  {
+    "name": "Gorham Tufts Jr. (1872&ndash;1946)",
+    "slug": "gorham-tufts-1872",
+    "born": "1872",
+    "died": "1946",
+    "era": "19th Century",
+    "line": "Son of Gorham Tufts (1846–1930) and Alice Crowe (TKA-883)",
+    "town": "New Albany, Indiana; Lynchburg, Virginia",
+    "profile": "profiles/gorham-tufts-1872.html"
+  },
+  {
+    "name": "Fletcher Gorham Tufts (1901&ndash;1942)",
+    "slug": "fletcher-gorham-tufts-1901",
+    "born": "1901",
+    "died": "1942",
+    "era": "Modern",
+    "line": "Son of Gorham Tufts Jr. (1872–1946) and Mary Housekeeper",
+    "town": "Briarcliff Manor and Manhattan, New York",
+    "profile": "profiles/fletcher-gorham-tufts-1901.html"
   }
 ]
