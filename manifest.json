@@ -26,7 +26,11 @@
     "wyman-v2-p964.jpg": "sources/images/wyman-v2-p964.jpg",
     "wyman-v2-p965.jpg": "sources/images/wyman-v2-p965.jpg",
     "wild-medford-in-revolution-p62.jpg": "sources/images/wild-medford-in-revolution-p62.jpg",
-    "cotton-tufts-video.mp4": "assets/video/cotton-tufts-video.mp4"
+    "cotton-tufts-video.mp4": "assets/video/cotton-tufts-video.mp4",
+    "assets/images/ct-1812-p127-ezekiel-tufts.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/ct-1812-p127-ezekiel-tufts.jpg",
+    "assets/images/mystic-river-bridge-1879.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/mystic-river-bridge-1879.jpg",
+    "assets/images/union-baptist-church-mystic-ct.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/union-baptist-church-mystic-ct.jpg",
+    "assets/images/mystic-connecticut-c1901.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/mystic-connecticut-c1901.jpg"
   },
   "images": {
     "peter-tufts-house-medford.jpg": {
@@ -2287,6 +2291,7 @@
     "assets/images/cotton-tufts-greenleaf-1804-crop-face.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/cotton-tufts-greenleaf-1804-crop-face.jpg",
     "assets/images/cotton-tufts-greenleaf-1804.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/cotton-tufts-greenleaf-1804.jpg",
     "assets/images/cradock-house-medford.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/cradock-house-medford.jpg",
+    "assets/images/ct-1812-p127-ezekiel-tufts.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/ct-1812-p127-ezekiel-tufts.jpg",
     "assets/images/daniel-morgan-peale-c1794.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/daniel-morgan-peale-c1794.jpg",
     "assets/images/doolittle-battle-of-lexington-1775.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/doolittle-battle-of-lexington-1775.jpg",
     "assets/images/doolittle-engagement-at-concord.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/doolittle-engagement-at-concord.jpg",
@@ -2426,6 +2431,8 @@
     "assets/images/munroe-mit-letter-to-prof-tufts-exeter-1889.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/munroe-mit-letter-to-prof-tufts-exeter-1889.jpg",
     "assets/images/mv-joshua-tufts-1759-p155-clip.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/mv-joshua-tufts-1759-p155-clip.jpg",
     "assets/images/mv-joshua-tufts-1760-p156-clip.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/mv-joshua-tufts-1760-p156-clip.jpg",
+    "assets/images/mystic-connecticut-c1901.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/mystic-connecticut-c1901.jpg",
+    "assets/images/mystic-river-bridge-1879.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/mystic-river-bridge-1879.jpg",
     "assets/images/mystic-river-medford.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/mystic-river-medford.jpg",
     "assets/images/nehgr19-p211-essex-crew-aaron-tufts-clip.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/nehgr19-p211-essex-crew-aaron-tufts-clip.jpg",
     "assets/images/new-albany-directory-1873-gorham-tufts-blacksmith.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/new-albany-directory-1873-gorham-tufts-blacksmith.jpg",
@@ -2512,6 +2519,7 @@
     "assets/images/tufts-college-1854.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/tufts-college-1854.jpg",
     "assets/images/tufts-college-stuart-1855.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/tufts-college-stuart-1855.jpg",
     "assets/images/tufts-cove-dartmouth-ns-ca1871.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/tufts-cove-dartmouth-ns-ca1871.jpg",
+    "assets/images/union-baptist-church-mystic-ct.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/union-baptist-church-mystic-ct.jpg",
     "assets/images/uss-rb-forbes-alfred-waud.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/uss-rb-forbes-alfred-waud.jpg",
     "assets/images/walling-1855-medford-tufts.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/walling-1855-medford-tufts.jpg",
     "assets/images/walpole-map-1888.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/walpole-map-1888.jpg",

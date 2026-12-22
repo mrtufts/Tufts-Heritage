@@ -5191,5 +5191,45 @@
     "line": "Son of Gorham Tufts Jr. (1872–1946) and Mary Housekeeper",
     "town": "Briarcliff Manor and Manhattan, New York",
     "profile": "profiles/fletcher-gorham-tufts-1901.html"
+  },
+  {
+    "name": "Ezekiel Tufts (1790&ndash;1819)",
+    "slug": "ezekiel-tufts-111-1",
+    "born": "1790",
+    "died": "1819",
+    "era": "19th Century",
+    "line": "(TKA-111-1); son of Caleb Tufts (44-4) and Rebecca Burrows; sailor and War of 1812 musician",
+    "town": "Groton and Mystic, Conn.",
+    "profile": "profiles/ezekiel-tufts-111-1.html"
+  },
+  {
+    "name": "Rebecca Burrows (Tufts) Reed Sands (1799&ndash;1893)",
+    "slug": "rebecca-burrows-tufts-reed-sands-111-2",
+    "born": "1799",
+    "died": "1893",
+    "era": "19th Century",
+    "line": "(TKA-111-2); daughter of Caleb Tufts (44-4) and Rebecca Burrows; married James Reed and Edward Sands",
+    "town": "Groton and Mystic, Conn.",
+    "profile": "profiles/rebecca-burrows-tufts-reed-sands-111-2.html"
+  },
+  {
+    "name": "Abby Ann Tufts (1814&ndash;1876)",
+    "slug": "abby-ann-tufts-258-1",
+    "born": "1814",
+    "died": "1876",
+    "era": "19th Century",
+    "line": "(TKA-258-1); daughter of Ezekiel Tufts (111-1) and Ann Chesebrough Williams",
+    "town": "Groton and Lower Mystic, Conn.",
+    "profile": "profiles/abby-ann-tufts-258-1.html"
+  },
+  {
+    "name": "Capt. Caleb Ezekiel Tufts (1816&ndash;1896)",
+    "slug": "caleb-ezekiel-tufts-258-2",
+    "born": "1816",
+    "died": "1896",
+    "era": "19th Century",
+    "line": "(TKA-258-2); son of Ezekiel Tufts (111-1) and Ann Chesebrough Williams; house carpenter and Groton Selectman",
+    "town": "Mystic River (Groton), Conn.",
+    "profile": "profiles/caleb-ezekiel-tufts-258-2.html"
   }
 ]
