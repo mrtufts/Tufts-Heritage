@@ -76,7 +76,8 @@
     "line": "Undetermined",
     "town": "Medford; later Mystic, Conn.",
     "profile": "profiles/caleb-tufts.html",
-    "rw": "pistol"
+    "rw": "pistol",
+    "new": true
   },
   {
     "name": "Dr. Simon Tufts (1727&ndash;1786)",
@@ -1205,7 +1206,8 @@
     "era": "19th Century",
     "line": "Son of Cpl. David Tufts; deacon of the First Church of Lynn; father of Col. Gardiner Tufts",
     "town": "Lynn, Mass.",
-    "profile": "profiles/richard-tufts-lynn.html"
+    "profile": "profiles/richard-tufts-lynn.html",
+    "new": true
   },
   {
     "name": "Col. Gardiner Tufts (1828&ndash;1891)",
@@ -1216,7 +1218,8 @@
     "line": "Son of Deacon Richard Tufts of Lynn; Massachusetts military agent at Washington in the Civil War; first superintendent of the Massachusetts Reformatory at Concord",
     "town": "Lynn; Washington, D.C.; Monson; Concord, Mass.",
     "profile": "profiles/gardiner-tufts-241-2.html",
-    "ws": "Civil War"
+    "ws": "Civil War",
+    "new": true
   },
   {
     "name": "Ichabod Tufts (1731&ndash;1775?)",
@@ -5140,7 +5143,8 @@
     "era": "19th Century",
     "line": "(TKA-241-1); daughter of Deacon Richard Tufts of Lynn; wife of Lynn City Librarian John Clarkson Houghton",
     "town": "Lynn, Mass.",
-    "profile": "profiles/susan-maria-tufts-houghton-241-1.html"
+    "profile": "profiles/susan-maria-tufts-houghton-241-1.html",
+    "new": true
   },
   {
     "name": "Eliza Ellen (Tufts) French (1830&ndash;1874)",
@@ -5150,7 +5154,8 @@
     "era": "19th Century",
     "line": "(TKA-241-3); daughter of Deacon Richard Tufts of Lynn; wife of Benjamin Vinton French",
     "town": "Lynn, Mass.",
-    "profile": "profiles/eliza-ellen-tufts-french-241-3.html"
+    "profile": "profiles/eliza-ellen-tufts-french-241-3.html",
+    "new": true
   },
   {
     "name": "Lydia Ann (Tufts) Wales (1833&ndash;1911)",
@@ -5160,7 +5165,8 @@
     "era": "19th Century",
     "line": "(TKA-241-4); daughter of Deacon Richard Tufts of Lynn; wife of John Wales",
     "town": "Lynn; Newton, Mass.",
-    "profile": "profiles/lydia-ann-tufts-wales-241-4.html"
+    "profile": "profiles/lydia-ann-tufts-wales-241-4.html",
+    "new": true
   },
   {
     "name": "Sarah Brooks Tufts (1835&ndash;1907)",
@@ -5170,7 +5176,8 @@
     "era": "19th Century",
     "line": "(TKA-241-5); daughter of Deacon Richard Tufts of Lynn; kept the Vine Street family home",
     "town": "Lynn, Mass.",
-    "profile": "profiles/sarah-brooks-tufts-241-5.html"
+    "profile": "profiles/sarah-brooks-tufts-241-5.html",
+    "new": true
   },
   {
     "name": "Gorham Tufts Jr. (1872&ndash;1946)",
@@ -5200,7 +5207,8 @@
     "era": "19th Century",
     "line": "(TKA-111-1); son of Caleb Tufts (44-4) and Rebecca Burrows; sailor and War of 1812 musician",
     "town": "Groton and Mystic, Conn.",
-    "profile": "profiles/ezekiel-tufts-111-1.html"
+    "profile": "profiles/ezekiel-tufts-111-1.html",
+    "new": true
   },
   {
     "name": "Rebecca Burrows (Tufts) Reed Sands (1799&ndash;1893)",
@@ -5210,7 +5218,8 @@
     "era": "19th Century",
     "line": "(TKA-111-2); daughter of Caleb Tufts (44-4) and Rebecca Burrows; married James Reed and Edward Sands",
     "town": "Groton and Mystic, Conn.",
-    "profile": "profiles/rebecca-burrows-tufts-reed-sands-111-2.html"
+    "profile": "profiles/rebecca-burrows-tufts-reed-sands-111-2.html",
+    "new": true
   },
   {
     "name": "Abby Ann Tufts (1814&ndash;1876)",
@@ -5220,7 +5229,8 @@
     "era": "19th Century",
     "line": "(TKA-258-1); daughter of Ezekiel Tufts (111-1) and Ann Chesebrough Williams",
     "town": "Groton and Lower Mystic, Conn.",
-    "profile": "profiles/abby-ann-tufts-258-1.html"
+    "profile": "profiles/abby-ann-tufts-258-1.html",
+    "new": true
   },
   {
     "name": "Capt. Caleb Ezekiel Tufts (1816&ndash;1896)",
@@ -5230,6 +5240,47 @@
     "era": "19th Century",
     "line": "(TKA-258-2); son of Ezekiel Tufts (111-1) and Ann Chesebrough Williams; house carpenter and Groton Selectman",
     "town": "Mystic River (Groton), Conn.",
-    "profile": "profiles/caleb-ezekiel-tufts-258-2.html"
+    "profile": "profiles/caleb-ezekiel-tufts-258-2.html",
+    "new": true
+  },
+  {
+    "name": "Hannah (Tufts) Thornton Pailor (1802&ndash;1882)",
+    "slug": "hannah-tufts-thornton-pailor-111-3",
+    "born": "1802",
+    "died": "1882",
+    "era": "19th Century",
+    "line": "(TKA-111-3); daughter of Caleb Tufts (44-4) and Rebecca Burrows; married William P. Thornton and — Pailor",
+    "town": "Groton and Mystic, Conn.",
+    "profile": "profiles/hannah-tufts-thornton-pailor-111-3.html"
+  },
+  {
+    "name": "Caleb Ezekiel Tufts Jr. (1839&ndash;1903)",
+    "slug": "caleb-ezekiel-tufts-jr-526-1",
+    "born": "1839",
+    "died": "1903",
+    "era": "19th Century",
+    "line": "(TKA-526-1); son of Capt. Caleb Ezekiel Tufts (258-2) and Eliza Ann Stark; house carpenter",
+    "town": "Groton and West Mystic, Conn.",
+    "profile": "profiles/caleb-ezekiel-tufts-jr-526-1.html"
+  },
+  {
+    "name": "John Stark Tufts (1844&ndash;1874)",
+    "slug": "john-stark-tufts-526-2",
+    "born": "1844",
+    "died": "1874",
+    "era": "19th Century",
+    "line": "(TKA-526-2); son of Capt. Caleb Ezekiel Tufts (258-2) and Eliza Ann Stark; house carpenter and Civil War Pvt., Co. K, 26th Conn. Infantry",
+    "town": "Groton and Lower Mystic, Conn.",
+    "profile": "profiles/john-stark-tufts-526-2.html"
+  },
+  {
+    "name": "Elizabeth Stark (Tufts) Jones (1852&ndash;1882)",
+    "slug": "elizabeth-stark-tufts-jones-526-3",
+    "born": "1852",
+    "died": "1882",
+    "era": "19th Century",
+    "line": "(TKA-526-3); daughter of Capt. Caleb Ezekiel Tufts (258-2) and Eliza Ann Stark; milliner; married William Clark Jones",
+    "town": "Groton and New Haven, Conn.",
+    "profile": "profiles/elizabeth-stark-tufts-jones-526-3.html"
   }
 ]
