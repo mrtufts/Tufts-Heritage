@@ -24,6 +24,17 @@ DOUBLE = [(re.compile(r"(?<![\w.])(?:[A-Za-z]{2,}|[A-Z])\.\.(?!\.)"), "doubled p
           (re.compile(r"\(\s*\)"), "empty parentheses"),
           (re.compile(r"\b(\w{3,}) \1\b", re.I), "repeated word")]
 REPEAT_OK = {"that that", "had had"}
+MIL_WAR = re.compile(r"Revolutionary War|War of 1812|Civil War|Spanish[- ]American War|World War (?:I|II)\b", re.I)
+def _registered_service():
+    reg = set()
+    for fn in ("data/rw_service.json", "data/ws_service.json"):
+        try: reg |= set(json.load(open(fn)))
+        except (OSError, ValueError): pass
+    try:  # a few Revolutionary records (e.g. the Cutter profiles, John Brooks) carry "rw" in people.json instead
+        reg |= {r.get("slug") for r in json.load(open("data/people.json")) if r.get("rw")}
+    except (OSError, ValueError): pass
+    return reg
+REGISTERED_SERVICE = _registered_service()
 
 def audit(path, html):
     P = []
@@ -86,6 +97,16 @@ def audit(path, html):
             if i + 1 >= len(h2s) or h2s[i + 1] == "Revolutionary service":
                 P.append(("service-placement", f"war-service heading '{h2s[i]}' not before Family"))
         if len(wars) > 1: P.append(("service-placement", "more than one war-service section"))
+    # service icon registry (added Dec 27, 2026): a profile whose Vital facts row "Military service" names a war
+    # (Revolutionary War, War of 1812, Civil War, Spanish-American War, World War I, World War II) must be registered in
+    # data/rw_service.json or data/ws_service.json, so the musket/pistol or sabre icon appears beside the name.
+    if path.startswith("profiles/"):
+        slug = os.path.basename(path)[:-5]
+        for dt in main.find_all("dt"):
+            if txt(dt) != "Military service": continue
+            dd = dt.find_next_sibling("dd")
+            if dd and MIL_WAR.search(txt(dd)) and slug not in REGISTERED_SERVICE:
+                P.append(("service-icon", f"Vital facts 'Military service' names war service but {slug} is in neither data/rw_service.json nor data/ws_service.json"))
     return P
 
 if __name__ == "__main__":

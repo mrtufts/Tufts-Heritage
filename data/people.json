@@ -3793,7 +3793,8 @@
     "era": "19th Century",
     "line": "(TKA-91-9)",
     "town": "New Gloucester, Maine",
-    "profile": "profiles/simeon-tufts-91-9.html"
+    "profile": "profiles/simeon-tufts-91-9.html",
+    "ws": "War of 1812"
   },
   {
     "name": "Joanna (Tufts) Johnson (1797–1873)",
@@ -4063,7 +4064,8 @@
     "era": "19th Century",
     "line": "(TKA-238-8)",
     "town": "Boston, West Newton, Chelsea, and Worcester, Mass.",
-    "profile": "profiles/nathaniel-warren-withington-tufts-238-8.html"
+    "profile": "profiles/nathaniel-warren-withington-tufts-238-8.html",
+    "ws": "Civil War"
   },
   {
     "name": "Sarah Elizabeth (Tufts) Clark (1837–1920)",
@@ -5208,7 +5210,8 @@
     "line": "(TKA-111-1); son of Caleb Tufts (44-4) and Rebecca Burrows; sailor and War of 1812 musician",
     "town": "Groton and Mystic, Conn.",
     "profile": "profiles/ezekiel-tufts-111-1.html",
-    "new": true
+    "new": true,
+    "ws": "War of 1812"
   },
   {
     "name": "Rebecca Burrows (Tufts) Reed Sands (1799&ndash;1893)",
@@ -5271,7 +5274,8 @@
     "era": "19th Century",
     "line": "(TKA-526-2); son of Capt. Caleb Ezekiel Tufts (258-2) and Eliza Ann Stark; house carpenter and Civil War Pvt., Co. K, 26th Conn. Infantry",
     "town": "Groton and Lower Mystic, Conn.",
-    "profile": "profiles/john-stark-tufts-526-2.html"
+    "profile": "profiles/john-stark-tufts-526-2.html",
+    "ws": "Civil War"
   },
   {
     "name": "Elizabeth Stark (Tufts) Jones (1852&ndash;1882)",
