@@ -256,6 +256,61 @@ if os.environ.get("PROFILE_FORMAT", "1") != "0":
     exec(open("tools/profile_format.py").read().split('if __name__ == "__main__":')[0])
     print("profile_format:", format_all("profiles"), "profiles re-ordered")
 
+
+# Stacked shield dividers (Dec 28, 2026): profile_format.py gathers every top-level divider
+# into the page foot, so dividers that once stood between sections end up side by side
+# (three before the "All people" back link, and more after the closing divider). Some
+# data pages also repeat a divider between sections. Keep the first divider of any run
+# that has no visible content between its members, and drop the repeats.
+_DIVIDER_RE = re.compile(r'<svg\b[^>]*\bclass="divider"[^>]*>.*?</svg>', re.S | re.I)
+_DIV_COMMENT_RE = re.compile(r'<!--.*?-->', re.S)
+_DIV_TAG_RE = re.compile(r'<[^>]+>')
+_DIV_VISIBLE_RE = re.compile(r'<(?:img|picture|video|iframe|table|figure|form|input|canvas|svg|audio|object|embed)\b', re.I)
+
+def _divider_gap_visible(gap):
+    g = _DIV_COMMENT_RE.sub('', gap)
+    if _DIV_VISIBLE_RE.search(g):
+        return True
+    text = _DIV_TAG_RE.sub('', g)
+    text = text.replace('&nbsp;', ' ').replace('&#160;', ' ').replace('\u00a0', ' ')
+    return bool(text.strip())
+
+def collapse_stacked_dividers(html):
+    """Drop repeated shield dividers that have no visible content between them."""
+    matches = list(_DIVIDER_RE.finditer(html))
+    if len(matches) < 2:
+        return html
+    drop = []
+    prev = matches[0]
+    for m in matches[1:]:
+        if not _divider_gap_visible(html[prev.end():m.start()]):
+            drop.append(m)
+        else:
+            prev = m
+    if not drop:
+        return html
+    out, last = [], 0
+    for m in drop:
+        out.append(html[last:m.start()])
+        last = m.end()
+    out.append(html[last:])
+    return ''.join(out)
+
+def collapse_stacked_dividers_site():
+    n = 0
+    for pth in _ab_Path('.').rglob('*.html'):
+        if any(part.startswith('.') or part in ('data', 'tools') for part in pth.parts):
+            continue
+        text = pth.read_text(encoding='utf-8')
+        new = collapse_stacked_dividers(text)
+        if new != text:
+            pth.write_text(new, encoding='utf-8')
+            n += 1
+    print('stacked dividers collapsed on', n, 'pages')
+    return n
+
+collapse_stacked_dividers_site()
+
 # Header audit (Dec 13, 2026): every profile header must meet the one standard in tools/header_audit.py.
 # The build fails loudly on any deviation; HEADER_AUDIT=warn prints without failing.
 import subprocess as _ha_sp, sys as _ha_sys

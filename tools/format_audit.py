@@ -107,6 +107,19 @@ def audit(path, html):
             dd = dt.find_next_sibling("dd")
             if dd and MIL_WAR.search(txt(dd)) and slug not in REGISTERED_SERVICE:
                 P.append(("service-icon", f"Vital facts 'Military service' names war service but {slug} is in neither data/rw_service.json nor data/ws_service.json"))
+
+    # stacked shield dividers (Dec 28, 2026): two <svg class="divider"> elements with no visible
+    # content between them (only whitespace, comments, or empty wrappers) are a layout error.
+    divs = list(re.finditer(r'<svg\b[^>]*\bclass="divider"[^>]*>.*?</svg>', html, re.S | re.I))
+    for a, b in zip(divs, divs[1:]):
+        gap = html[a.end():b.start()]
+        gap_nc = re.sub(r'<!--.*?-->', '', gap, flags=re.S)
+        if re.search(r'<(?:img|picture|video|iframe|table|figure|form|input|canvas|svg|audio|object|embed)\b', gap_nc, re.I):
+            continue
+        text = re.sub(r'<[^>]+>', '', gap_nc).replace('&nbsp;', ' ').replace('&#160;', ' ').replace('\u00a0', ' ').strip()
+        if not text:
+            P.append(("stacked-divider", "consecutive shield dividers with no visible content between them"))
+            break
     return P
 
 if __name__ == "__main__":
