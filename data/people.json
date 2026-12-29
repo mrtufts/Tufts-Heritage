@@ -1436,10 +1436,10 @@
     "profile": "profiles/elias-tufts-1787.html"
   },
   {
-    "name": "Margaret &ldquo;Peggy&rdquo; (Tufts) Swan (b. 1779)",
+    "name": "Margaret &ldquo;Peggy&rdquo; (Tufts) Swan (1779–1863)",
     "slug": "margaret-tufts-swan-1779",
     "born": "1779",
-    "died": "",
+    "died": "1863",
     "era": "19th Century",
     "line": "Daughter of Samuel Tufts 2nd and Margaret (Hodgkins) Tufts; wife of Capt. Samuel Swan of Medford",
     "town": "Medford, Mass.",
@@ -5286,5 +5286,36 @@
     "line": "(TKA-526-3); daughter of Capt. Caleb Ezekiel Tufts (258-2) and Eliza Ann Stark; milliner; married William Clark Jones",
     "town": "Groton and New Haven, Conn.",
     "profile": "profiles/elizabeth-stark-tufts-jones-526-3.html"
+  },
+  {
+    "name": "Samuel Tufts (1783–1819)",
+    "slug": "samuel-tufts-97-3",
+    "born": "1783",
+    "died": "1819",
+    "era": "19th Century",
+    "line": "(TKA-97-3); son of Samuel Tufts 2nd of Medford",
+    "town": "Medford, Mass.",
+    "profile": "profiles/samuel-tufts-97-3.html"
+  },
+  {
+    "name": "William Tufts (1787–1861)",
+    "slug": "william-tufts-97-4",
+    "born": "1787",
+    "died": "1861",
+    "era": "19th Century",
+    "line": "(TKA-97-4); son of Samuel Tufts 2nd; clerk of Boston and Salem",
+    "town": "Medford, Boston and Salem, Mass.",
+    "profile": "profiles/william-tufts-97-4.html"
+  },
+  {
+    "name": "John A. Tufts (1833–1863)",
+    "slug": "john-a-tufts-236-1",
+    "born": "1833",
+    "died": "1863",
+    "era": "19th Century",
+    "line": "(TKA-236-1); son of William Tufts (97-4); Civil War private, 4th Massachusetts Light Artillery",
+    "town": "Salem, Mass.",
+    "profile": "profiles/john-a-tufts-236-1.html",
+    "ws": "Civil War"
   }
 ]
