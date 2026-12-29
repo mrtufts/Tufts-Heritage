@@ -32,7 +32,9 @@
     "assets/images/union-baptist-church-mystic-ct.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/union-baptist-church-mystic-ct.jpg",
     "assets/images/mystic-connecticut-c1901.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/mystic-connecticut-c1901.jpg",
     "assets/images/port-hudson-fort-desperate-1863.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/port-hudson-fort-desperate-1863.jpg",
-    "assets/images/new-haven-birdseye-1879.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/new-haven-birdseye-1879.jpg"
+    "assets/images/new-haven-birdseye-1879.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/new-haven-birdseye-1879.jpg",
+    "assets/images/gorham-tufts-1846-portrait.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gorham-tufts-1846-portrait.jpg",
+    "assets/images/gorham-tufts-1846-obituary-1930.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gorham-tufts-1846-obituary-1930.jpg"
   },
   "images": {
     "peter-tufts-house-medford.jpg": {
@@ -2151,6 +2153,22 @@
       "license": "Public domain",
       "source": "https://commons.wikimedia.org/wiki/File:Lynn_Public_Library,_Lynn,_Massachusetts_-_1907_(50919230908).jpg",
       "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/lynn-public-library-1907.jpg"
+    },
+    "gorham-tufts-1846-portrait.jpg": {
+      "path": "assets/images/gorham-tufts-1846-portrait.jpg",
+      "title": "Gorham Tufts (1846–1930) in later life",
+      "creator": "Unidentified",
+      "license": "Used with permission",
+      "source": "Family collection of Shannon Tufts",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gorham-tufts-1846-portrait.jpg"
+    },
+    "gorham-tufts-1846-obituary-1930.jpg": {
+      "path": "assets/images/gorham-tufts-1846-obituary-1930.jpg",
+      "title": "Obituary clipping, “Apoplexy Fatal to Gorham Tufts,” unidentified New Albany, Ind., newspaper, 1930; family collection of Shannon Tufts.",
+      "creator": "Unidentified",
+      "license": "Used with permission",
+      "source": "Family collection of Shannon Tufts",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gorham-tufts-1846-obituary-1930.jpg"
     }
   },
   "base": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev",
@@ -2345,6 +2363,8 @@
     "assets/images/gorham-fairview-cemetery-new-albany.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gorham-fairview-cemetery-new-albany.jpg",
     "assets/images/gorham-new-albany-ohio-river.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gorham-new-albany-ohio-river.jpg",
     "assets/images/gorham-new-orleans-view-1851.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gorham-new-orleans-view-1851.jpg",
+    "assets/images/gorham-tufts-1846-obituary-1930.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gorham-tufts-1846-obituary-1930.jpg",
+    "assets/images/gorham-tufts-1846-portrait.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gorham-tufts-1846-portrait.jpg",
     "assets/images/granary-burying-ground.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/granary-burying-ground.jpg",
     "assets/images/griffin-keene-1904-p405-zachariah-tufts.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/griffin-keene-1904-p405-zachariah-tufts.jpg",
     "assets/images/halifax-1764.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/halifax-1764.jpg",

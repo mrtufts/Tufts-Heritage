@@ -279,3 +279,18 @@ figure.hvideo{max-width:100%;}
 main img,main video,main iframe{max-width:100%;height:auto}
 main iframe{border:0}
 @media (max-width:700px){main table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}}
+
+/* Prominent portrait and newspaper clipping with the caption beside it */
+.portrait-top{float:right;margin:0 0 1rem 1.25rem;width:min(340px,46%)}
+.portrait-top img{width:100%}
+.hfig-side{display:flex;gap:1.25rem;align-items:flex-start;width:100%;clear:both;margin:1.25rem 0}
+.hfig-side>a{flex:0 0 42%;min-width:0}
+.hfig-side img{width:100%}
+.hfig-side figcaption{flex:1 1 0;width:auto;min-width:0}
+.hfig-side figcaption p{font-size:inherit;line-height:1.45;margin:.7rem 0}
+@media (max-width:600px){
+ .portrait-top{float:none;width:min(100%,340px);margin:0 auto 1rem}
+ .hfig-side{flex-direction:column}
+ .hfig-side>a{flex:none;width:100%}
+ .hfig-side figcaption{flex:none;width:100%}
+}
