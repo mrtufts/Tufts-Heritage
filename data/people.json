@@ -5317,5 +5317,46 @@
     "town": "Salem, Mass.",
     "profile": "profiles/john-a-tufts-236-1.html",
     "ws": "Civil War"
+  },
+  {
+    "name": "William Francis Tufts (1807–1884)",
+    "slug": "william-francis-tufts-101-3",
+    "born": "1807",
+    "died": "1884",
+    "era": "19th Century",
+    "line": "(TKA-101-3); son of Cpl. David Tufts (41-7); shoemaker and dealer of Norwich, Conn.",
+    "town": "Lynn, Mass.; Norwich, Conn.",
+    "profile": "profiles/william-francis-tufts-101-3.html"
+  },
+  {
+    "name": "Luther Gilbert Tufts (1839–1917)",
+    "slug": "luther-gilbert-tufts-242-2",
+    "born": "1839",
+    "died": "1917",
+    "era": "19th Century",
+    "line": "(TKA-242-2); son of William Francis Tufts (101-3); Civil War soldier, 1st Connecticut Artillery",
+    "town": "Lynn, Mass.; Branford, Conn.",
+    "profile": "profiles/luther-gilbert-tufts-242-2.html",
+    "ws": "Civil War"
+  },
+  {
+    "name": "Charles Francis Tufts (1844–1911)",
+    "slug": "charles-francis-tufts-242-4",
+    "born": "1844",
+    "died": "1911",
+    "era": "19th Century",
+    "line": "(TKA-242-4); son of William Francis Tufts (101-3); of Norwich and Yantic, Conn.",
+    "town": "Fall River, Mass.; Yantic, Conn.",
+    "profile": "profiles/charles-francis-tufts-242-4.html"
+  },
+  {
+    "name": "George Frederick Tufts (1848–1914)",
+    "slug": "george-frederick-tufts-242-5",
+    "born": "1848",
+    "died": "1914",
+    "era": "19th Century",
+    "line": "(TKA-242-5); son of William Francis Tufts (101-3); druggist of Yantic, Conn.",
+    "town": "Norwich and Yantic, Conn.",
+    "profile": "profiles/george-frederick-tufts-242-5.html"
   }
 ]
