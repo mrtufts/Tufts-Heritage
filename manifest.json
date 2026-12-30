@@ -34,7 +34,9 @@
     "assets/images/port-hudson-fort-desperate-1863.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/port-hudson-fort-desperate-1863.jpg",
     "assets/images/new-haven-birdseye-1879.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/new-haven-birdseye-1879.jpg",
     "assets/images/gorham-tufts-1846-portrait.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gorham-tufts-1846-portrait.jpg",
-    "assets/images/gorham-tufts-1846-obituary-1930.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gorham-tufts-1846-obituary-1930.jpg"
+    "assets/images/gorham-tufts-1846-obituary-1930.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gorham-tufts-1846-obituary-1930.jpg",
+    "assets/images/norwich-connecticut-1876.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/norwich-connecticut-1876.jpg",
+    "assets/images/norwichtown-green-2016.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/norwichtown-green-2016.jpg"
   },
   "images": {
     "peter-tufts-house-medford.jpg": {
@@ -2169,6 +2171,22 @@
       "license": "Used with permission",
       "source": "Family collection of Shannon Tufts",
       "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gorham-tufts-1846-obituary-1930.jpg"
+    },
+    "norwich-connecticut-1876.jpg": {
+      "path": "assets/images/norwich-connecticut-1876.jpg",
+      "title": "Bird’s-eye view of Norwich, Connecticut, 1876",
+      "creator": "O. H. Bailey & Co.; C. H. Vogt (Firm); J. Knauber & Co.; Library of Congress",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:City_of_Norwich,_Conn._1876._LOC_75693158.jpg",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/norwich-connecticut-1876.jpg"
+    },
+    "norwichtown-green-2016.jpg": {
+      "path": "assets/images/norwichtown-green-2016.jpg",
+      "title": "Norwichtown Green, Norwich, Connecticut, 2016",
+      "creator": "Magicpiano",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:NorwichT_NorwichtownGreen.jpg",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/norwichtown-green-2016.jpg"
     }
   },
   "base": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev",
@@ -2470,6 +2488,8 @@
     "assets/images/norfolk-probate-index-tufts-p1090-clip.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/norfolk-probate-index-tufts-p1090-clip.jpg",
     "assets/images/north-billerica-bpl.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/north-billerica-bpl.jpg",
     "assets/images/north-yarmouth-map-1883.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/north-yarmouth-map-1883.jpg",
+    "assets/images/norwich-connecticut-1876.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/norwich-connecticut-1876.jpg",
+    "assets/images/norwichtown-green-2016.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/norwichtown-green-2016.jpg",
     "assets/images/old-burying-ground-littleton.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/old-burying-ground-littleton.jpg",
     "assets/images/old-men-of-menotomy-marker-arlington.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/old-men-of-menotomy-marker-arlington.jpg",
     "assets/images/old-north-bridge-concord.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/old-north-bridge-concord.jpg",
