@@ -333,3 +333,6 @@ if _fa.returncode != 0:
     print("!" * 70)
     if os.environ.get("FORMAT_AUDIT", "fail") != "warn":
         raise SystemExit(1)
+
+# Shea family section: separate pages under shea/, built last so no Tufts pass touches them.
+exec(open("tools/shea_section.py").read())

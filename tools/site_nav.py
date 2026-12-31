@@ -143,7 +143,7 @@ def SN_finalize():
     body.append('<section id="places"><h2>Places</h2>' + ul(pl) + '<h3>Places page sections</h3>' + ul(li_page(*x) for x in places) + "</section>")
     body.append('<section id="artifacts"><h2>Artifacts &amp; Collections</h2>' + ul([li_file(f) for f in ("collections.html", "artifacts.html", "coat-of-arms.html") if f in H] + [li_page(*x) for x in artifacts]) + "</section>")
     body.append('<section id="letters"><h2>Family Letters &amp; Documents</h2>' + ul(li_page(*x) for x in letters) + "</section>")
-    gen = [li_file(f) for f in files if f.startswith("generations/")] + [li_file(f) for f in ("people.html", "shea-selee-lineage.html") if f in H]
+    gen = [li_file(f) for f in files if f.startswith("generations/")] + [li_file(f) for f in ("people.html",) if f in H]
     eras = "".join(f'<h3 id="era-{_sn_slug(e)}">{e}</h3>' + ul(li_person(r["slug"]) for r in sorted(rs, key=lambda r: r["name"])) for e, rs in by_era.items())
     if extra: eras += '<h3 id="era-other-profiles">Other profiles</h3>' + ul(li_person(s) for s in extra)
     body.append('<section id="genealogy"><h2>Genealogy &amp; Generations</h2>' + ul(gen) + '<h3>All profiles by era</h3>' + eras + "</section>")

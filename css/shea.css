@@ -1,0 +1,50 @@
+/* Shea family section only (Dec 31, 2026). Loaded after css/style.css on pages under shea/.
+   Irish theme: deep green headers and navigation, soft cream background, gold and saffron accents.
+   Tufts pages do not load this file. */
+
+:root{
+  --burgundy:#1b5e3b; --crimson:#1f6b43; --parchment:#fbf6e9; --parchment-dark:#efe4c8;
+  --iron:#0f3d2a; --iron-light:#1d5a3c; --gold:#d4af4a; --ink:#1f2419;
+  --saffron:#e8a33d; --shea-green:#145233; --shea-green-deep:#0c3524;
+}
+
+body{color:var(--ink);
+  background:
+    radial-gradient(ellipse at 20% 10%,rgba(255,255,255,.55),transparent 60%),
+    radial-gradient(ellipse at 80% 90%,rgba(27,94,59,.08),transparent 55%),
+    var(--parchment);}
+
+/* Header and footer: deep green with a faint knot-like lattice instead of chainmail */
+.chainmail{
+  background-color:var(--shea-green);
+  background-image:
+    linear-gradient(45deg,rgba(212,175,74,.10) 25%,transparent 25%,transparent 75%,rgba(212,175,74,.10) 75%),
+    linear-gradient(45deg,rgba(212,175,74,.10) 25%,transparent 25%,transparent 75%,rgba(212,175,74,.10) 75%);
+  background-size:18px 18px;background-position:0 0,9px 9px;}
+header{border-bottom:6px double var(--gold)}
+header .kicker{color:#f0d27a}
+header .crest{width:64px;height:auto}
+footer{border-top:6px double var(--gold)}
+footer a{color:#f0d27a}
+
+/* Navigation */
+nav{background:linear-gradient(var(--shea-green),var(--shea-green-deep));border-bottom:3px solid var(--gold)}
+nav a{color:#fbf6e9}
+nav a:hover,nav a:focus{background:rgba(0,0,0,.22);color:#f0d27a}
+nav a[aria-current="page"]{color:#f0d27a;box-shadow:inset 0 -3px 0 var(--saffron)}
+
+/* Headings, links, boxes */
+h2{color:var(--shea-green)}
+h3{color:#1d5a3c}
+a{color:#155c39}
+main a:hover{color:#0c3524}
+.flag{border-color:#b8741a;background:rgba(232,163,61,.10)}
+.flag h2,#open-questions h2{color:#8a5410}
+.toc a,.to-top a{color:var(--shea-green)}
+.hfig img{border-color:var(--shea-green)}
+.ob-trans{border-left-color:var(--shea-green)}
+.links-resources h3,.placeholder-box h3{color:var(--shea-green)}
+blockquote{border-left-color:var(--saffron)}
+
+/* Celtic knot divider */
+.divider.celtic{max-width:380px;height:44px}

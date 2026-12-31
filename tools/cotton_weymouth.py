@@ -205,4 +205,4 @@ def EXTRA(path):
         out += ('{DIV}<section id="library"><h2>Tufts Library</h2><p>See <a href="{P}places.html#tufts-library">Places: Tufts Library</a>.</p></section>')
     return out
 
-exec(open("tools/shea_selee.py").read())
+# The Shea/Selee lineage page moved to shea/lineage.html (Dec 31, 2026); see tools/shea_section.py.

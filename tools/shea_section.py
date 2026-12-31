@@ -1,0 +1,170 @@
+
+# Shea family section (Dec 31, 2026). A separate set of pages under shea/ with its own header,
+# navigation and people index, built from data/shea/. It shares the site CSS and image storage.
+# The Shea section and the Tufts pages do not link to each other.
+# Runs at the end of tools/build_pages.py, after every Tufts pass.
+import os as _sh_os, re as _sh_re, json as _sh_json, html as _sh_html
+
+SH_CREST = '''<svg class="crest shamrock" viewBox="0 0 64 76" aria-hidden="true"><g fill="#1f7a45" stroke="#d4af4a" stroke-width="2.2" stroke-linejoin="round"><path d="M32 40 C20 40 12 34 12 25 C12 17 22 14 27 21 C25 10 39 10 37 21 C42 14 52 17 52 25 C52 34 44 40 32 40 Z"/><path d="M32 38 C29 48 30 58 24 68 C30 64 34 64 40 68 C34 58 35 48 32 38 Z"/></g><path d="M32 40 C20 40 12 34 12 25 C12 17 22 14 27 21 C25 10 39 10 37 21 C42 14 52 17 52 25 C52 34 44 40 32 40 Z" fill="none" stroke="#f0d27a" stroke-width="0.8"/></svg>'''
+SH_DIV = '''<svg class="divider celtic" viewBox="0 0 380 44" role="img" aria-label="Celtic knot divider"><line x1="0" y1="22" x2="146" y2="22" stroke="#d4af4a" stroke-width="2"/><line x1="234" y1="22" x2="380" y2="22" stroke="#d4af4a" stroke-width="2"/><g fill="none" stroke="#145233" stroke-width="3" stroke-linecap="round"><path d="M160 22 C160 8 176 8 190 22 C204 36 220 36 220 22 C220 8 204 8 190 22 C176 36 160 36 160 22 Z"/><path d="M150 22 h10 M220 22 h10"/></g><circle cx="190" cy="22" r="3" fill="#e8a33d" stroke="#145233" stroke-width="1.5"/></svg>'''
+SH_ROOT = "shea"
+SH_DATA = "data/shea"
+SH_SITE = "Shea Family of Annascaul and Lake Placid"
+SH_NAV = [("Home", "shea/index.html"), ("People", "shea/people.html"), ("Lineage", "shea/lineage.html"),
+          ("Places", "shea/places.html"), ("Sources", "shea/sources.html")]
+SH_PAGES = {
+    "shea/index.html": ("Shea Family of Annascaul and Lake Placid", "Shea Family", SH_SITE,
+                        "Annascaul, Black Brook, Lake Placid, and Sebewaing",
+                        "The Shea family of Annascaul, County Kerry, Black Brook and Lake Placid, New York, and the Selee family of Michigan."),
+    "shea/people.html": ("People | " + SH_SITE, "A&ndash;Z Index", "People", "Index of the Shea and Selee families",
+                         "Index of profiles in the Shea and Selee families."),
+    "shea/lineage.html": ("Shea and Selee Lineage | " + SH_SITE, "A family line", "Shea and Selee Lineage",
+                          "Annascaul, Black Brook, Lake Placid, and Sebewaing",
+                          "The Shea line of Annascaul, County Kerry, and the Selee line of Michigan."),
+    "shea/places.html": ("Places | " + SH_SITE, "Places", "Places", "Annascaul, Black Brook, Lake Placid, and Sebewaing",
+                         "Places associated with the Shea and Selee families."),
+    "shea/sources.html": ("Sources | " + SH_SITE, "Sources", "Sources", "Records, books, newspapers, and memorials",
+                          "Sources used for the Shea and Selee families."),
+}
+
+SH_VER_CSS = _bp_ver("css/shea.css")
+
+def _sh_strip(s):
+    s = _sh_re.sub(r"<[^>]+>", "", s)
+    return _sh_re.sub(r"\s+", " ", s).strip()
+
+def _sh_nav(pre, cur):
+    out = ['<nav aria-label="Shea family"><ul>']
+    for label, path in SH_NAV:
+        ac = ' aria-current="page"' if path == cur else ''
+        out.append(f'<li><a href="{pre}{path}"{ac}>{label}</a></li>')
+    out.append("</ul></nav>")
+    return "\n".join(out)
+
+def _sh_era_bar(meta):
+    es = meta.get("era_span")
+    if es is False:
+        return ""
+    born = died = None
+    if isinstance(es, dict):
+        born, died = es.get("born"), es.get("died")
+    else:
+        t = _sh_strip(meta.get("h1", ""))
+        m = _sh_re.search(r"\((\d{4})\s*(?:&ndash;|\u2013|-)\s*(\d{4})\)", t)
+        if m:
+            born, died = int(m.group(1)), int(m.group(2))
+    if not (isinstance(born, int) and isinstance(died, int)) or died <= born:
+        return ""
+    label = f"Lived {born} to {died}."
+    return (f'<div class="era-span" role="img" aria-label="{label}"><span class="visually-hidden">{label}</span>'
+            f'<span class="era-span-track" aria-hidden="true"></span></div>')
+
+def _sh_toc(body):
+    heads = []
+    for m in _sh_re.finditer(r'<(section|div)\b([^>]*)>\s*<h2([^>]*)>(.*?)</h2>|<h2([^>]*)>(.*?)</h2>', body, _sh_re.S):
+        pass
+    # simpler: every h2 in order, with id from the h2 or its enclosing section
+    out = []
+    for m in _sh_re.finditer(r'<h2\b([^>]*)>(.*?)</h2>', body, _sh_re.S):
+        idm = _sh_re.search(r'\bid="([^"]+)"', m.group(1))
+        if idm:
+            hid = idm.group(1)
+        else:
+            before = body[:m.start()]
+            sm = None
+            for s in _sh_re.finditer(r'<(?:section|div)\b[^>]*\bid="([^"]+)"[^>]*>', before):
+                sm = s
+            hid = sm.group(1) if sm else None
+        if hid:
+            out.append((hid, _sh_strip(m.group(2))))
+    return out
+
+def _sh_page(path, title, kicker, h1, sub, body, desc, meta=None):
+    pre = "../" * path.count("/")
+    slug_attr = ""
+    if path.startswith("shea/profiles/"):
+        slug_attr = f' data-id="{path[len("shea/profiles/"):-5]}"'
+    bar = _sh_era_bar(meta) if meta is not None else ""
+    subline = f"\n  <div>{sub}</div>" if sub else ""
+    body = body.replace("{P}", pre).replace("{DIV}", SH_DIV).replace("{SOON}", SOON)
+    heads = _sh_toc(body)
+    toc = ""
+    if len(heads) >= 3:
+        toc = ('<nav class="toc" aria-label="On this page"><details open><summary>On this page</summary><ol>'
+               '<li><a href="#top">Top</a></li>' + "".join(f'<li><a href="#{i}">{l}</a></li>' for i, l in heads)
+               + '</ol></details></nav>\n')
+        body = body + '\n<p class="to-top"><a href="#top">Back to top &uarr;</a></p>\n'
+    html = f'''<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title}</title>
+<meta name="description" content="{desc}">
+<meta property="og:site_name" content="{SH_SITE}">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:type" content="website">
+{FONTS}
+<link rel="stylesheet" href="{pre}css/style.css?v={BP_VER_CSS}">
+<link rel="stylesheet" href="{pre}css/shea.css?v={SH_VER_CSS}">
+<link rel="icon" href="{pre}favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{pre}favicon.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="{pre}apple-touch-icon.png">
+</head>
+<body{slug_attr}>
+<header class="chainmail" id="top">
+  {SH_CREST}
+  <div class="kicker">{kicker}</div>
+  <h1>{h1}</h1>{subline}
+{("  " + bar) if bar else ""}
+</header>
+{_sh_nav(pre, path)}
+<main>
+{toc}{body}
+</main>
+<footer class="chainmail">
+  &copy; <span id="year">2026</span> {SH_SITE}
+</footer>
+<script src="{pre}config.js?v={BP_VER_CFG}"></script>
+<script src="{pre}js/main.js?v={BP_VER_JS}"></script>
+</body>
+</html>
+'''
+    html = _sh_re.sub(r'\n\n(?=<footer)', '\n', html)
+    _sh_os.makedirs(_sh_os.path.dirname(path), exist_ok=True)
+    open(path, "w").write(rewrite_media_html(html))
+
+def sh_build():
+    n = 0
+    for path, (title, kicker, h1, sub, desc) in SH_PAGES.items():
+        body = open(f"{SH_DATA}/pages/{path[len('shea/'):]}", encoding="utf-8").read()
+        _sh_page(path, title, kicker, h1, sub, body, desc)
+        n += 1
+    pdir = f"{SH_DATA}/profiles"
+    for f in sorted(_sh_os.listdir(pdir)):
+        if not f.endswith(".html"):
+            continue
+        txt = open(f"{pdir}/{f}", encoding="utf-8").read()
+        first, rest = txt.split("\n", 1)
+        m = _sh_re.match(r"<!--meta (.*) -->", first)
+        meta = _sh_json.loads(m.group(1))
+        sub = meta.get("sub", "")
+        # header sub-line shows places only when the h1 carries the life years
+        if _sh_re.search(r"\(\d{4}\s*(?:&ndash;|\u2013|-)\s*\d{4}\)", meta.get("h1", "")):
+            parts = _sh_re.split(r"\s*(?:&middot;|\u00b7)\s*", sub, maxsplit=1)
+            if len(parts) == 2:
+                sub = parts[1]
+            elif _sh_re.search(r"\b\d{4}\b", sub):
+                sub = ""
+        _sh_page(f"shea/profiles/{f}", meta["title"], meta["kicker"], meta["h1"], sub, rest, meta["desc"], meta)
+        n += 1
+    # Redirect stubs at the former addresses. Not linked from any page.
+    stub = ('<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Moved | {site}</title>'
+            '<link rel="canonical" href="{to}"><meta http-equiv="refresh" content="0; url={to}">'
+            '<meta name="robots" content="noindex"></head><body><p>This page has moved to <a href="{to}">{to}</a>.</p></body></html>\n')
+    open("shea-selee-lineage.html", "w").write(stub.format(site=SH_SITE, to="shea/lineage.html"))
+    open("profiles/jack-shea-1910.html", "w").write(stub.format(site=SH_SITE, to="../shea/profiles/jack-shea-1910.html"))
+    print("shea_section:", n, "pages built")
+
+sh_build()
