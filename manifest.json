@@ -36,7 +36,8 @@
     "assets/images/gorham-tufts-1846-portrait.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gorham-tufts-1846-portrait.jpg",
     "assets/images/gorham-tufts-1846-obituary-1930.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gorham-tufts-1846-obituary-1930.jpg",
     "assets/images/norwich-connecticut-1876.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/norwich-connecticut-1876.jpg",
-    "assets/images/norwichtown-green-2016.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/norwichtown-green-2016.jpg"
+    "assets/images/norwichtown-green-2016.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/norwichtown-green-2016.jpg",
+    "assets/images/windham-new-hampshire-town-hall.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/windham-new-hampshire-town-hall.jpg"
   },
   "images": {
     "peter-tufts-house-medford.jpg": {
@@ -2187,6 +2188,14 @@
       "license": "CC BY-SA 3.0",
       "source": "https://commons.wikimedia.org/wiki/File:NorwichT_NorwichtownGreen.jpg",
       "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/norwichtown-green-2016.jpg"
+    },
+    "windham-new-hampshire-town-hall.jpg": {
+      "path": "assets/images/windham-new-hampshire-town-hall.jpg",
+      "title": "Town Hall, Windham, New Hampshire, 2014",
+      "creator": "John Phelan",
+      "license": "CC BY-SA 3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Town_Hall,_Windham_NH.jpg",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/windham-new-hampshire-town-hall.jpg"
     }
   },
   "base": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev",
@@ -2577,6 +2586,7 @@
     "assets/images/weymouth-first-church.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/weymouth-first-church.jpg",
     "assets/images/weymouth-town-receipt-tufts-whitten-1833.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/weymouth-town-receipt-tufts-whitten-1833.jpg",
     "assets/images/white-plains-plan-1796.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/white-plains-plan-1796.jpg",
+    "assets/images/windham-new-hampshire-town-hall.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/windham-new-hampshire-town-hall.jpg",
     "assets/images/winter-hill-broadway-2024.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/winter-hill-broadway-2024.jpg",
     "assets/images/yankeetown-ohio.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/yankeetown-ohio.jpg",
     "assets/images/yorktown-soldiers-deverger-1781.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/yorktown-soldiers-deverger-1781.jpg",

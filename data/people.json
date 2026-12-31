@@ -99,7 +99,8 @@
     "line": "(TKA-13-6)",
     "town": "Charlestown; Medford",
     "profile": "profiles/william-tufts-13-6.html",
-    "rw": "musket"
+    "rw": "musket",
+    "new": true
   },
   {
     "name": "Capt. Joseph Tufts Jr.",
@@ -315,7 +316,8 @@
     "line": "(TKA-41-2)",
     "town": "Medford",
     "profile": "profiles/samuel-tufts-41-2.html",
-    "rw": "musket"
+    "rw": "musket",
+    "new": true
   },
   {
     "name": "Lieut. Francis Tufts (1756&ndash;1823)",
@@ -699,14 +701,15 @@
     "profile": "profiles/lucy-tufts-pritchard.html"
   },
   {
-    "name": "Richard Tufts (b. 1763 or 1765)",
+    "name": "Richard Tufts (1765–1838)",
     "slug": "richard-tufts",
     "born": "1765",
-    "died": "",
+    "died": "1838",
     "era": "The Revolution",
-    "line": "Son of Lieut. William Tufts",
-    "town": "Medford, Mass.",
-    "profile": "profiles/richard-tufts.html"
+    "line": "(TKA-41-8); son of Lieut. William Tufts (13-6)",
+    "town": "Medford; Salem; Lynn, Mass.",
+    "profile": "profiles/richard-tufts.html",
+    "new": true
   },
   {
     "name": "Uriah Tufts (1768&ndash;1837)",
@@ -1186,7 +1189,9 @@
     "era": "Early Republic",
     "line": "Buried on Burial Hill, Plymouth, with his two wives",
     "town": "Plymouth, Mass.",
-    "profile": "profiles/jonathan-tufts-plymouth.html"
+    "profile": "profiles/jonathan-tufts-plymouth.html",
+    "rw": "pistol",
+    "new": true
   },
   {
     "name": "William Drew Tufts (1791&ndash;1811)",
@@ -1443,7 +1448,8 @@
     "era": "19th Century",
     "line": "Daughter of Samuel Tufts 2nd and Margaret (Hodgkins) Tufts; wife of Capt. Samuel Swan of Medford",
     "town": "Medford, Mass.",
-    "profile": "profiles/margaret-tufts-swan-1779.html"
+    "profile": "profiles/margaret-tufts-swan-1779.html",
+    "new": true
   },
   {
     "name": "Hannah Tufts (1775&ndash;1841)",
@@ -2068,13 +2074,13 @@
     "new": true
   },
   {
-    "name": "John Tufts (b. 1723)",
+    "name": "John Tufts (1723–1802)",
     "slug": "john-tufts-1723",
     "born": "1723",
-    "died": "",
+    "died": "1802",
     "era": "Colonial",
-    "line": "Son of John Tufts (1690&ndash;1725) and Elizabeth Sargent",
-    "town": "Medford, Mass.",
+    "line": "(TKA-16-1); deacon of Windham, New Hampshire",
+    "town": "Medford, Mass.; Windham, New Hampshire; Belfast, Maine",
     "profile": "profiles/john-tufts-1723.html",
     "new": true
   },
@@ -5254,7 +5260,8 @@
     "era": "19th Century",
     "line": "(TKA-111-3); daughter of Caleb Tufts (44-4) and Rebecca Burrows; married William P. Thornton and — Pailor",
     "town": "Groton and Mystic, Conn.",
-    "profile": "profiles/hannah-tufts-thornton-pailor-111-3.html"
+    "profile": "profiles/hannah-tufts-thornton-pailor-111-3.html",
+    "new": true
   },
   {
     "name": "Caleb Ezekiel Tufts Jr. (1839&ndash;1903)",
@@ -5264,7 +5271,8 @@
     "era": "19th Century",
     "line": "(TKA-526-1); son of Capt. Caleb Ezekiel Tufts (258-2) and Eliza Ann Stark; house carpenter",
     "town": "Groton and West Mystic, Conn.",
-    "profile": "profiles/caleb-ezekiel-tufts-jr-526-1.html"
+    "profile": "profiles/caleb-ezekiel-tufts-jr-526-1.html",
+    "new": true
   },
   {
     "name": "John Stark Tufts (1844&ndash;1874)",
@@ -5275,7 +5283,8 @@
     "line": "(TKA-526-2); son of Capt. Caleb Ezekiel Tufts (258-2) and Eliza Ann Stark; house carpenter and Civil War Pvt., Co. K, 26th Conn. Infantry",
     "town": "Groton and Lower Mystic, Conn.",
     "profile": "profiles/john-stark-tufts-526-2.html",
-    "ws": "Civil War"
+    "ws": "Civil War",
+    "new": true
   },
   {
     "name": "Elizabeth Stark (Tufts) Jones (1852&ndash;1882)",
@@ -5285,7 +5294,8 @@
     "era": "19th Century",
     "line": "(TKA-526-3); daughter of Capt. Caleb Ezekiel Tufts (258-2) and Eliza Ann Stark; milliner; married William Clark Jones",
     "town": "Groton and New Haven, Conn.",
-    "profile": "profiles/elizabeth-stark-tufts-jones-526-3.html"
+    "profile": "profiles/elizabeth-stark-tufts-jones-526-3.html",
+    "new": true
   },
   {
     "name": "Samuel Tufts (1783–1819)",
@@ -5295,7 +5305,8 @@
     "era": "19th Century",
     "line": "(TKA-97-3); son of Samuel Tufts 2nd of Medford",
     "town": "Medford, Mass.",
-    "profile": "profiles/samuel-tufts-97-3.html"
+    "profile": "profiles/samuel-tufts-97-3.html",
+    "new": true
   },
   {
     "name": "William Tufts (1787–1861)",
@@ -5305,7 +5316,8 @@
     "era": "19th Century",
     "line": "(TKA-97-4); son of Samuel Tufts 2nd; clerk of Boston and Salem",
     "town": "Medford, Boston and Salem, Mass.",
-    "profile": "profiles/william-tufts-97-4.html"
+    "profile": "profiles/william-tufts-97-4.html",
+    "new": true
   },
   {
     "name": "John A. Tufts (1833–1863)",
@@ -5316,7 +5328,8 @@
     "line": "(TKA-236-1); son of William Tufts (97-4); Civil War private, 4th Massachusetts Light Artillery",
     "town": "Salem, Mass.",
     "profile": "profiles/john-a-tufts-236-1.html",
-    "ws": "Civil War"
+    "ws": "Civil War",
+    "new": true
   },
   {
     "name": "William Francis Tufts (1807–1884)",
@@ -5326,7 +5339,8 @@
     "era": "19th Century",
     "line": "(TKA-101-3); son of Cpl. David Tufts (41-7); shoemaker and dealer of Norwich, Conn.",
     "town": "Lynn, Mass.; Norwich, Conn.",
-    "profile": "profiles/william-francis-tufts-101-3.html"
+    "profile": "profiles/william-francis-tufts-101-3.html",
+    "new": true
   },
   {
     "name": "Luther Gilbert Tufts (1839–1917)",
@@ -5337,7 +5351,8 @@
     "line": "(TKA-242-2); son of William Francis Tufts (101-3); Civil War soldier, 1st Connecticut Artillery",
     "town": "Lynn, Mass.; Branford, Conn.",
     "profile": "profiles/luther-gilbert-tufts-242-2.html",
-    "ws": "Civil War"
+    "ws": "Civil War",
+    "new": true
   },
   {
     "name": "Charles Francis Tufts (1844–1911)",
@@ -5347,7 +5362,8 @@
     "era": "19th Century",
     "line": "(TKA-242-4); son of William Francis Tufts (101-3); of Norwich and Yantic, Conn.",
     "town": "Fall River, Mass.; Yantic, Conn.",
-    "profile": "profiles/charles-francis-tufts-242-4.html"
+    "profile": "profiles/charles-francis-tufts-242-4.html",
+    "new": true
   },
   {
     "name": "George Frederick Tufts (1848–1914)",
@@ -5357,6 +5373,40 @@
     "era": "19th Century",
     "line": "(TKA-242-5); son of William Francis Tufts (101-3); druggist of Yantic, Conn.",
     "town": "Norwich and Yantic, Conn.",
-    "profile": "profiles/george-frederick-tufts-242-5.html"
+    "profile": "profiles/george-frederick-tufts-242-5.html",
+    "new": true
+  },
+  {
+    "name": "Sarah (Tufts) Richardson (1760–1835 or 1838)",
+    "slug": "sarah-tufts-richardson-41-6",
+    "born": "1760",
+    "died": "1835 or 1838",
+    "era": "The Revolution",
+    "line": "(TKA-41-6); daughter of Lieut. William Tufts (13-6); of Billerica, Mass.",
+    "town": "Medford; Billerica, Mass.",
+    "profile": "profiles/sarah-tufts-richardson-41-6.html",
+    "new": true
+  },
+  {
+    "name": "Margaret (Tufts) Senter (1762–1827)",
+    "slug": "margaret-tufts-senter-47-7",
+    "born": "1762",
+    "died": "1827",
+    "era": "The Revolution",
+    "line": "(TKA-47-7); daughter of Deacon John Tufts (16-1); of Windham, N.H.",
+    "town": "Windham, New Hampshire",
+    "profile": "profiles/margaret-tufts-senter-47-7.html",
+    "new": true
+  },
+  {
+    "name": "Elizabeth Swift (Tufts) Atwood (1782–1813)",
+    "slug": "elizabeth-swift-tufts-atwood-102-1",
+    "born": "1782",
+    "died": "1813",
+    "era": "The Revolution",
+    "line": "(TKA-102-1); daughter of Jonathan Tufts of Plymouth (42-2)",
+    "town": "Plymouth, Mass.",
+    "profile": "profiles/elizabeth-swift-tufts-atwood-102-1.html",
+    "new": true
   }
 ]
