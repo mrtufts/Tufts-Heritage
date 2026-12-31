@@ -39,7 +39,8 @@
     "assets/images/norwichtown-green-2016.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/norwichtown-green-2016.jpg",
     "assets/images/windham-new-hampshire-town-hall.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/windham-new-hampshire-town-hall.jpg",
     "assets/images/jack-shea-1936-postcard-message.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jack-shea-1936-postcard-message.jpg",
-    "assets/images/jack-shea-1936-postcard-address.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jack-shea-1936-postcard-address.jpg"
+    "assets/images/jack-shea-1936-postcard-address.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jack-shea-1936-postcard-address.jpg",
+    "assets/images/eugene-shea-obituary-portrait-2017.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/eugene-shea-obituary-portrait-2017.jpg"
   },
   "images": {
     "peter-tufts-house-medford.jpg": {
@@ -2214,6 +2215,14 @@
       "license": "Photograph © the seller or auction house; shown with credit for research",
       "source": "https://www.ebay.com/itm/960368630694",
       "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jack-shea-1936-postcard-address.jpg"
+    },
+    "eugene-shea-obituary-portrait-2017.jpg": {
+      "path": "assets/images/eugene-shea-obituary-portrait-2017.jpg",
+      "title": "Eugene William Patrick Shea in later life",
+      "creator": "Unknown; published with the obituary",
+      "license": "Copyright holder not stated; shown with credit",
+      "source": "https://www.memorialparkfuneralhome.com/obituaries/eugene-shea",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/eugene-shea-obituary-portrait-2017.jpg"
     }
   },
   "base": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev",
@@ -2367,6 +2376,7 @@
     "assets/images/elkhart-hotel-bucklen.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/elkhart-hotel-bucklen.jpg",
     "assets/images/engineering-news-record-1942-fletcher-gorham-tufts-obituary-notice.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/engineering-news-record-1942-fletcher-gorham-tufts-obituary-notice.jpg",
     "assets/images/engineering-news-record-1942-fletcher-gorham-tufts-obituary.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/engineering-news-record-1942-fletcher-gorham-tufts-obituary.jpg",
+    "assets/images/eugene-shea-obituary-portrait-2017.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/eugene-shea-obituary-portrait-2017.jpg",
     "assets/images/fag-caleb-tufts.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/fag-caleb-tufts.jpg",
     "assets/images/fag-charles-tufts-1836.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/fag-charles-tufts-1836.jpg",
     "assets/images/fag-charles-tufts-monument.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/fag-charles-tufts-monument.jpg",
