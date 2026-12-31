@@ -37,7 +37,9 @@
     "assets/images/gorham-tufts-1846-obituary-1930.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/gorham-tufts-1846-obituary-1930.jpg",
     "assets/images/norwich-connecticut-1876.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/norwich-connecticut-1876.jpg",
     "assets/images/norwichtown-green-2016.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/norwichtown-green-2016.jpg",
-    "assets/images/windham-new-hampshire-town-hall.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/windham-new-hampshire-town-hall.jpg"
+    "assets/images/windham-new-hampshire-town-hall.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/windham-new-hampshire-town-hall.jpg",
+    "assets/images/jack-shea-1936-postcard-message.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jack-shea-1936-postcard-message.jpg",
+    "assets/images/jack-shea-1936-postcard-address.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jack-shea-1936-postcard-address.jpg"
   },
   "images": {
     "peter-tufts-house-medford.jpg": {
@@ -2196,6 +2198,22 @@
       "license": "CC BY-SA 3.0",
       "source": "https://commons.wikimedia.org/wiki/File:Town_Hall,_Windham_NH.jpg",
       "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/windham-new-hampshire-town-hall.jpg"
+    },
+    "jack-shea-1936-postcard-message.jpg": {
+      "path": "assets/images/jack-shea-1936-postcard-message.jpg",
+      "title": "Postal card signed Jack Shea, February 12, 1936: message side",
+      "creator": "eBay seller bbcemporium",
+      "license": "Photograph © the seller or auction house; shown with credit for research",
+      "source": "https://www.ebay.com/itm/960368630694",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jack-shea-1936-postcard-message.jpg"
+    },
+    "jack-shea-1936-postcard-address.jpg": {
+      "path": "assets/images/jack-shea-1936-postcard-address.jpg",
+      "title": "Postal card signed Jack Shea, February 12, 1936: address side",
+      "creator": "eBay listing 960368630694; supplied by Shannon Tufts",
+      "license": "Photograph © the seller or auction house; shown with credit for research",
+      "source": "https://www.ebay.com/itm/960368630694",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jack-shea-1936-postcard-address.jpg"
     }
   },
   "base": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev",
@@ -2411,6 +2429,8 @@
     "assets/images/horace-tufts-tam-o-shanter-letter-1848.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/horace-tufts-tam-o-shanter-letter-1848.jpg",
     "assets/images/horatio-gates-stuart.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/horatio-gates-stuart.jpg",
     "assets/images/isaac-royall-family-feke.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/isaac-royall-family-feke.jpg",
+    "assets/images/jack-shea-1936-postcard-address.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jack-shea-1936-postcard-address.jpg",
+    "assets/images/jack-shea-1936-postcard-message.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jack-shea-1936-postcard-message.jpg",
     "assets/images/jamaica-plain-gas-bill-1901.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jamaica-plain-gas-bill-1901.jpg",
     "assets/images/jason-russell-house-arlington.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jason-russell-house-arlington.jpg",
     "assets/images/john-adams-copley.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/john-adams-copley.jpg",

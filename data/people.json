@@ -5408,5 +5408,15 @@
     "town": "Plymouth, Mass.",
     "profile": "profiles/elizabeth-swift-tufts-atwood-102-1.html",
     "new": true
+  },
+  {
+    "name": "Jack Shea (1910–2002)",
+    "slug": "jack-shea-1910",
+    "born": "1910",
+    "died": "2002",
+    "era": "Modern",
+    "line": "Son of James Shea and Grace A. (Obrey) Shea; Olympic speed skater",
+    "town": "Lake Placid, New York",
+    "profile": "profiles/jack-shea-1910.html"
   }
 ]
