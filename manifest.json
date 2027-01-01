@@ -2418,6 +2418,30 @@
       "license": "CC BY-SA 4.0",
       "source": "https://commons.wikimedia.org/wiki/File:Downtown_Saginaw_1915.jpg",
       "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/saginaw-michigan-downtown-1915.jpg"
+    },
+    "peter-william-selee-1929-florida-death-certificate.jpg": {
+      "path": "assets/images/peter-william-selee-1929-florida-death-certificate.jpg",
+      "title": "Florida certificate of death of Peter William Selee, 1929",
+      "creator": "GenGirl, Find a Grave, added 6 September 2023",
+      "license": "Find a Grave contributor photo; shown with credit",
+      "source": "https://www.findagrave.com/memorial/36479601/peter_william-selee",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/peter-william-selee-1929-florida-death-certificate.jpg"
+    },
+    "peter-william-selee-1929-obituary-daytona-beach.jpg": {
+      "path": "assets/images/peter-william-selee-1929-obituary-daytona-beach.jpg",
+      "title": "Newspaper notice of the death of Peter William Selee, December 1929",
+      "creator": "Chriss Perkins, Find a Grave, added 23 February 2026",
+      "license": "Find a Grave contributor photo; shown with credit",
+      "source": "https://www.findagrave.com/memorial/36479601/peter_william-selee",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/peter-william-selee-1929-obituary-daytona-beach.jpg"
+    },
+    "mary-anna-ziegler-selee-1918-obituary.jpg": {
+      "path": "assets/images/mary-anna-ziegler-selee-1918-obituary.jpg",
+      "title": "Obituary of Mrs. P. W. Selee, nee Mary Anna Ziegler, May 1918",
+      "creator": "Chriss Perkins, Find a Grave, added 24 February 2026",
+      "license": "Find a Grave contributor photo; shown with credit",
+      "source": "https://www.findagrave.com/memorial/36479602/mary_anna-selee",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/mary-anna-ziegler-selee-1918-obituary.jpg"
     }
   },
   "base": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev",
@@ -2678,6 +2702,7 @@
     "assets/images/map-medford-1794-peter-tufts.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/map-medford-1794-peter-tufts.jpg",
     "assets/images/map-page-boston-1775.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/map-page-boston-1775.jpg",
     "assets/images/map-pelham-boston-1777.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/map-pelham-boston-1777.jpg",
+    "assets/images/mary-anna-ziegler-selee-1918-obituary.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/mary-anna-ziegler-selee-1918-obituary.jpg",
     "assets/images/mass-register-1867-arctic-soda-apparatus-james-w-tufts-ad.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/mass-register-1867-arctic-soda-apparatus-james-w-tufts-ad.jpg",
     "assets/images/massachusetts-hall-harvard.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/massachusetts-hall-harvard.jpg",
     "assets/images/medford-1880-birdseye.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/medford-1880-birdseye.jpg",
@@ -2762,6 +2787,8 @@
     "assets/images/peter-tufts-house-medford.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/peter-tufts-house-medford.jpg",
     "assets/images/peter-tufts-jr-road-survey-1797-compass.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/peter-tufts-jr-road-survey-1797-compass.jpg",
     "assets/images/peter-tufts-jr-road-survey-1797-sheet.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/peter-tufts-jr-road-survey-1797-sheet.jpg",
+    "assets/images/peter-william-selee-1929-florida-death-certificate.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/peter-william-selee-1929-florida-death-certificate.jpg",
+    "assets/images/peter-william-selee-1929-obituary-daytona-beach.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/peter-william-selee-1929-obituary-daytona-beach.jpg",
     "assets/images/philip-schuyler-trumbull.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/philip-schuyler-trumbull.jpg",
     "assets/images/phipps-street-burying-ground-charlestown.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/phipps-street-burying-ground-charlestown.jpg",
     "assets/images/pinehurst-1901.png": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/pinehurst-1901.png",
