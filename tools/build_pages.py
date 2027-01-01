@@ -336,3 +336,6 @@ if _fa.returncode != 0:
 
 # Shea family section: separate pages under shea/, built last so no Tufts pass touches them.
 exec(open("tools/shea_section.py").read())
+
+# Selee and Ziegler family section: separate pages under selee/.
+exec(open("tools/selee_section.py").read())

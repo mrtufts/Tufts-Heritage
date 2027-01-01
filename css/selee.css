@@ -1,0 +1,56 @@
+/* Selee and Ziegler family section only (Jan 1, 2027). German heritage theme. */
+:root{
+  --burgundy:#721f28; --crimson:#8a2d32; --parchment:#faf5e8; --parchment-dark:#eee2c8;
+  --iron:#292622; --iron-light:#3d3831; --gold:#c6a04e; --ink:#28231f;
+  --saffron:#c6a04e; --shea-green:#721f28; --shea-green-deep:#292622;
+}
+
+body{color:var(--ink);
+  background:
+    radial-gradient(ellipse at 20% 10%,rgba(255,255,255,.55),transparent 60%),
+    radial-gradient(ellipse at 80% 90%,rgba(114,31,40,.06),transparent 55%),
+    var(--parchment);}
+
+/* Header and footer: deep green with a faint knot-like lattice instead of chainmail */
+.chainmail{
+  background-color:var(--shea-green);
+  background-image:
+    linear-gradient(45deg,rgba(198,160,78,.10) 25%,transparent 25%,transparent 75%,rgba(198,160,78,.10) 75%),
+    linear-gradient(45deg,rgba(198,160,78,.10) 25%,transparent 25%,transparent 75%,rgba(198,160,78,.10) 75%);
+  background-size:18px 18px;background-position:0 0,9px 9px;}
+header{border-bottom:6px double var(--gold)}
+header .kicker{color:#ecd69e}
+header .crest{width:64px;height:auto}
+footer{border-top:6px double var(--gold)}
+footer a{color:#ecd69e}
+
+/* Navigation */
+nav{background:linear-gradient(var(--shea-green),var(--shea-green-deep));border-bottom:3px solid var(--gold)}
+nav a{color:#fbf6e9}
+nav a:hover,nav a:focus{background:rgba(0,0,0,.22);color:#ecd69e}
+nav a[aria-current="page"]{color:#ecd69e;box-shadow:inset 0 -3px 0 var(--saffron)}
+
+/* Headings, links, boxes */
+h2{color:var(--shea-green)}
+h3{color:#3b332b}
+a{color:#852b31}
+main a:hover{color:#422016}
+.flag{border-color:#b8741a;background:rgba(232,163,61,.10)}
+.flag h2,#open-questions h2{color:#8a5410}
+.toc a,.to-top a{color:var(--shea-green)}
+.hfig img{border-color:var(--shea-green)}
+.ob-trans{border-left-color:var(--shea-green)}
+.links-resources h3,.placeholder-box h3{color:var(--shea-green)}
+blockquote{border-left-color:var(--saffron)}
+
+
+header{border-top:5px solid #721f28;border-bottom:4px double #c6a04e}
+header h1{letter-spacing:.015em}
+header .crest.selee-oak{width:78px;height:auto}
+nav{border-bottom:3px solid #721f28;box-shadow:0 2px 0 #c6a04e}
+.divider.selee-divider{max-width:380px;height:44px}
+main h2{border-bottom:1px solid rgba(167,125,45,.38);padding-bottom:.2em}
+.hfig img{border-color:#8b6c35}
+
+main a:has(> img.rw-icon){text-underline-offset:.15em}
+@media (min-width:700px){main a:has(> img.rw-icon){white-space:nowrap}}

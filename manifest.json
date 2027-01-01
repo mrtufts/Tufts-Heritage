@@ -2378,6 +2378,46 @@
       "license": "Public domain",
       "source": "https://archive.org/details/historyofwindham83morr/page/804/mode/1up",
       "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/morrison-windham-tufts-family-p804.jpg"
+    },
+    "huron-county-plat-book-1904-sebewaing-east.jpg": {
+      "path": "assets/images/huron-county-plat-book-1904-sebewaing-east.jpg",
+      "title": "Sebewaing, east part, in the 1904 Huron County plat book",
+      "creator": "E. Foote; E. P. Noll & Co.",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Plat_book_of_Huron_County,_Michigan_-_also_patron%27s_business_and_general_farmer%27s_directory_of_Huron_Co.,_Mich._-_with_biographical_sketches_LOC_2007633500-10.jpg",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/huron-county-plat-book-1904-sebewaing-east.jpg"
+    },
+    "huron-county-plat-book-1904-sebewaing-west.jpg": {
+      "path": "assets/images/huron-county-plat-book-1904-sebewaing-west.jpg",
+      "title": "Sebewaing, west part, in the 1904 Huron County plat book",
+      "creator": "E. Foote; E. P. Noll & Co.",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Plat_book_of_Huron_County,_Michigan_-_also_patron%27s_business_and_general_farmer%27s_directory_of_Huron_Co.,_Mich._-_with_biographical_sketches_LOC_2007633500-13.jpg",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/huron-county-plat-book-1904-sebewaing-west.jpg"
+    },
+    "sebewaing-sanborn-map-1895.jpg": {
+      "path": "assets/images/sebewaing-sanborn-map-1895.jpg",
+      "title": "Sebewaing, Michigan, Sanborn fire insurance map, January 1895",
+      "creator": "Sanborn Map Company",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Sanborn_Fire_Insurance_Map_from_Sebewaing,_Huron_County,_Michigan._LOC_sanborn04194_001-2.jpg",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/sebewaing-sanborn-map-1895.jpg"
+    },
+    "bay-city-michigan-1912.jpg": {
+      "path": "assets/images/bay-city-michigan-1912.jpg",
+      "title": "Bay City, Michigan, 1912",
+      "creator": "Library of Congress",
+      "license": "Public domain",
+      "source": "https://commons.wikimedia.org/wiki/File:Bay_City,_Mich_LCCN2007662298.tif",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/bay-city-michigan-1912.jpg"
+    },
+    "saginaw-michigan-downtown-1915.jpg": {
+      "path": "assets/images/saginaw-michigan-downtown-1915.jpg",
+      "title": "Downtown Saginaw, Michigan, 1915",
+      "creator": "Kevmark58",
+      "license": "CC BY-SA 4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Downtown_Saginaw_1915.jpg",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/saginaw-michigan-downtown-1915.jpg"
     }
   },
   "base": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev",
@@ -2421,6 +2461,7 @@
     "assets/images/barber-1839-southern-view-state-house-boston-p542.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/barber-1839-southern-view-state-house-boston-p542.jpg",
     "assets/images/barber-1839-western-view-washington-square-salem-p225.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/barber-1839-western-view-washington-square-salem-p225.jpg",
     "assets/images/battle-of-rhode-island-1779.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/battle-of-rhode-island-1779.jpg",
+    "assets/images/bay-city-michigan-1912.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/bay-city-michigan-1912.jpg",
     "assets/images/bell-rock-cemetery-malden-phelan.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/bell-rock-cemetery-malden-phelan.jpg",
     "assets/images/benedict-arnold-hart-1776.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/benedict-arnold-hart-1776.jpg",
     "assets/images/black-brook-village-map-1869.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/black-brook-village-map-1869.jpg",
@@ -2597,6 +2638,8 @@
     "assets/images/home-of-dr-simon-tufts-high-forest-1938.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/home-of-dr-simon-tufts-high-forest-1938.jpg",
     "assets/images/horace-tufts-tam-o-shanter-letter-1848.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/horace-tufts-tam-o-shanter-letter-1848.jpg",
     "assets/images/horatio-gates-stuart.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/horatio-gates-stuart.jpg",
+    "assets/images/huron-county-plat-book-1904-sebewaing-east.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/huron-county-plat-book-1904-sebewaing-east.jpg",
+    "assets/images/huron-county-plat-book-1904-sebewaing-west.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/huron-county-plat-book-1904-sebewaing-west.jpg",
     "assets/images/isaac-royall-family-feke.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/isaac-royall-family-feke.jpg",
     "assets/images/jack-shea-1929.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jack-shea-1929.jpg",
     "assets/images/jack-shea-1936-postcard-address.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jack-shea-1936-postcard-address.jpg",
@@ -2732,6 +2775,7 @@
     "assets/images/royall-house-east-facade.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/royall-house-east-facade.jpg",
     "assets/images/sacramento-levee-railroad-kilburn-c1870.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/sacramento-levee-railroad-kilburn-c1870.jpg",
     "assets/images/sacramento-map-1873.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/sacramento-map-1873.jpg",
+    "assets/images/saginaw-michigan-downtown-1915.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/saginaw-michigan-downtown-1915.jpg",
     "assets/images/salem-burying-point-cemetery.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/salem-burying-point-cemetery.jpg",
     "assets/images/salem-east-india-marine-hall-cousins.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/salem-east-india-marine-hall-cousins.jpg",
     "assets/images/salem-harbor-lane-1853.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/salem-harbor-lane-1853.jpg",
@@ -2748,6 +2792,7 @@
     "assets/images/saratoga-freemans-farm.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/saratoga-freemans-farm.jpg",
     "assets/images/saratoga-wilkinson-plan-1777.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/saratoga-wilkinson-plan-1777.jpg",
     "assets/images/sebewaing-business-district.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/sebewaing-business-district.jpg",
+    "assets/images/sebewaing-sanborn-map-1895.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/sebewaing-sanborn-map-1895.jpg",
     "assets/images/shannon-tufts.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/shannon-tufts.jpg",
     "assets/images/shannon-tufts.mp4": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/shannon-tufts.mp4",
     "assets/images/siege-of-boston-1775-map.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/siege-of-boston-1775-map.jpg",

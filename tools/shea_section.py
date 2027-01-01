@@ -1,7 +1,7 @@
 
 # Shea family section (Dec 31, 2026). A separate set of pages under shea/ with its own header,
 # navigation and people index, built from data/shea/. It shares the site CSS and image storage.
-# The Shea section and the Tufts pages do not link to each other.
+# The Shea section and the Tufts pages do not link to each other. Relatives in the Selee section are linked across both sections.
 # Runs at the end of tools/build_pages.py, after every Tufts pass.
 import os as _sh_os, re as _sh_re, json as _sh_json, html as _sh_html
 
@@ -14,20 +14,43 @@ SH_NAV = [("Home", "shea/index.html"), ("People", "shea/people.html"), ("Lineage
           ("Places", "shea/places.html"), ("Sources", "shea/sources.html")]
 SH_PAGES = {
     "shea/index.html": ("Shea Family of Annascaul and Lake Placid", "Shea Family", SH_SITE,
-                        "Annascaul, Black Brook, Lake Placid, and Sebewaing",
-                        "The Shea family of Annascaul, County Kerry, Black Brook and Lake Placid, New York, and the Selee family of Michigan."),
-    "shea/people.html": ("People | " + SH_SITE, "A&ndash;Z Index", "People", "Index of the Shea and Selee families",
-                         "Index of profiles in the Shea and Selee families."),
-    "shea/lineage.html": ("Shea and Selee Lineage | " + SH_SITE, "A family line", "Shea and Selee Lineage",
-                          "Annascaul, Black Brook, Lake Placid, and Sebewaing",
-                          "The Shea line of Annascaul, County Kerry, and the Selee line of Michigan."),
-    "shea/places.html": ("Places | " + SH_SITE, "Places", "Places", "Annascaul, Black Brook, Lake Placid, and Sebewaing",
-                         "Places associated with the Shea and Selee families."),
+                        "Annascaul, Black Brook, and Lake Placid",
+                        "The Shea family of Annascaul, County Kerry, Black Brook and Lake Placid, New York, and by marriage the Selee family of Michigan."),
+    "shea/people.html": ("People | " + SH_SITE, "A&ndash;Z Index", "People", "Index of the Shea family",
+                         "Index of profiles in the Shea family."),
+    "shea/lineage.html": ("Shea Lineage | " + SH_SITE, "A family line", "Shea Lineage",
+                          "Annascaul, Black Brook, and Lake Placid",
+                          "The Shea line of Annascaul, County Kerry, Black Brook, and Lake Placid."),
+    "shea/places.html": ("Places | " + SH_SITE, "Places", "Places", "Annascaul, Black Brook, and Lake Placid",
+                         "Places associated with the Shea family."),
     "shea/sources.html": ("Sources | " + SH_SITE, "Sources", "Sources", "Records, books, newspapers, and memorials",
-                          "Sources used for the Shea and Selee families."),
+                          "Sources used for the Shea family."),
 }
 
 SH_VER_CSS = _bp_ver("css/shea.css")
+
+import re, sys as _sh_sys, os as _sh_os_icons
+if "tools" not in _sh_sys.path:
+    _sh_sys.path.insert(0, _sh_os_icons.path.abspath("tools"))
+
+def _sh_icons(html, path, pre):
+    from rw_icons import RW_icon, WS_SERVICE, RW_SERVICE
+    def anchor(m):
+        attrs, slug, inner=m.group(1),m.group(2),m.group(3)
+        icon=RW_icon(slug,pre)
+        if not icon or 'class="rw-icon"' in inner:
+            return m.group(0)
+        return f'<a {attrs}>{inner}{icon}</a>'
+    parts=re.split(r'(<figcaption\b.*?</figcaption>)',html,flags=re.S)
+    for i in range(0,len(parts),2):
+        parts[i]=re.sub(r'<a\s+([^>]*href="(?:(?:\.\./)*)(?:selee|shea)/profiles/([a-z0-9-]+)\.html"[^>]*)>(.*?)</a>',anchor,parts[i],flags=re.S)
+    html="".join(parts)
+    m=re.match(r'(?:selee|shea)/profiles/([a-z0-9-]+)\.html$',path)
+    if m:
+        icon=RW_icon(m.group(1),pre)
+        if icon:
+            html=re.sub(r'(<header\b.*?<h1>.*?)(</h1>)',lambda h:h.group(1)+icon+h.group(2),html,count=1,flags=re.S)
+    return html
 
 def _sh_strip(s):
     s = _sh_re.sub(r"<[^>]+>", "", s)
@@ -133,6 +156,7 @@ def _sh_page(path, title, kicker, h1, sub, body, desc, meta=None):
 '''
     html = _sh_re.sub(r'\n\n(?=<footer)', '\n', html)
     _sh_os.makedirs(_sh_os.path.dirname(path), exist_ok=True)
+    html = _sh_icons(html, path, pre)
     open(path, "w").write(rewrite_media_html(html))
 
 def sh_build():
@@ -165,6 +189,8 @@ def sh_build():
             '<meta name="robots" content="noindex"></head><body><p>This page has moved to <a href="{to}">{to}</a>.</p></body></html>\n')
     open("shea-selee-lineage.html", "w").write(stub.format(site=SH_SITE, to="shea/lineage.html"))
     open("profiles/jack-shea-1910.html", "w").write(stub.format(site=SH_SITE, to="../shea/profiles/jack-shea-1910.html"))
+    for slug in ['ina-mae-selee-shea', 'norman-selee', 'gladys-smith-selee', 'peter-william-selee', 'mary-anna-ziegler-selee', 'johann-frederich-ziegler', 'catherine-layer-ziegler']:
+        open(f"shea/profiles/{slug}.html", "w").write(stub.format(site=SH_SITE, to=f"../../selee/profiles/{slug}.html"))
     print("shea_section:", n, "pages built")
 
 sh_build()
