@@ -5408,5 +5408,49 @@
     "town": "Plymouth, Mass.",
     "profile": "profiles/elizabeth-swift-tufts-atwood-102-1.html",
     "new": true
+  },
+  {
+    "name": "Capt. John Tufts",
+    "slug": "john-tufts-47-1",
+    "born": "1749",
+    "died": "1794",
+    "era": "The Revolution",
+    "line": "(TKA-47-1); son of Deacon John Tufts (16-1); master mariner of Newburyport",
+    "town": "Windham, New Hampshire; Newburyport, Massachusetts",
+    "profile": "profiles/john-tufts-47-1.html",
+    "new": true
+  },
+  {
+    "name": "William Tufts",
+    "slug": "william-tufts-47-2",
+    "born": "1751",
+    "died": "1769",
+    "era": "Colonial",
+    "line": "(TKA-47-2); son of Deacon John Tufts (16-1); died at Windham, New Hampshire",
+    "town": "Windham, New Hampshire",
+    "profile": "profiles/william-tufts-47-2.html",
+    "new": true
+  },
+  {
+    "name": "Mary “Polly” (Tufts) Pinkerton",
+    "slug": "mary-tufts-pinkerton-47-3",
+    "born": "1753",
+    "died": "1844",
+    "era": "The Revolution",
+    "line": "(TKA-47-3); daughter of Deacon John Tufts (16-1); wife of Major John Pinkerton of Londonderry",
+    "town": "Windham and Londonderry, New Hampshire",
+    "profile": "profiles/mary-tufts-pinkerton-47-3.html",
+    "new": true
+  },
+  {
+    "name": "Samuel Tufts",
+    "slug": "samuel-tufts-47-5",
+    "born": "1757",
+    "died": "1844",
+    "era": "The Revolution",
+    "line": "(TKA-47-5); son of Deacon John Tufts (16-1); of Belfast, Maine",
+    "town": "Windham, New Hampshire; Belfast, Maine",
+    "profile": "profiles/samuel-tufts-47-5.html",
+    "new": true
   }
 ]
