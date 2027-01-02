@@ -9,7 +9,7 @@ SL_ROOT = "selee"
 SL_DATA = "data/selee"
 SL_SITE = 'Selee and Ziegler Families of Sebewaing, Michigan'
 SL_NAV = [("Home", "selee/index.html"), ("People", "selee/people.html"), ("Lineage", "selee/lineage.html"),
-          ("Places", "selee/places.html"), ("Sources", "selee/sources.html")]
+          ("Places", "selee/places.html"), ("Sources", "selee/sources.html"), ("About", "selee/about.html")]
 SL_PAGES = {
     "selee/index.html": [
         "Selee and Ziegler Families of Sebewaing, Michigan",
@@ -45,6 +45,13 @@ SL_PAGES = {
         "Sources",
         "Records, maps, family charts, and memorials",
         "Sources used for the Selee and Ziegler families."
+    ],
+    "selee/about.html": [
+        "About | Selee and Ziegler Families of Sebewaing, Michigan",
+        "About",
+        "About",
+        "Germany; Sebewaing, Huron County, Michigan",
+        "About the Selee and Ziegler family pages and their steward, Shannon Tufts."
     ]
 }
 

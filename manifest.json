@@ -43,7 +43,9 @@
     "assets/images/eugene-shea-obituary-portrait-2017.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/eugene-shea-obituary-portrait-2017.jpg",
     "assets/images/newburyport-births-tufts-p399.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/newburyport-births-tufts-p399.jpg",
     "assets/images/londonderry-history-pinkerton-p295.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/londonderry-history-pinkerton-p295.jpg",
-    "assets/images/morrison-windham-tufts-family-p804.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/morrison-windham-tufts-family-p804.jpg"
+    "assets/images/morrison-windham-tufts-family-p804.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/morrison-windham-tufts-family-p804.jpg",
+    "assets/images/shannon-tufts-irish-rendering.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/shannon-tufts-irish-rendering.jpg",
+    "assets/images/shannon-tufts-german-rendering.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/shannon-tufts-german-rendering.jpg"
   },
   "images": {
     "peter-tufts-house-medford.jpg": {
@@ -2442,6 +2444,22 @@
       "license": "Find a Grave contributor photo; shown with credit",
       "source": "https://www.findagrave.com/memorial/36479602/mary_anna-selee",
       "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/mary-anna-ziegler-selee-1918-obituary.jpg"
+    },
+    "shannon-tufts-irish-rendering.jpg": {
+      "path": "assets/images/shannon-tufts-irish-rendering.jpg",
+      "title": "Shannon Tufts, rendered by AI as a Kerry countryman of about 1800",
+      "creator": "AI rendering from a photograph of Shannon Tufts",
+      "license": "AI-generated portrait published at the owner's request",
+      "source": "{P}assets/images/shannon-tufts-irish-rendering.jpg",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/shannon-tufts-irish-rendering.jpg"
+    },
+    "shannon-tufts-german-rendering.jpg": {
+      "path": "assets/images/shannon-tufts-german-rendering.jpg",
+      "title": "Shannon Tufts, rendered by AI as a German burgher of about 1800",
+      "creator": "AI rendering from a photograph of Shannon Tufts",
+      "license": "AI-generated portrait published at the owner's request",
+      "source": "{P}assets/images/shannon-tufts-german-rendering.jpg",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/shannon-tufts-german-rendering.jpg"
     }
   },
   "base": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev",
@@ -2820,6 +2838,8 @@
     "assets/images/saratoga-wilkinson-plan-1777.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/saratoga-wilkinson-plan-1777.jpg",
     "assets/images/sebewaing-business-district.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/sebewaing-business-district.jpg",
     "assets/images/sebewaing-sanborn-map-1895.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/sebewaing-sanborn-map-1895.jpg",
+    "assets/images/shannon-tufts-german-rendering.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/shannon-tufts-german-rendering.jpg",
+    "assets/images/shannon-tufts-irish-rendering.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/shannon-tufts-irish-rendering.jpg",
     "assets/images/shannon-tufts.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/shannon-tufts.jpg",
     "assets/images/shannon-tufts.mp4": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/shannon-tufts.mp4",
     "assets/images/siege-of-boston-1775-map.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/siege-of-boston-1775-map.jpg",

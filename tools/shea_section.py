@@ -11,7 +11,7 @@ SH_ROOT = "shea"
 SH_DATA = "data/shea"
 SH_SITE = "Shea Family of Annascaul and Lake Placid"
 SH_NAV = [("Home", "shea/index.html"), ("People", "shea/people.html"), ("Lineage", "shea/lineage.html"),
-          ("Places", "shea/places.html"), ("Sources", "shea/sources.html")]
+          ("Places", "shea/places.html"), ("Sources", "shea/sources.html"), ("About", "shea/about.html")]
 SH_PAGES = {
     "shea/index.html": ("Shea Family of Annascaul and Lake Placid", "Shea Family", SH_SITE,
                         "Annascaul, Black Brook, and Lake Placid",
@@ -25,6 +25,8 @@ SH_PAGES = {
                          "Places associated with the Shea family."),
     "shea/sources.html": ("Sources | " + SH_SITE, "Sources", "Sources", "Records, books, newspapers, and memorials",
                           "Sources used for the Shea family."),
+    "shea/about.html": ("About | " + SH_SITE, "About", "About", "Annascaul, Black Brook, and Lake Placid",
+                        "About the Shea family pages and their steward, Shannon Tufts."),
 }
 
 SH_VER_CSS = _bp_ver("css/shea.css")
