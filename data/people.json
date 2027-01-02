@@ -5452,5 +5452,49 @@
     "town": "Windham, New Hampshire; Belfast, Maine",
     "profile": "profiles/samuel-tufts-47-5.html",
     "new": true
+  },
+  {
+    "name": "Ann (Tufts) Moore",
+    "slug": "ann-tufts-moore-47-6",
+    "born": "1759",
+    "died": "1832",
+    "era": "The Revolution",
+    "line": "(TKA-47-6); daughter of Deacon John Tufts (16-1); wife of Andrew Moore of Derry",
+    "town": "Windham, Londonderry and Derry, New Hampshire",
+    "profile": "profiles/ann-tufts-moore-47-6.html",
+    "new": true
+  },
+  {
+    "name": "Joseph Tufts",
+    "slug": "joseph-tufts-47-8",
+    "born": "1764",
+    "died": "1844",
+    "era": "The Revolution",
+    "line": "(TKA-47-8); son of Deacon John Tufts (16-1); of Belfast, Maine; Royalton, Vermont; and Perry, New York",
+    "town": "Windham, New Hampshire; Belfast, Maine; Royalton, Vermont; Perry, New York; Waterford, Pennsylvania",
+    "profile": "profiles/joseph-tufts-47-8.html",
+    "new": true
+  },
+  {
+    "name": "Catherine Tufts",
+    "slug": "catherine-tufts-47-9",
+    "born": "1767",
+    "died": "1804",
+    "era": "The Revolution",
+    "line": "(TKA-47-9); daughter of Deacon John Tufts (16-1); of Belfast, Maine",
+    "town": "Windham, New Hampshire; Belfast, Maine",
+    "profile": "profiles/catherine-tufts-47-9.html",
+    "new": true
+  },
+  {
+    "name": "Sarah (Tufts) Adams",
+    "slug": "sarah-tufts-adams-42-1",
+    "born": "1743",
+    "died": "1818",
+    "era": "The Revolution",
+    "line": "(TKA-42-1); daughter of Jonathan Tufts (14-4); wife of Dr. Thomas Adams of Pembroke, New Hampshire",
+    "town": "Charlestown and Watertown, Massachusetts; Pembroke, New Hampshire",
+    "profile": "profiles/sarah-tufts-adams-42-1.html",
+    "new": true
   }
 ]

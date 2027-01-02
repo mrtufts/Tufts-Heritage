@@ -45,7 +45,9 @@
     "assets/images/londonderry-history-pinkerton-p295.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/londonderry-history-pinkerton-p295.jpg",
     "assets/images/morrison-windham-tufts-family-p804.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/morrison-windham-tufts-family-p804.jpg",
     "assets/images/shannon-tufts-irish-rendering.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/shannon-tufts-irish-rendering.jpg",
-    "assets/images/shannon-tufts-german-rendering.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/shannon-tufts-german-rendering.jpg"
+    "assets/images/shannon-tufts-german-rendering.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/shannon-tufts-german-rendering.jpg",
+    "assets/images/morrison-windham-tufts-farm-p803.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/morrison-windham-tufts-farm-p803.jpg",
+    "assets/images/pembroke-history-adams-family-p5.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/pembroke-history-adams-family-p5.jpg"
   },
   "images": {
     "peter-tufts-house-medford.jpg": {
@@ -2460,6 +2462,22 @@
       "license": "AI-generated portrait published at the owner's request",
       "source": "{P}assets/images/shannon-tufts-german-rendering.jpg",
       "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/shannon-tufts-german-rendering.jpg"
+    },
+    "morrison-windham-tufts-farm-p803.jpg": {
+      "path": "assets/images/morrison-windham-tufts-farm-p803.jpg",
+      "title": "The Windham farm and mill of Deacon John Tufts",
+      "creator": "Leonard A. Morrison, 1883",
+      "license": "Public domain",
+      "source": "https://archive.org/details/historyofwindham83morr/page/803/mode/1up",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/morrison-windham-tufts-farm-p803.jpg"
+    },
+    "pembroke-history-adams-family-p5.jpg": {
+      "path": "assets/images/pembroke-history-adams-family-p5.jpg",
+      "title": "The Adams family in the History of Pembroke",
+      "creator": "N. F. Carter and T. L. Fowler, 1895",
+      "license": "Public domain",
+      "source": "https://archive.org/details/historyofpembrok00cart/page/5/mode/1up",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/pembroke-history-adams-family-p5.jpg"
     }
   },
   "base": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev",
@@ -2765,6 +2783,7 @@
     "assets/images/monson-mass-1879-bailey-view.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/monson-mass-1879-bailey-view.jpg",
     "assets/images/montana-territory-warrant-certificate-james-tufts-1868.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/montana-territory-warrant-certificate-james-tufts-1868.jpg",
     "assets/images/morrison-windham-tufts-family-p804.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/morrison-windham-tufts-family-p804.jpg",
+    "assets/images/morrison-windham-tufts-farm-p803.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/morrison-windham-tufts-farm-p803.jpg",
     "assets/images/munroe-mit-letter-to-prof-tufts-exeter-1889.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/munroe-mit-letter-to-prof-tufts-exeter-1889.jpg",
     "assets/images/mv-joshua-tufts-1759-p155-clip.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/mv-joshua-tufts-1759-p155-clip.jpg",
     "assets/images/mv-joshua-tufts-1760-p156-clip.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/mv-joshua-tufts-1760-p156-clip.jpg",
@@ -2798,6 +2817,7 @@
     "assets/images/packer-and-tufts-virginia-city-billhead.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/packer-and-tufts-virginia-city-billhead.jpg",
     "assets/images/pelham-plan-boston-environs-1777.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/pelham-plan-boston-environs-1777.jpg",
     "assets/images/pelham-plan-detail-charlestown-mystic-1777.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/pelham-plan-detail-charlestown-mystic-1777.jpg",
+    "assets/images/pembroke-history-adams-family-p5.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/pembroke-history-adams-family-p5.jpg",
     "assets/images/peter-anne-tufts-gravestones-phipps-street-shannon-tufts.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/peter-anne-tufts-gravestones-phipps-street-shannon-tufts.jpg",
     "assets/images/peter-mary-tufts-gravestone-bell-rock-shannon-tufts.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/peter-mary-tufts-gravestone-bell-rock-shannon-tufts.jpg",
     "assets/images/peter-oliver-tufts-house-somerville.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/peter-oliver-tufts-house-somerville.jpg",
