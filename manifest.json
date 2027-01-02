@@ -2478,6 +2478,30 @@
       "license": "Public domain",
       "source": "https://archive.org/details/historyofpembrok00cart/page/5/mode/1up",
       "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/pembroke-history-adams-family-p5.jpg"
+    },
+    "jack-shea-usa-crouch.jpg": {
+      "path": "assets/images/jack-shea-usa-crouch.jpg",
+      "title": "Jack Shea in a United States Olympic sweater",
+      "creator": "Family collection of Shannon Tufts",
+      "license": "Supplied by Shannon Tufts for publication",
+      "source": "Family collection of Shannon Tufts",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jack-shea-usa-crouch.jpg"
+    },
+    "shea-brothers-utica-observer-1924.jpg": {
+      "path": "assets/images/shea-brothers-utica-observer-1924.jpg",
+      "title": "Shea Brothers Wonders On Ice, Utica Observer-Dispatch, March 18, 1924, p. 22",
+      "creator": "The Utica Observer-Dispatch, 1924",
+      "license": "Public domain (United States, published 1924)",
+      "source": "https://fultonhistory.com/Newspaper%202/Utica%20NY%20Daily%20Observer/Utica%20NY%20Observer%201924.pdf/Utica%20NY%20Observer%201924%20-%202266.PDF",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/shea-brothers-utica-observer-1924.jpg"
+    },
+    "jack-shea-dartmouth-winter-sports-1931.jpg": {
+      "path": "assets/images/jack-shea-dartmouth-winter-sports-1931.jpg",
+      "title": "Dartmouth Winter Sports Team, The Aegis, 1931, p. 351",
+      "creator": "Dartmouth College, 1931",
+      "license": "Public domain (United States, published 1931)",
+      "source": "https://archive.org/details/aegis1931dart/page/n362/mode/1up",
+      "url": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jack-shea-dartmouth-winter-sports-1931.jpg"
     }
   },
   "base": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev",
@@ -2704,10 +2728,12 @@
     "assets/images/jack-shea-1929.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jack-shea-1929.jpg",
     "assets/images/jack-shea-1936-postcard-address.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jack-shea-1936-postcard-address.jpg",
     "assets/images/jack-shea-1936-postcard-message.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jack-shea-1936-postcard-message.jpg",
+    "assets/images/jack-shea-dartmouth-winter-sports-1931.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jack-shea-dartmouth-winter-sports-1931.jpg",
     "assets/images/jack-shea-grave-marker-flags.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jack-shea-grave-marker-flags.jpg",
     "assets/images/jack-shea-grave-marker-olympic-rings.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jack-shea-grave-marker-olympic-rings.jpg",
     "assets/images/jack-shea-later-life-findagrave.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jack-shea-later-life-findagrave.jpg",
     "assets/images/jack-shea-skating-findagrave.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jack-shea-skating-findagrave.jpg",
+    "assets/images/jack-shea-usa-crouch.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jack-shea-usa-crouch.jpg",
     "assets/images/jamaica-plain-gas-bill-1901.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jamaica-plain-gas-bill-1901.jpg",
     "assets/images/james-grace-shea-grave-marker.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/james-grace-shea-grave-marker.jpg",
     "assets/images/jason-russell-house-arlington.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/jason-russell-house-arlington.jpg",
@@ -2862,6 +2888,7 @@
     "assets/images/shannon-tufts-irish-rendering.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/shannon-tufts-irish-rendering.jpg",
     "assets/images/shannon-tufts.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/shannon-tufts.jpg",
     "assets/images/shannon-tufts.mp4": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/shannon-tufts.mp4",
+    "assets/images/shea-brothers-utica-observer-1924.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/shea-brothers-utica-observer-1924.jpg",
     "assets/images/siege-of-boston-1775-map.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/siege-of-boston-1775-map.jpg",
     "assets/images/siege-of-louisbourg-1745.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/siege-of-louisbourg-1745.jpg",
     "assets/images/simon-fraser-balnain-engraving.jpg": "https://pub-a12668c819794642b5eef193ae8f9bc0.r2.dev/assets/images/simon-fraser-balnain-engraving.jpg",
